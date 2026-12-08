@@ -1,0 +1,13 @@
+{
+  "app": { "name": "TILIK 27", "school": "SMK Jugra", "year": 2027, "tagline": "Cerap dengan teliti. Pimpin dengan jelas." },
+  "default": "dashboard",
+  "cycles": ["Cerapan 1", "Cerapan 2"],
+  "defaultInstrument": "pdp-sample-v1",
+  "pages": [
+    { "id": "dashboard", "file": "pages/dashboard.html", "label": "Dashboard" },
+    { "id": "data",      "file": "pages/data.html",      "label": "Data" },
+    { "id": "jadual",    "file": "pages/jadual.html",    "label": "Jadual" },
+    { "id": "cerapan",   "file": "pages/cerapan.html",   "label": "Cerapan" },
+    { "id": "laporan",   "file": "pages/laporan.html",   "label": "Laporan" }
+  ]
+}

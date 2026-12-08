@@ -1,0 +1,15 @@
+<section class="page">
+  <h1>Laporan</h1>
+  <div class="card" data-c="report"></div>
+  <template data-tpl>
+    <article class="rpt">
+      <h1>{{app.name}}: Laporan Cerapan PdP</h1>
+      <p>{{app.school}} · Sesi {{app.year}}</p>
+      <table><tr><th>Guru</th><td>{{guru}}</td></tr><tr><th>Kitaran</th><td>{{kitaran}}</td></tr>
+      <tr><th>Pencerap</th><td>{{pencerap}}</td></tr><tr><th>Tarikh</th><td>{{tarikh}}</td></tr>
+      <tr><th>Skor</th><td>{{peratus}}% ({{band}})</td></tr></table>
+      <h2>Catatan dan cadangan</h2><p>{{catatan}}</p>
+      <p class="sign">Tandatangan pencerap: ______________ &nbsp; Guru: ______________</p>
+    </article>
+  </template>
+</section>

@@ -1,0 +1,12 @@
+{
+  "id": "pdp-sample-v1", "name": "Contoh instrumen PdP", "maxScore": 4,
+  "note": "PLACEHOLDER. Ganti item dan rubrik dengan instrumen rasmi (SKPM Standard 4 / KBAT / dalaman).",
+  "bands": [ { "min": 90, "label": "Cemerlang" }, { "min": 75, "label": "Baik" }, { "min": 50, "label": "Sederhana" }, { "min": 0, "label": "Perlu bimbingan" } ],
+  "domains": [
+    { "code": "A", "name": "Perancangan", "items": [
+      { "code": "A1", "text": "Perancangan pengajaran", "weight": 1, "rubric": { "0": "Tiada perancangan", "4": "Lengkap dan sesuai aras murid" } } ] },
+    { "code": "B", "name": "Pelaksanaan", "items": [
+      { "code": "B1", "text": "Penglibatan murid", "weight": 1, "rubric": { "0": "Tiada penglibatan", "4": "Semua murid terlibat aktif" } },
+      { "code": "B2", "text": "Pengurusan masa", "weight": 1, "rubric": { "0": "Tidak terurus", "4": "Seimbang dan tepat" } } ] }
+  ]
+}

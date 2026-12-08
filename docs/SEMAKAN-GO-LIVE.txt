@@ -1,0 +1,144 @@
+====================================================================
+SEMAKAN GO-LIVE - TILIK 27
+SMK JUGRA · SISTEM CERAPAN PdP
+Versi: 1.0   Tarikh semakan: ____________
+Disemak oleh: ______________________
+====================================================================
+
+A. TADBIR URUS
+--------------------------------------------------------------------
+[ ] Skop v1.0 diluluskan Pengetua
+[ ] Klasifikasi data ditetapkan (SULIT/TERHAD)
+[ ] Tempoh simpan data ditetapkan (____ tahun)
+[ ] Pemilik data dan operator dinamakan
+[ ] Dasar akses guru/panitia dipersetujui
+[ ] Notis tujuan cerapan kepada guru disediakan
+[ ] Pelan rollback disediakan
+[ ] Nombor sokongan diedarkan
+
+B. DATA
+--------------------------------------------------------------------
+[ ] Senarai guru lengkap (nama, panitia, jawatan)
+[ ] Senarai pencerap lengkap (nama, jawatan, peranan)
+[ ] Tiada nama pendua
+[ ] Guru berpindah diarkibkan (bukan dipadam)
+[ ] Instrumen rasmi diterima dan disahkan PK
+[ ] Versi instrumen direkod
+[ ] Kitaran dan tarikh 2027 disahkan
+[ ] Data ujian dipisahkan daripada data sebenar
+
+C. FUNGSI
+--------------------------------------------------------------------
+[ ] Dashboard memaparkan KPI betul
+[ ] Data: tambah/edit/arkib guru berfungsi
+[ ] Data: import CSV berfungsi
+[ ] Data: carian dan tapis berfungsi
+[ ] Jadual: pratonton sebelum simpan
+[ ] Jadual: 120 rekod tanpa pendua
+[ ] Jadual: konflik pencerap disekat
+[ ] Cerapan: rubrik dipaparkan
+[ ] Cerapan: draf kekal selepas muat semula
+[ ] Cerapan: hantar tanpa lengkap ditolak
+[ ] Cerapan: rekod disahkan dikunci
+[ ] Laporan: individu, guru, panitia, eksekutif
+[ ] Laporan: jadual dan kelengkapan
+[ ] Laporan: pengesahan Pengetua direkod
+
+D. CETAKAN
+--------------------------------------------------------------------
+[ ] A4, margin default, Chrome
+[ ] A4, margin default, Edge
+[ ] Logo dan kepala surat muncul
+[ ] "SULIT" pada setiap halaman
+[ ] Jadual panjang mengulang header
+[ ] Blok tandatangan tidak terpisah
+[ ] Jumlah skor sama dengan skrin
+[ ] Cetakan hitam putih jelas
+[ ] Tiada butang/navigasi dalam cetakan
+[ ] Nama fail standard
+
+E. KESELAMATAN
+--------------------------------------------------------------------
+[ ] BitLocker aktif
+[ ] Akaun Windows khas + kata laluan kukuh
+[ ] Kunci skrin <= 5 minit
+[ ] Pelayan bind 127.0.0.1 sahaja
+[ ] Tiada port forwarding/firewall terbuka
+[ ] CSP aktif; tiada ralat konsol
+[ ] Semua output pengguna di-escape
+[ ] Backup jahat diuji (ID XSS) - ditolak
+[ ] Tiada permintaan rangkaian luar
+[ ] Dokumen SULIT disimpan dalam kabinet
+
+F. SANDARAN DAN PEMULIHAN
+--------------------------------------------------------------------
+[ ] Sandaran pertama dibuat
+[ ] Nama fail sandaran standard
+[ ] Sandaran disimpan dalam folder setempat
+[ ] Fail sandaran tidak disimpan dalam e-mel/awan
+[ ] Drill pemulihan pada profil baharu peranti yang sama
+[ ] 60 guru/120 cerapan pulih tepat
+[ ] Laporan selepas pulih sama
+[ ] Audit RESTORE direkod
+[ ] Peringatan sandaran berfungsi
+[ ] Jadual sandaran mingguan ditetapkan
+
+G. AKSESIBILITI DAN UX
+--------------------------------------------------------------------
+[ ] 412px tiada scroll mendatar
+[ ] Butang 48px
+[ ] Fokus kelihatan
+[ ] Tab melalui semua kawalan
+[ ] Esc menutup dialog
+[ ] Kontras lulus axe
+[ ] Zoom 200% tidak memotong
+[ ] Bahasa Melayu konsisten
+[ ] Mesej ralat jelas dan boleh tindak
+
+H. UJIAN
+--------------------------------------------------------------------
+[ ] Ujian unit lulus
+[ ] Smoke 8 halaman lulus
+[ ] Aliran kritikal 11 langkah lulus
+[ ] UAT 18 skenario lulus
+[ ] Tiada P0 terbuka
+[ ] Tiada P1 terbuka
+[ ] P2 ada workaround bertulis
+[ ] Bukti ujian disimpan
+
+I. LATIHAN DAN DOKUMENTASI
+--------------------------------------------------------------------
+[ ] Latihan Pengetua (60 min)
+[ ] Latihan Pencerap (90 min)
+[ ] Latihan Guru (30 min)
+[ ] Helaian "Mula Pantas" diedarkan
+[ ] Panduan sandaran/pemulihan
+[ ] Panduan penyelesaian masalah
+[ ] Hubungan sokongan diketahui
+
+J. GO-LIVE
+--------------------------------------------------------------------
+[ ] Backup penuh sebelum go-live
+[ ] Versi dikunci (tag Git)
+[ ] Folder versi sebelumnya disimpan
+[ ] Peranti dan pencetak diuji
+[ ] Data sebenar diimport
+[ ] Sandaran selepas import
+[ ] Satu laporan ujian dicetak
+[ ] Kitaran 1 diumumkan
+[ ] Sokongan minggu pertama dijadualkan
+
+K. PENGESAHAN
+--------------------------------------------------------------------
+Penyedia sistem : ______________________  Tarikh: __________
+PK Pentadbiran  : ______________________  Tarikh: __________
+Pengetua        : ______________________  Tarikh: __________
+
+Keputusan:
+[ ] LULUS - boleh go-live
+[ ] LULUS BERSYARAT - betulkan item: ______________________
+[ ] TIDAK LULUS - sebab: ___________________________________
+
+====================================================================
+Simpan borang ini dalam fail TILIK 27.
+====================================================================

@@ -1,0 +1,8 @@
+/* Token Devora. Ubah di sini sahaja; jangan letak nilai mentah dalam komponen. */
+:root{
+  --font:"DM Sans",system-ui,sans-serif;
+  --fs-sm:13px; --fs-base:16px; --fs-lg:19px; --fs-xl:24px; --fs-kpi:34px;
+  --text:#17140d; --text-2:#5e594f; --surface:#fffdf8; --strong:#f6e3d7; --line:#17140d; --ok:#1d6b43; --danger:#a32424; --accent:#17140d; --on-accent:#fffdf8;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --touch:48px;
+  --r-sm:9px; --r-lg:12px; --shadow:4px 4px 0 0 var(--line); --shadow-sm:3px 3px 0 0 var(--line); --t:150ms;
+}

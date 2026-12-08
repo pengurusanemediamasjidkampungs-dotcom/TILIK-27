@@ -1,0 +1,94 @@
+====================================================================
+TILIK 27 - PELAN INDUK SISTEM CERAPAN PdP
+SMK JUGRA, KUALA LANGAT, SELANGOR
+====================================================================
+Status      : Draf untuk kelulusan Pengetua
+Versi       : 1.0
+Tarikh      : 9 Disember 2026
+Pemilik     : Pengetua SMK Jugra
+Pengendali  : PK Pentadbiran / Penyelaras
+Platform    : Peranti sekolah (Windows 10/11), Chrome atau Edge
+Data        : Setempat (IndexedDB) + sandaran fail JSON
+Privasi     : Tiada awan, tiada pelayan luar, tiada data murid
+Klasifikasi : SULIT - untuk kegunaan dalaman sekolah
+====================================================================
+
+1. APA SISTEM INI
+-----------------
+TILIK 27 merekod cerapan Pengajaran dan Pembelajaran (PdP):
+  - daftar guru dan pencerap
+  - jadualkan cerapan mengikut kitaran
+  - skor item instrumen dan kira band
+  - sahkan laporan oleh Pengetua
+  - cetak laporan rasmi A4/PDF
+  - sandar dan pulihkan data secara setempat
+
+2. MATLAMAT AKHIR
+-----------------
+Sistem yang boleh digunakan sendiri oleh Pengetua SMK Jugra tanpa
+bantuan juruteknik, dengan ciri:
+  [x] data tidak hilang
+  [x] laporan rasmi boleh dicetak dan ditandatangani
+  [x] jejak audit setiap perubahan
+  [x] sandaran dan pemulihan terbukti berfungsi
+  [x] tiada data keluar dari peranti sekolah
+  [x] antara muka Bahasa Melayu, mudah, 48px sentuh, WCAG AA
+
+3. KEPUTUSAN UTAMA YANG DIPERLUKAN
+----------------------------------
+  D1. Pengesahan peranti: satu peranti sekolah untuk v1.0.
+      Tiada pemindahan data antara peranti.
+  D2. Instrumen rasmi PdP (fail sumber).
+  D3. Format laporan rasmi + logo + letterhead + tandatangan.
+  D4. Kitaran dan tarikh cerapan tahun 2027.
+  D5. Tempoh simpan data (cadangan 3 tahun).
+  D6. Klasifikasi dokumen (cadangan SULIT).
+  D7. Lokasi sandaran: folder setempat pada peranti.
+
+4. FASA RINGKAS
+---------------
+  F0  Penemuan & keputusan            2 hari
+  F1  Asas kukuh (audit, sandaran)     5 hari
+  F2  Instrumen rasmi & pencerapan     6 hari
+  F3  Laporan & analisis               7 hari
+  F4  Jadual & aliran kerja            4 hari
+  F5  UX, aksesibiliti, PWA            4 hari
+  F6  UAT, latihan, go-live            4 hari
+                                    ----------
+                        Jumlah kasar  32 hari orang
+
+  MVP untuk Kitaran 1: F0 + F1(P0) + F2 + F3(asas) + F6
+  Anggaran: 18-22 hari orang (4-5 minggu sepenuh masa)
+
+5. DOKUMEN PENUH
+----------------
+  docs/00-PELAN-INDUK.md          Indeks & ringkasan eksekutif
+  docs/01-STRUKTUR-SEMASA.md      Seni bina dan kod semasa
+  docs/02-KEPERLUAN-PENGETUA.md   Keperluan pengguna & KPM
+  docs/03-JURANG-ANALISIS.md      Jurang dan keutamaan
+  docs/04-SENI-BINA-SASARAN.md    Reka bentuk sasaran
+  docs/05-MODEL-DATA.md           Entiti, medan, migrasi
+  docs/06-ALIRAN-KERJA.md         Aliran setup, cerapan, laporan
+  docs/07-REKA-BENTUK-UI.md       Wireframe & aksesibiliti
+  docs/08-LAPORAN-CETAKAN.md      Laporan rasmi & cetakan
+  docs/09-KESELAMATAN-PRIVASI.md  Ancaman & kawalan
+  docs/10-PELAN-UJIAN.md          Ujian & UAT
+  docs/11-PELAKSANAAN-GO-LIVE.md  Rollout, latihan, sokongan
+  docs/12-RISIKO-KEPUTUSAN.md     Risiko & keputusan terbuka
+  docs/13-GLOSARI.md              Istilah KPM & teknikal
+  docs/14-PERSEDIAAN-PENGETUA.md  Arahan persediaan Pengetua
+  docs/CHECKLIST-PERSEDIAAN-PENGETUA.txt  Senarai semak persediaan
+  docs/SEMAKAN-GO-LIVE.txt        Senarai semak cetak
+  docs/SOALAN-PENGETUA.txt        Soalan untuk mesyuarat
+
+6. LANGKAH SEGERA
+-----------------
+  1. Mesyuarat 30 minit dengan Pengetua: jawab D1-D7.
+  2. Serahkan fail instrumen rasmi dan contoh laporan lama.
+  3. Sahkan senarai guru, pencerap dan panitia.
+  4. Sediakan peranti sekolah + folder sandaran.
+  5. Mula Fasa 1 selepas kelulusan bertulis.
+
+====================================================================
+Dokumen ini cadangan. Tiada kod aplikasi diubah setakat ini.
+====================================================================

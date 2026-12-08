@@ -1,0 +1,27 @@
+{
+  "guru": {
+    "label": "Guru", "empty": "Tiada guru. Tambah atau tampal senarai nama.", "import": true,
+    "fields": [
+      { "key": "nama", "label": "Nama", "type": "text", "required": true },
+      { "key": "panitia", "label": "Panitia", "type": "text" },
+      { "key": "jawatan", "label": "Jawatan", "type": "text" }
+    ]
+  },
+  "pencerap": {
+    "label": "Pencerap", "empty": "Tiada pencerap. Tambah Pengetua dan PK.", "import": true,
+    "fields": [
+      { "key": "nama", "label": "Nama", "type": "text", "required": true },
+      { "key": "jawatan", "label": "Jawatan", "type": "text" }
+    ]
+  },
+  "cerapan": {
+    "label": "Jadual cerapan", "empty": "Tiada jadual. Tekan Jana jadual.",
+    "fields": [
+      { "key": "guru", "label": "Guru", "type": "select", "options": "ref:guru.nama", "required": true },
+      { "key": "pencerap", "label": "Pencerap", "type": "select", "options": "ref:pencerap.nama" },
+      { "key": "kitaran", "label": "Kitaran", "type": "select", "options": "cfg:cycles" },
+      { "key": "tarikh", "label": "Tarikh", "type": "date" },
+      { "key": "status", "label": "Status", "type": "select", "options": ["dirancang", "selesai"] }
+    ]
+  }
+}

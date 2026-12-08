@@ -1,0 +1,255 @@
+====================================================================
+CHECKLIST PERSEDIAAN PENGETUA - TILIK 27
+SMK JUGRA · SISTEM CERAPAN PdP
+====================================================================
+Tujuan : Persediaan sebelum ujian fungsi penuh dan penggunaan
+Prinsip: 100% LOCAL - tiada internet, tiada awan, tiada data keluar
+Tarikh : ____________   Versi sistem: ____________
+Pengetua: ____________________  Operator: ____________________
+Ujian fungsi: ____________   Go-live: ____________
+
+Tanda: [x] selesai   [ ] belum   [!] isu
+Setiap [!] mesti ada catatan di bahagian akhir.
+
+NOTA: Kod semasa belum menutup semua P0. Jangan guna data guru
+sebenar sehingga H1-H12 dan I1-I22 lulus.
+====================================================================
+
+A. KEPUTUSAN DAN TADBIR URUS
+--------------------------------------------------------------------
+[ ] A1  Skop v1.0: satu peranti sekolah, 100% local
+[ ] A2  Tiada pemindahan data antara peranti
+[ ] A3  Pemilik data dinamakan (Pengetua)
+[ ] A4  Operator data dinamakan
+[ ] A5  Klasifikasi dokumen: SULIT / TERHAD
+[ ] A6  Tempoh simpan: ____ tahun
+[ ] A7  Dasar akses guru/panitia ditetapkan
+[ ] A8  Dasar sandaran dan orang bertanggungjawab
+[ ] A9  Pelan insiden dan rollback disediakan
+[ ] A10 Tarikh UAT dan go-live ditetapkan
+[ ] A11 Borang A ditandatangani
+[ ] A12 Notis tujuan cerapan kepada guru disediakan
+
+B. INSTRUMEN RASMI
+--------------------------------------------------------------------
+[ ] B1  Instrumen rasmi diterima (fail sumber)
+[ ] B2  Semua domain dan item lengkap
+[ ] B3  Rubrik setiap tahap skor lengkap
+[ ] B4  Pemberat setiap item/domain jelas
+[ ] B5  Band dan sempadan jelas
+[ ] B6  Formula jumlah maksimum/peratus jelas
+[ ] B7  Versi, tarikh dan sumber direkod
+[ ] B8  Ditukar ke JSON dan disemak item demi item
+[ ] B9  Cetakan JSON dibandingkan dengan dokumen asal
+[ ] B10 Disahkan PK dan diluluskan Pengetua
+[ ] B11 Instrumen lama disimpan (tidak dipadam)
+
+Nama fail instrumen: ______________________________
+Versi: ______________  Tarikh terima: ______________
+
+C. FORMAT LAPORAN
+--------------------------------------------------------------------
+[ ] C1  Contoh laporan lama diterima
+[ ] C2  Letterhead rasmi diterima
+[ ] C3  Logo PNG resolusi tinggi diterima
+[ ] C4  Alamat/telefon/e-mel sekolah betul
+[ ] C5  Nama dan jawatan Pengetua betul
+[ ] C6  Blok tandatangan pencerap/guru/Pengetua
+[ ] C7  "SULIT" pada setiap halaman
+[ ] C8  Senarai penerima dan bilangan salinan
+[ ] C9  Nama fail laporan standard
+[ ] C10 PDF contoh dicetak dan diluluskan Pengetua
+
+D. KALENDAR DAN KITARAN
+--------------------------------------------------------------------
+[ ] D1  Nama kitaran: ______________________________
+[ ] D2  Kitaran 1: ____________ hingga ____________
+[ ] D3  Kitaran 2: ____________ hingga ____________
+[ ] D4  Kitaran 3 (jika ada): ____________ hingga ____________
+[ ] D5  Tempoh cerapan setiap guru: ____ minggu
+[ ] D6  Tarikh larangan (peperiksaan/cuti/program)
+[ ] D7  Tarikh maklum balas kepada guru
+[ ] D8  Kalendar disahkan Pengetua
+
+E. DATA GURU, PENCERAP DAN PANITIA
+--------------------------------------------------------------------
+[ ] E1  Senarai guru lengkap (nama/panitia/jawatan/status)
+[ ] E2  Senarai pencerap lengkap (nama/jawatan)
+[ ] E3  Senarai panitia dan ketua panitia
+[ ] E4  Tiada nama pendua
+[ ] E5  Ejaan nama diseragamkan
+[ ] E6  Guru berpindah/bersara ditanda arkib
+[ ] E7  Tiada nombor kad pengenalan guru
+[ ] E8  Tiada data murid
+[ ] E9  Fail CSV UTF-8 dan tajuk lajur betul
+[ ] E10 Senarai akhir dicetak dan ditandatangani
+
+Bilangan guru: ______  Pencerap: ______  Panitia: ______
+
+F. PERANTI DAN PERSEKITARAN LOCAL
+--------------------------------------------------------------------
+[ ] F1  Satu peranti sekolah; tidak dikongsi
+[ ] F2  Windows 10/11; 8 GB RAM; 5 GB kosong
+[ ] F3  Chrome/Edge terkini
+[ ] F4  Pencetak A4 diuji
+[ ] F5  Pengecas/UPS disediakan
+[ ] F6  Akaun Windows khas TILIK 27
+[ ] F7  Kata laluan kukuh
+[ ] F8  Kunci skrin 5 minit atau kurang
+[ ] F9  BitLocker/penyulitan peranti aktif (atau alternatif dicatat)
+[ ] F10 Kunci pemulihan BitLocker disimpan selamat
+[ ] F11 Windows/Defender dikemas kini sebelum ujian
+[ ] F12 Folder aplikasi: C:\TILIK27\app
+[ ] F13 Folder sandaran: C:\TILIK27\sandaran
+[ ] F14 Kedua-dua folder BUKAN dalam OneDrive/Google Drive
+[ ] F15 Kebenaran folder hanya Pengetua/operator
+[ ] F16 Python 3.9+ dipasang sebelum ujian
+[ ] F17 Tiada pakej pip diperlukan
+[ ] F18 Pelayar tiada sync dan extension berisiko
+[ ] F19 Remote access dimatikan
+[ ] F20 Tiada port forwarding
+[ ] F21 URL tetap: http://127.0.0.1:8080 (bukan localhost)
+[ ] F22 Tiada muat turun pakej/npx semasa mula
+[ ] F23 Satu alamat sahaja digunakan sepanjang ujian
+
+G. KESELAMATAN DAN PRIVASI
+--------------------------------------------------------------------
+[ ] G1  Peranti sentiasa dikunci bila ditinggalkan
+[ ] G2  Dokumen SULIT disimpan dalam kabinet
+[ ] G3  Tiada data melalui e-mel/WhatsApp/Telegram
+[ ] G4  Tiada sandaran dalam awan
+[ ] G5  Tiada data murid
+[ ] G6  Data guru minimum sahaja
+[ ] G7  Akses guru/panitia ikut dasar
+[ ] G8  Prosedur insiden diketahui
+[ ] G9  Nombor hubungan sokongan diedarkan
+[ ] G10 Borang C (local) ditandatangani
+
+H. KESEDIAAN SISTEM - P0
+--------------------------------------------------------------------
+[ ] H1  Penjana jadual tidak menduplikasi
+[ ] H2  Pemulihan mengganti/menggabung dengan validasi
+[ ] H3  ID/nama di-escape sebelum innerHTML
+[ ] H4  Tiada padam keras; guna arkib
+[ ] H5  Skor lengkap wajib sebelum hantar
+[ ] H6  Audit tambah-sahaja berfungsi
+[ ] H7  Instrumen rasmi dimuatkan (bukan placeholder)
+[ ] H8  Pelayan hanya 127.0.0.1, port 8080
+[ ] H9  Sandaran automatik sebelum pulih
+[ ] H10 Ujian unit lulus
+[ ] H11 Versi sistem dikunci/tag
+[ ] H12 Data ujian berasingan daripada data sebenar
+
+I. UJIAN FUNGSI PENUH (data rekaan)
+--------------------------------------------------------------------
+[ ] I1  Mula, navigasi, tetapan dan muat semula berfungsi
+[ ] I2  Tambah/edit/arkib/cari guru
+[ ] I3  Tambah pencerap
+[ ] I4  Import CSV: pratonton, ralat baris, pendua
+[ ] I5  Jadual: pratonton, 120 rekod, tiada pendua
+[ ] I6  Konflik pencerap disekat
+[ ] I7  Skor, peratus dan band betul
+[ ] I8  Draf kekal; hantar tanpa lengkap ditolak
+[ ] I9  Rekod dihantar dikunci
+[ ] I10 Laporan individu/guru/panitia/eksekutif
+[ ] I11 Cetakan A4 tidak terpotong
+[ ] I12 Eksport CSV selamat formula
+[ ] I13 Sandaran dan pulih ganti/gabung
+[ ] I14 Fail rosak ditolak tanpa perubahan
+[ ] I15 Audit setiap mutasi dan halaman audit
+[ ] I16 Tahun baharu: sejarah kekal
+[ ] I17 Instrumen v2: rekod v1 kekal
+[ ] I18 Tiada ralat konsol
+[ ] I19 Tiada permintaan domain luar
+[ ] I20 Telefon tidak boleh akses sistem
+[ ] I21 Dua tab tidak menghilangkan data
+[ ] I22 412px, 48px, papan kekunci, zoom 200%
+
+Bilangan ujian: ____   Lulus: ____   Gagal: ____   Tidak diuji: ____
+
+J. UJIAN KEBERKESANAN (Pengetua sendiri)
+--------------------------------------------------------------------
+[ ] J1  Dashboard: 3 soalan dijawab < 10 saat
+[ ] J2  Cari guru belum dicerap < 30 saat
+[ ] J3  Sahkan 5 laporan < 10 minit
+[ ] J4  Cetak laporan individu < 1 minit
+[ ] J5  Buat sandaran < 2 minit
+[ ] J6  5/5 tugasan tanpa bantuan
+[ ] J7  Keyakinan Pengetua >= 4/5
+[ ] J8  3 guru semak laporan; >= 2 faham
+[ ] J9  Tiada ralat kehilangan data
+[ ] J10 Borang B ditandatangani
+
+K. SANDARAN DAN PEMULIHAN
+--------------------------------------------------------------------
+[ ] K1  Sandaran penuh dibuat
+[ ] K2  Nama fail dan saiz dicatat
+[ ] K3  Fail sandaran dalam folder setempat
+[ ] K4  Checksum SHA-256 direkod
+[ ] K5  Pulih pada profil baharu peranti sama
+[ ] K6  Bilangan guru/cerapan tepat
+[ ] K7  Laporan selepas pulih sama
+[ ] K8  Audit RESTORE direkod
+[ ] K9  Fail rosak ditolak
+[ ] K10 Masa pemulihan < 15 minit
+[ ] K11 Peringatan sandaran berfungsi
+[ ] K12 Jadual sandaran mingguan ditetapkan
+
+Masa pemulihan: ______ minit
+
+L. CETAKAN
+--------------------------------------------------------------------
+[ ] L1  A4, margin default, Chrome
+[ ] L2  A4, margin default, Edge
+[ ] L3  Logo dan letterhead muncul
+[ ] L4  "SULIT" pada setiap halaman
+[ ] L5  Header jadual berulang
+[ ] L6  Blok tandatangan tidak terpisah
+[ ] L7  Angka sama dengan skrin
+[ ] L8  Hitam putih masih jelas
+[ ] L9  Tiada butang/navigasi dalam cetakan
+[ ] L10 Nama fail standard
+
+M. BUKTI, KEPUTUSAN DAN TANDATANGAN
+--------------------------------------------------------------------
+[ ] M1  Borang A (input) lengkap
+[ ] M2  Borang B (UAT) lengkap
+[ ] M3  Borang C (local + drill) lengkap
+[ ] M4  Matriks ujian dan bukti disimpan
+[ ] M5  Tangkapan skrin Network/Console disimpan
+[ ] M6  Fail sandaran + checksum disimpan
+[ ] M7  Contoh laporan bercetak disimpan
+[ ] M8  Senarai isu dan status disimpan
+[ ] M9  Tiada P0 terbuka
+[ ] M10 Tiada P1 terbuka
+[ ] M11 P2 ada workaround bertulis
+[ ] M12 Borang D (go/no-go) ditandatangani
+
+--------------------------------------------------------------------
+CATATAN ISU (!)
+--------------------------------------------------------------------
+1. _______________________________________________________________
+2. _______________________________________________________________
+3. _______________________________________________________________
+4. _______________________________________________________________
+5. _______________________________________________________________
+
+--------------------------------------------------------------------
+KEPUTUSAN
+--------------------------------------------------------------------
+[ ] LULUS - boleh teruskan ke semakan go-live
+[ ] LULUS BERSYARAT - betulkan item: __________________________
+[ ] TIDAK LULUS - sebab: ________________________________________
+
+Tarikh semakan semula: ____________________
+
+Pengetua       : ______________________  Tarikh: __________
+PK Pentadbiran : ______________________  Tarikh: __________
+Operator data  : ______________________  Tarikh: __________
+Pembangun      : ______________________  Tarikh: __________
+
+====================================================================
+Selepas checklist ini LULUS, guna SEMAKAN-GO-LIVE.txt untuk
+semakan akhir sebelum Kitaran 1.
+Simpan borang ini dalam fail SULIT TILIK 27 selama 3 tahun.
+====================================================================

@@ -1,0 +1,118 @@
+====================================================================
+SOALAN UNTUK MESYUARAT PENGETUA
+TILIK 27 - SISTEM CERAPAN PdP SMK JUGRA
+Tarikh: ____________   Masa: ____________   Tempat: ____________
+Hadir: Pengetua, PK Pentadbiran, Penyelaras ICT
+====================================================================
+
+ARAHAN
+Jawab soalan di bawah. Tanda pilihan atau tulis jawapan.
+Cadangan disertakan untuk memudahkan keputusan.
+====================================================================
+
+1. PENGESAHAN PERANTI
+--------------------------------------------------------------------
+Keputusan v1.0: satu peranti sekolah; tiada pemindahan data antara
+peranti, tiada peranti lapangan, tiada pelayan.
+  [ ] Saya bersetuju
+  [ ] Tidak - sebab: ____________________________________________
+
+Nota: keperluan multi-peranti memerlukan fasa dan kelulusan berasingan.
+Sebab: __________________________________________________________
+
+2. INSTRUMEN RASMI
+--------------------------------------------------------------------
+Soalan: Di mana fail instrumen rasmi PdP?
+  [ ] Ada - fail: ______________________________________________
+  [ ] Perlu disediakan oleh: ___________________________________
+  [ ] Guna instrumen sedia ada sekolah
+
+Tarikh terima: ____________
+Nota: Instrumen mesti ada rubrik, pemberat dan band.
+
+3. FORMAT LAPORAN
+--------------------------------------------------------------------
+Soalan: Adakah contoh laporan lama/format rasmi sekolah?
+  [ ] Ada - fail: ______________________________________________
+  [ ] Ikut format cadangan TILIK 27
+  [ ] Perlu kelulusan PPD/JPN
+
+Logo sekolah: [ ] Ada  [ ] Perlu diambil
+Letterhead:   [ ] Ada  [ ] Perlu disediakan
+
+4. KITARAN DAN TARIKH
+--------------------------------------------------------------------
+Kitaran 2027:
+  Cerapan 1: ____________ hingga ____________
+  Cerapan 2: ____________ hingga ____________
+  Cerapan 3: ____________ hingga ____________  (jika ada)
+
+Hari cerapan: [ ] Isnin-Jumaat  [ ] Hari tertentu: ____________
+Slot masa: ______________________________________________________
+
+5. TEMPOH SIMPAN DATA
+--------------------------------------------------------------------
+  [ ] 1 tahun
+  [ ] 3 tahun (cadangan)
+  [ ] 5 tahun
+  [ ] Ikut dasar KPM: __________________________________________
+
+6. KLASIFIKASI DOKUMEN
+--------------------------------------------------------------------
+  [ ] SULIT (cadangan)
+  [ ] TERHAD
+  [ ] Lain: ____________________________________________________
+
+7. FOLDER SANDARAN
+--------------------------------------------------------------------
+  [ ] Folder setempat pada peranti (cadangan)
+  [ ] Lain: ____________________________________________________
+
+Nota: sandaran setempat tidak melindungi kegagalan peranti.
+Kekerapan: [ ] Mingguan  [ ] Selepas setiap kitaran  [ ] Bulanan
+
+8. AKSES GURU
+--------------------------------------------------------------------
+Soalan: Bolehkah guru melihat laporan sendiri?
+  [ ] Ya - PDF bercetak (cadangan)
+  [ ] Tidak - hanya Pengetua/PK
+
+9. EKSPORT WORD
+--------------------------------------------------------------------
+  [ ] Tidak perlu - PDF cukup (cadangan)
+  [ ] Perlu - untuk suntingan pihak lain
+
+10. APLIKASI BOLEH PASANG (PWA)
+--------------------------------------------------------------------
+  [ ] Ya - untuk offline (cadangan)
+  [ ] Tidak - guna pelayar sahaja
+
+11. CHATBOT
+--------------------------------------------------------------------
+  [ ] Tidak perlu (cadangan)
+  [ ] Perlu - kegunaan: ________________________________________
+
+12. MOD PAPARAN SAHAJA
+--------------------------------------------------------------------
+  [ ] Ya - untuk mesyuarat (cadangan)
+  [ ] Tidak perlu
+
+13. LAIN-LAIN KEPERLUAN
+--------------------------------------------------------------------
+________________________________________________________________
+________________________________________________________________
+________________________________________________________________
+
+====================================================================
+KEPUTUSAN MESYUARAT
+====================================================================
+Skop v1.0 diluluskan:        [ ] Ya   [ ] Tidak
+Jalur masa:                  [ ] 6 minggu   [ ] 8 minggu   [ ] Lain
+Pemilik data:                __________________________________
+Operator sandaran:           __________________________________
+Tarikh semakan semula:       __________________________________
+
+Tandatangan Pengetua:        __________________________________
+Nama:                        __________________________________
+Tarikh:                      __________________________________
+====================================================================
