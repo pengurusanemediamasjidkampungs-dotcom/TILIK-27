@@ -110,6 +110,8 @@ tilik27/
 ├── sw.js
 ├── run.bat
 ├── stop.bat
+├── tools/
+│   └── server.ps1
 ├── AGENTS.md
 ├── PELAN.txt
 ├── config/

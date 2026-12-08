@@ -61,7 +61,7 @@ Gerbang: Pengetua menandatangani skop dan checklist persediaan ([14-PERSEDIAAN-P
 | # | Tugas | Fail | Kriteria |
 |---|---|---|---|
 | F1-1 | `git init`, `.gitignore`, tag baseline | root | Commit pertama |
-| F1-2 | Betulkan `run.bat` (8080, bind local), `stop.bat` | `run.bat` | Ujian port |
+| F1-2 | Betulkan `run.bat` (8080, bind local), `stop.bat` | `run.bat`, `stop.bat`, `tools/server.ps1` | Ujian port | Selesai |
 | F1-3 | Teks UI ke `app.ui` | `config/app.json`, komponen | Tiada teks UI ditanam |
 | F1-4 | Entiti/medan daripada config | `components.js` | Tukar config tidak rosak |
 | F1-5 | `repo.js` + audit | `core/repo.js`, `audit.js` | Setiap mutasi diaudit |

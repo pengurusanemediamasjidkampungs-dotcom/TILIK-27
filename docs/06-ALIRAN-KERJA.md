@@ -380,7 +380,7 @@ Peraturan:
 | Data rosak | Pulih daripada sandaran terakhir; audit |
 | Dua tab terbuka | Tab kedua diminta muat semula; elak tulis serentak |
 | Pelayar ditutup semasa draf | Draf terakhir dipulihkan |
-| Port 8080 sibuk | `run.bat` cadang port lain atau hentikan proses |
+| Port 8080 sibuk | `run.bat` papar PID pemilik dan berhenti; tidak membunuh proses itu |
 | Cetakan terpotong | Guna Chrome/Edge; semak margin A4 |
 | Logo tidak muncul | Pastikan `assets/logo.png` wujud; muat semula |
 | Nama pendua | Gunakan nama penuh + jawatan; sistem menolak pendua |

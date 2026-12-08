@@ -328,16 +328,17 @@ Pada akhir proses ini, Pengetua akan memegang:
 **Ujian mula:**
 
 1. Dwiklik `run.bat`.
-2. Tunggu sehingga tetingkap menunjukkan pelayan sedia.
-3. Buka `http://127.0.0.1:8080`.
-4. Jika `run.bat` meminta muat turun atau menggunakan `npx`, **hentikan** — itu bukan 100% local.
-5. Jangan tutup tetingkap pelayan semasa menggunakan sistem.
+2. `run.bat` memulakan pelayan pada `http://127.0.0.1:8080` dan membuka pelayar sendiri selepas pelayan sedia.
+3. Jika port 8080 dipegang aplikasi lain, `run.bat` memaparkan PID dan arahan proses itu, kemudian berhenti. Ia **tidak** membunuh proses tersebut.
+4. Untuk menghentikan pelayan TILIK 27, dwiklik `stop.bat`. Ia hanya menghentikan proses milik folder ini.
+5. Jika `run.bat` meminta muat turun atau menggunakan `npx`, **hentikan** — itu bukan 100% local.
+6. Jangan tutup tetingkap pelayan semasa menggunakan sistem.
 
-> Versi semasa `run.bat` menggunakan port 3030. Selepas pembetulan F1, port mesti 8080 dan hanya `127.0.0.1`. Untuk ujian, sahkan URL yang dipaparkan oleh pelayan dan pastikan ia bukan alamat IP rangkaian.
+> Alamat rasmi: `http://127.0.0.1:8080`.
 >
-> **Penting:** IndexedDB terikat pada alamat. Data yang dimasukkan pada `localhost:3030` tidak akan muncul pada `127.0.0.1:8080`. Jangan masukkan data sebenar sebelum alamat akhir dikunci. Gunakan satu alamat sahaja sepanjang ujian.
+> **Penting:** IndexedDB terikat pada alamat. Data yang dimasukkan pada alamat lain (contoh `localhost` atau port lain) tidak akan muncul pada `127.0.0.1:8080`. Jangan masukkan data sebenar sebelum alamat akhir dikunci.
 >
-> Jika pelayan dimulakan secara manual, gunakan: `py -m http.server 8080 --bind 127.0.0.1`.
+> Jika pelayan dimulakan secara manual, gunakan: `py -3 -m http.server 8080 --bind 127.0.0.1`.
 
 ---
 

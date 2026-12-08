@@ -15,12 +15,12 @@ Dokumen ini menerangkan sistem **sebagaimana adanya** pada 9 Disember 2026. Ia m
 | Framework | Tiada |
 | Pangkalan data | IndexedDB dalam pelayar (`tilik`) |
 | Pelayan | `python -m http.server` melalui `run.bat` |
-| Port | `3030` dalam `run.bat`; `8080` dalam `AGENTS.md` dan `docs/README.md` |
+| Port | `8080`, bind `127.0.0.1` sahaja (dibetulkan dalam F1-2) |
 | Halaman | 5 (dashboard, data, jadual, cerapan, laporan) |
 | Entiti | 3 (guru, pencerap, cerapan) |
 | Instrumen | 1 contoh placeholder |
 | Ujian | Tiada |
-| Git | Tiada repositori |
+| Git | Repositori setempat, tiada remote (F1-1) |
 | Log masuk | Tiada |
 | Audit | Tiada |
 | Sandaran | Muat turun JSON; pulih secara gabung |
@@ -33,7 +33,11 @@ Dokumen ini menerangkan sistem **sebagaimana adanya** pada 9 Disember 2026. Ia m
 ```text
 tilik27/
 ├── index.html                     Cangkerang aplikasi
-├── run.bat                        Pelayan ujian + buka pelayar
+├── run.bat                        Mulakan pelayan + buka pelayar
+├── stop.bat                       Hentikan pelayan TILIK 27 sahaja
+├── tools/
+│   └── server.ps1                 Pengurus pelayan (start/stop/status)
+├── .gitignore                     Pengecualian Git setempat
 ├── AGENTS.md                      Peraturan projek
 ├── PELAN.txt                      Ringkasan pelan (baharu)
 ├── config/
@@ -88,8 +92,10 @@ tilik27/
 
 ```text
 run.bat
-  -> py -m http.server 3030
-  -> buka http://localhost:3030
+  -> tools/server.ps1 start
+  -> py -3 -m http.server 8080 --bind 127.0.0.1
+  -> tunggu port sedia, sahkan proses milik folder ini
+  -> buka http://127.0.0.1:8080
   -> index.html
   -> app.js:
        1. fetch config/app.json + config/entities.json
