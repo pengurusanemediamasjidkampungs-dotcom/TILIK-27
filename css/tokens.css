@@ -1,8 +1,25 @@
 /* Token Devora. Ubah di sini sahaja; jangan letak nilai mentah dalam komponen. */
 :root{
+  color-scheme:light;
   --font:"DM Sans",system-ui,sans-serif;
   --fs-sm:13px; --fs-base:16px; --fs-lg:19px; --fs-xl:24px; --fs-kpi:34px;
   --text:#17140d; --text-2:#5e594f; --surface:#fffdf8; --strong:#f6e3d7; --line:#17140d; --ok:#1d6b43; --danger:#a32424; --accent:#17140d; --on-accent:#fffdf8;
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --touch:48px;
   --r-sm:9px; --r-lg:12px; --shadow:4px 4px 0 0 var(--line); --shadow-sm:3px 3px 0 0 var(--line); --t:150ms;
+}
+
+/* Tema gelap: semua warna ditukar serentak supaya tiada teks putih atas latar putih. */
+:root[data-tema="gelap"]{
+  color-scheme:dark;
+  --text:#f5efe4; --text-2:#c8bfae; --surface:#14120e; --strong:#221d16; --line:#ece4d6; --ok:#58c98f; --danger:#ff8f85; --accent:#f5efe4; --on-accent:#14120e;
+  --shadow:4px 4px 0 0 #000; --shadow-sm:3px 3px 0 0 #000;
+}
+
+/* Cetakan sentiasa hitam atas putih, walaupun skrin dalam tema gelap. */
+@media print{
+  :root, :root[data-tema="gelap"]{
+    color-scheme:light;
+    --text:#000; --text-2:#333; --surface:#fff; --strong:#fff; --line:#000; --ok:#000; --danger:#000; --accent:#000; --on-accent:#fff;
+    --shadow:none; --shadow-sm:none;
+  }
 }

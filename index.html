@@ -4,11 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TILIK 27</title>
+<script src="core/tema.js"></script>
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/base.css">
 </head>
 <body>
-<header class="appbar"><strong data-text="app.name"></strong><span data-text="app.school"></span></header>
+<header class="appbar">
+  <span class="brand"><strong data-text="app.name"></strong><span data-text="app.school"></span></span>
+  <span class="appbar-actions">
+    <button class="btn ghost sm" id="btn-tetapan" type="button" aria-haspopup="dialog">Tema</button>
+    <span class="clock" role="group" aria-label="Masa dan tarikh semasa">
+      <time id="jam-masa" class="clock-time">--:--:-- --</time>
+      <time id="jam-tarikh" class="clock-date">--</time>
+    </span>
+  </span>
+</header>
 <main id="main" tabindex="-1"></main>
 <nav id="nav" aria-label="Menu utama"></nav>
 <div id="print" hidden></div>

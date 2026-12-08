@@ -1,10 +1,14 @@
 import { openStore } from './store.js';
 import { mount, get } from './components.js';
+import { startClock } from './clock.js';
+import { startTetapan } from './settings.js';
 const j = async u => { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
 const main = document.getElementById('main'), nav = document.getElementById('nav');
 try {
   const cfg = await j('config/app.json'), ent = await j('config/entities.json');
   document.title = cfg.app.name;
+  startClock();
+  startTetapan();
   const store = await openStore('tilik', Object.keys(ent));
   const ctx = { cfg, ent, store, j };
   nav.innerHTML = cfg.pages.map(p => `<a href="#/${p.id}" data-id="${p.id}">${p.label}</a>`).join('');
