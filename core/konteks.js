@@ -89,6 +89,7 @@ export async function petaKonteks(ctx, pilihan = {}) {
 
   const senaraiEntiti = [];
   for (const [key, def] of Object.entries(ctx.ent || {})) {
+    if (key === 'audit') continue;
     senaraiEntiti.push({
       key,
       label: def?.label || key,

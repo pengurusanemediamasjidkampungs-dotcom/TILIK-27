@@ -57,6 +57,11 @@ try {
 
   startClock();
 
+  // PWA: service worker membenarkan aplikasi dibuka offline dan dipasang pada telefon.
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* diabaikan */ });
+  }
+
   const store = await openStore('tilik', Object.keys(ent));
   const ctx = { cfg, ent, store, j };
 

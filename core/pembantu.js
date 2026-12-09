@@ -92,6 +92,7 @@ async function jawapanMasa(ctx, q) {
 async function jawapanSistem(ctx) {
   const senaraiEntiti = [];
   for (const [key, def] of Object.entries(ctx.ent || {})) {
+    if (key === 'audit') continue;
     senaraiEntiti.push({ key, label: def?.label || key, rows: await ctx.store.all(key) });
   }
   const cfg = ctx.cfg;
@@ -129,7 +130,7 @@ function jawapanGuru(g, a, cfg) {
   const purata = skor.length ? Math.round(skor.reduce((x, y) => x + y, 0) / skor.length) : 0;
   const baris = [
     `Guru: ${g.nama}`,
-    `Panitia: ${nama(g.panjitia)} · Jawatan: ${nama(g.jawatan)}`,
+    `Panitia: ${nama(g.panitia)} · Jawatan: ${nama(g.jawatan)}`,
     `Cerapan selesai: ${selesai.length} daripada ${(cfg.cycles || []).length} kitaran${skor.length ? ` · Purata ${purata}%` : ''}`
   ];
   if (selesai.length) {
@@ -161,7 +162,7 @@ function jawapanBelum(a) {
   if (!a.guruBelum.length) return 'Semua guru sudah mempunyai sekurang-kurangnya satu cerapan selesai.';
   return [
     `Guru belum ada sebarang cerapan selesai: ${a.guruBelum.length}`,
-    senarai(a.guruBelum, g => `• ${nama(g.nama)}${g.panjitia ? ` · ${g.panjitia}` : ''} — ${g.baki} kitaran berbaki`, 10),
+    senarai(a.guruBelum, g => `• ${nama(g.nama)}${g.panitia ? ` · ${g.panitia}` : ''} — ${g.baki} kitaran berbaki`, 10),
     a.guruBelum.length > 10 ? `…dan ${a.guruBelum.length - 10} lagi.` : '',
     'Buka halaman Jadual atau Cerapan untuk meneruskan.'
   ].filter(Boolean).join('\n');

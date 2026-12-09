@@ -167,6 +167,8 @@ try {
   lapor('Menu sheet berikon', await tunggu(`document.getElementById('menu-sheet')?.open === true`) && await nilai(`(() => { const a = [...document.querySelectorAll('#menu-links a')]; return a.length === ${APP.pages.length} && a.every(x => x.querySelector('.menu-ikon svg.nav-svg')); })()`));
   await klik('[data-tutup-menu]');
   await tunggu(`!document.getElementById('menu-sheet')?.open`);
+  lapor('Hero tindakan seterusnya', await nilai(`(() => { const t = document.querySelector('.tindakan'); return !!t && /Tindakan seterusnya/.test(t.textContent) && !!t.querySelector('a.btn'); })()`));
+  lapor('Papan analisis dimuat', await tunggu(`/Analisis cerapan/.test(document.querySelector('.papan')?.textContent || '')`));
   lapor('Jam navbar di tengah', await nilai(`(() => {
     const c = document.querySelector('.appbar-clock');
     if (!c) return false;
@@ -351,6 +353,10 @@ try {
   await klik('[data-cd-reset]');
 
   // Susun atur sempit
+  await hantar('Emulation.setDeviceMetricsOverride', { width: 360, height: 800, deviceScaleFactor: 1, mobile: true });
+  await tidur(500);
+  lapor('360px tanpa skrol mendatar', await nilai(`document.documentElement.scrollWidth === innerWidth`));
+  lapor('Label bar bawah muat pada 360px', await nilai(`[...document.querySelectorAll('#nav a')].every(a => a.scrollWidth <= a.clientWidth + 1)`));
   await hantar('Emulation.setDeviceMetricsOverride', { width: 320, height: 800, deviceScaleFactor: 1, mobile: true });
   await tidur(600);
   lapor('320px tanpa skrol mendatar', await nilai(`document.documentElement.scrollWidth === innerWidth`));
@@ -459,6 +465,7 @@ try {
   })`);
   await hantar('Page.navigate', { url: `${BASE}/#/cerapan` });
   lapor('Borang cerapan dimuat', await tunggu(`!!document.querySelector('#ct')`));
+  lapor('Rubrik dipaparkan pada item', await nilai(`(() => { const h = document.querySelector('#form .item .hint'); return !!h && h.textContent.includes('Tiada perancangan'); })()`));
   lapor('Butang guna draf dipaparkan', await nilai(`!!document.querySelector('#ct-draf')`));
   await nilai(`document.querySelector('#ct-draf')?.click(); true`);
   lapor('Draf masuk ke medan catatan', await nilai(`(() => {
@@ -532,6 +539,87 @@ try {
   lapor('HTML berbahaya kekal teks', await nilai(`(() => { const b = document.querySelector('.chat-msg.bot .chat-bubble'); return !!b && !b.querySelector('script') && !b.textContent.includes('**tebal**'); })()`));
   lapor('Buih panjang tidak melimpah', await nilai(`(() => { const b = document.querySelector('.chat-msg.bot .chat-bubble'); const s = document.querySelector('.chat-shell'); if (!b || !s) return false; const br = b.getBoundingClientRect(); const sr = s.getBoundingClientRect(); return br.right <= sr.right + 1 && document.documentElement.scrollWidth <= innerWidth; })()`));
   lapor('Badge bar bawah dikemas kini', await nilai(`(() => { const c = document.querySelector('[data-badge="cerapan"]'); const a = document.querySelector('[data-badge-menu="aduan"]'); return !!c && !c.hidden && Number(c.textContent) >= 1 && !!a && !a.hidden && a.textContent === '1'; })()`), await nilai(`(document.querySelector('[data-badge="cerapan"]')?.textContent || '') + '/' + (document.querySelector('[data-badge-menu="aduan"]')?.textContent || '')`));
+
+  // Papan analisis guna data sebenar yang di-seed.
+  await hantar('Page.navigate', { url: `${BASE}/?analisis=1#/dashboard` });
+  await tunggu(`!!document.querySelector('.papan .analisis-baris')`);
+  lapor('Papan analisis guna data sebenar', await nilai(`(() => { const p = document.querySelector('.papan'); const t = document.querySelector('.tindakan'); return !!p && p.textContent.includes('Sains') && p.textContent.includes(${JSON.stringify(APP.cycles[0])}) && !!t?.querySelector('a.btn'); })()`));
+
+  // Eksport Word laporan.
+  await nilai(`new Promise((res, rej) => {
+    const r = indexedDB.open('tilik');
+    r.onsuccess = () => {
+      const db = r.result;
+      const tx = db.transaction(['cerapan'], 'readwrite');
+      tx.objectStore('cerapan').put({ id: 'harness-word', guru: 'Ahmad Zulkarnain', pencerap: 'Puan Rohana', kitaran: ${JSON.stringify(APP.cycles[0])}, tarikh: '2027-02-14', status: 'selesai', peratus: 88, band: 'Baik', catatan: 'Pengajaran baik.' });
+      tx.oncomplete = () => { db.close(); res(true); };
+      tx.onerror = () => rej(tx.error);
+    };
+    r.onerror = () => rej(r.error);
+  })`);
+  await hantar('Page.navigate', { url: `${BASE}/#/laporan` });
+  await tunggu(`!!document.querySelector('[data-act="word"]')`);
+  lapor('Eksport Word tersedia', await nilai(`!!document.querySelector('[data-word]') && !!document.querySelector('[data-act="word"]')`));
+  await nilai(`document.querySelector('[data-act="word"]')?.click(); true`);
+  await tidur(450);
+
+  // Status sandaran, padam lembut ke tong, dan pulihkan.
+  await nilai(`new Promise((res, rej) => {
+    const r = indexedDB.open('tilik');
+    r.onsuccess = () => {
+      const db = r.result;
+      const tx = db.transaction(['guru'], 'readwrite');
+      tx.objectStore('guru').put({ id: 'harness-buang', nama: 'Guru Buang', panitia: 'Sains' });
+      tx.oncomplete = () => { db.close(); res(true); };
+      tx.onerror = () => rej(tx.error);
+    };
+    r.onerror = () => rej(r.error);
+  })`);
+  await hantar('Page.navigate', { url: `${BASE}/#/data` });
+  await tunggu(`!!document.querySelector('.sandaran-status')`);
+  lapor('Status sandaran dipaparkan', await nilai(`/Belum ada sandaran|Sandaran terakhir/.test(document.querySelector('.sandaran-status')?.textContent || '')`));
+  await nilai(`window.confirm = () => true; [...document.querySelectorAll('[data-entity="guru"] [data-act="del"]')].find(b => b.closest('tr')?.textContent.includes('Guru Buang'))?.click(); true`);
+  lapor('Padam lembut ke tong kitar semula', await tunggu(`(() => { const guru = document.querySelector('[data-entity="guru"]')?.textContent || ''; const tong = [...document.querySelectorAll('[data-c="tong"] li')].map(x => x.textContent).join(' '); return !guru.includes('Guru Buang') && tong.includes('Guru Buang'); })()`));
+  await nilai(`[...document.querySelectorAll('[data-c="tong"] li')].find(x => x.textContent.includes('Guru Buang'))?.querySelector('[data-tong-pulih]')?.click(); true`);
+  lapor('Tong boleh dipulihkan', await tunggu(`/Guru Buang/.test(document.querySelector('[data-entity="guru"]')?.textContent || '')`));
+  await nilai(`document.querySelector('[data-c="backup"] [data-act="out"]')?.click(); true`);
+  await tidur(450);
+  lapor('Sandaran direkodkan cap masanya', await nilai(`!!localStorage.getItem('tilik.sandaran.terakhir') && /Sandaran terakhir/.test(document.querySelector('.sandaran-status')?.textContent || '')`));
+  lapor('Import CSV berfungsi', await nilai(`(async () => {
+    const mod = await import('./core/import.js');
+    const ent = await (await fetch('config/entities.json', { cache: 'no-store' })).json();
+    const fields = ent.guru.fields.filter(f => f.type !== 'foto');
+    const rows = await mod.bacaFail(new File(['Nama;Panitia;Jawatan\\nGuru Import;Sains;Guru\\n'], 'guru.csv'));
+    const { map, data } = mod.susunBaris(rows, fields);
+    const hasil = mod.gabungRekod([], data, map, fields);
+    return hasil.tambah.length === 1 && hasil.tambah[0].nama === 'Guru Import' && hasil.tambah[0].panitia === 'Sains';
+  })()`));
+  lapor('Sandaran dan pulih bergabung', await nilai(`(async () => {
+    const ent = await (await fetch('config/entities.json', { cache: 'no-store' })).json();
+    const mod = await import('./core/store.js');
+    const api = await mod.openStore('tilik', Object.keys(ent));
+    const rec = { id: 'harness-sandaran', nama: 'Guru Sandaran', panitia: 'Sains' };
+    await api.put('guru', { ...rec }, { tanpaLog: true });
+    const dump = await api.dump();
+    await api.put('guru', { ...rec, dipadamPada: new Date().toISOString() }, { tanpaLog: true });
+    const sebelum = await api.all('guru');
+    await api.load(dump);
+    const selepas = await api.all('guru');
+    return Array.isArray(dump.guru) && !sebelum.some(g => g.id === 'harness-sandaran') && selepas.some(g => g.id === 'harness-sandaran');
+  })()`));
+  lapor('Log aktiviti direkodkan', await nilai(`new Promise(res => {
+    const r = indexedDB.open('tilik');
+    r.onsuccess = () => {
+      const db = r.result;
+      if (!db.objectStoreNames.contains('audit')) { db.close(); res(false); return; }
+      const q = db.transaction('audit').objectStore('audit').getAll();
+      q.onsuccess = () => { db.close(); res(q.result.length > 0); };
+      q.onerror = () => { db.close(); res(false); };
+    };
+    r.onerror = () => res(false);
+  })`));
+  lapor('Manifes PWA tersedia', await nilai(`fetch('manifest.webmanifest').then(r => r.json()).then(j => !!j.name && Array.isArray(j.icons) && j.icons.length >= 2).catch(() => false)`));
+  lapor('Service worker berdaftar', await tunggu(`navigator.serviceWorker.getRegistrations().then(r => r.length > 0).catch(() => false)`, 10000));
 
   lapor('Tiada ralat konsol', ralat.length === 0, ralat.slice(0, 3).join(' | '));
 

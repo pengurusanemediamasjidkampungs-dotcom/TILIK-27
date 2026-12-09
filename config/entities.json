@@ -56,5 +56,14 @@
       { "key": "dicipta", "label": "Dicipta", "type": "text" },
       { "key": "selesaiPada", "label": "Diselesaikan", "type": "text" }
     ]
+  },
+  "audit": {
+    "label": "Log aktiviti",
+    "fields": [
+      { "key": "entiti", "label": "Entiti", "type": "text" },
+      { "key": "rekodId", "label": "Rekod", "type": "text" },
+      { "key": "ringkasan", "label": "Ringkasan", "type": "text" },
+      { "key": "masa", "label": "Masa", "type": "text" }
+    ]
   }
 }

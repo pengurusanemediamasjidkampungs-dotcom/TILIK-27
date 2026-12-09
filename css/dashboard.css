@@ -1,5 +1,19 @@
 /* Dashboard: memo dan alat masa. Warna dan jarak daripada css/tokens.css. */
 
+/* ---------- Tindakan seterusnya & papan analisis ---------- */
+.tindakan{border-left:6px solid var(--accent)}
+.tindakan h2{margin:0 0 var(--s1)}
+.tindakan p{margin:0 0 var(--s3)}
+.tindakan .btn{text-decoration:none}
+.papan h2{margin:0 0 var(--s2)}
+.papan h3{margin:var(--s4) 0 var(--s2);font-size:var(--fs-base)}
+.papan h3:first-of-type{margin-top:var(--s2)}
+.analisis-baris{display:grid;grid-template-columns:minmax(90px,1fr) minmax(72px,1.2fr) auto;gap:var(--s2);align-items:center;margin:0 0 var(--s2);font-size:var(--fs-sm)}
+.analisis-label{overflow-wrap:anywhere;font-weight:600;line-height:1.35}
+.analisis-track{display:block;height:12px;border:1px solid var(--line);border-radius:999px;background:var(--strong);overflow:hidden}
+.analisis-fill{display:block;height:100%;background:var(--accent);transition:width var(--dur) var(--ease)}
+.analisis-nilai{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--text-2)}
+
 /* ---------- Memo — senarai semak ringkas ---------- */
 .memo-head{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);flex-wrap:wrap;margin-bottom:var(--s2)}
 .memo-head h2{margin:0}

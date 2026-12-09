@@ -157,7 +157,10 @@ Prasyarat: `run.bat` aktif di `http://127.0.0.1:8080`. Ujian menggunakan profil 
 - Format mesej chat: markdown subset selamat (tajuk, **tebal**, *condong*, kod, senarai, jadual paip, pautan) dipaparkan tanpa simbol tertinggal; HTML berbahaya kekal teks; buih panjang tidak melimpah keluar skrin.
 - Polish mudah alih: kad KPI padat, monogram brand daripada nama sekolah, FAB 56px dengan clearance bawah, dan ruang chat kosong yang padat.
 - Navigasi: bar bawah 5 item utama berikon dengan keadaan aktif jelas, sheet menu berikon untuk semua halaman, dan badge kiraan Cerapan tertunggak / Aduan baharu daripada config.
-- 412px dan 320px tanpa skrol mendatar; butang sentuh 48px; tiada ralat konsol. Jumlah semasa: 84 ujian lulus (2026-12-10).
+- Dashboard analisis: hero tindakan seterusnya, papan kitaran/panitia/band/liputan/terkini daripada data sebenar, dan pembetulan medan panitia.
+- Ketahanan data: padam lembut ke tong kitar semula (pulih/padam kekal), status sandaran terakhir, import CSV, pusingan sandaran–pulih, dan log aktiviti.
+- PWA: manifes web dan service worker berdaftar.
+- 412px, 360px dan 320px tanpa skrol mendatar; butang sentuh 48px; tiada ralat konsol. Jumlah semasa: 100 ujian lulus (2026-12-10).
 
 Harness keluar dengan kod 1 jika ada kegagalan.
 

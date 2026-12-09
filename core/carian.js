@@ -47,7 +47,7 @@ async function muatCarian(ctx) {
 }
 
 async function bacaSumber(ctx) {
-  const keys = Object.keys(ctx.ent || {});
+  const keys = Object.keys(ctx.ent || {}).filter(k => k !== 'audit');
   const rows = await Promise.all(keys.map(k => ctx.store.all(k).catch(() => [])));
   return keys.map((key, i) => ({ key, def: ctx.ent[key], rows: rows[i] }));
 }

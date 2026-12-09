@@ -147,7 +147,7 @@ export async function analisisData({ store, cfg, j }) {
 
   const petaPanitia = new Map();
   for (const g of guru) {
-    const nama = String(g.panjitia || '').trim() || 'Belum ditetapkan';
+    const nama = String(g.panitia || '').trim() || 'Belum ditetapkan';
     const o = petaPanitia.get(nama) || { nama, guru: 0, dijangka: 0, selesai: 0 };
     o.guru++;
     o.dijangka += kitaran.length;
@@ -175,7 +175,7 @@ export async function analisisData({ store, cfg, j }) {
   });
 
   const liputan = [
-    { label: 'Panitia guru', n: guru.filter(g => String(g.panjitia || '').trim()).length, total: guru.length },
+    { label: 'Panitia guru', n: guru.filter(g => String(g.panitia || '').trim()).length, total: guru.length },
     { label: 'Jawatan guru', n: guru.filter(g => String(g.jawatan || '').trim()).length, total: guru.length },
     { label: 'Jawatan pencerap', n: pencerap.filter(p => String(p.jawatan || '').trim()).length, total: pencerap.length }
   ];

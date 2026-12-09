@@ -108,6 +108,7 @@ plan.md               # dokumen ini
 - [x] Bar navigasi bawah 5 item utama berikon dengan keadaan aktif jelas, sheet menu berikon untuk semua halaman, dan badge kiraan Cerapan/Aduan daripada `config/app.json` (`pages[].icon`, `pages[].badge`).
 - [x] Jam randik dan kira detik dengan keadaan kekal merentas halaman (`core/alat-masa.js`).
 - [x] Harness automatik dashboard untuk memo, alat masa dan susun atur (`tools/harness.mjs`).
+- [x] Hero tindakan seterusnya dan papan analisis (kemajuan kitaran, panitia, taburan band, liputan data, cerapan terkini) daripada enjin analisis tunggal (`core/analisis.js`, komponen `tindakan` dan `papan-analisis`).
 
 ### Fasa 4 — Tetapan
 - [x] Nama sekolah, nama pendek, kod, alamat, telefon, e-mel.
@@ -140,14 +141,14 @@ plan.md               # dokumen ini
 - [x] Integrasi chatbot: aduan daripada chat ditandakan `sumber: "chat"`.
 
 ### Fasa 7 — Pengujian
-- [ ] `node --check` untuk semua JS yang diubah.
-- [ ] JSON config sah.
-- [ ] Ujian 412px, 360px dan 320px.
-- [ ] Tiada ralat konsol (termasuk favicon 404).
-- [ ] Import CSV/XLSX masih berfungsi.
-- [ ] Sandaran dan pemulihan masih menggabung.
-- [ ] Tema kekal selepas muat semula.
-- [ ] Aduan kekal selepas muat semula dan boleh dieksport/import.
+- [x] `node --check` untuk semua JS yang diubah.
+- [x] JSON config sah.
+- [x] Ujian 412px, 360px dan 320px.
+- [x] Tiada ralat konsol (termasuk favicon 404).
+- [x] Import CSV berfungsi (ujian harness); import XLSX menggunakan laluan kod sama.
+- [x] Sandaran dan pemulihan masih menggabung (ujian harness).
+- [ ] Tema kekal selepas muat semula (belum ujian automatik).
+- [ ] Aduan kekal selepas muat semula dan boleh dieksport/import (belum ujian automatik).
 
 ### Fasa 8 — Deploy
 - [ ] Commit dan push ke GitHub Pages hanya selepas pengesahan pengguna.
@@ -166,6 +167,17 @@ Manifes ini ialah rujukan pantas untuk:
 - saiz fail yang semakin membesar;
 - folder yang perlu dipecahkan atau dibersihkan;
 - fail yang perlu ditambah ke `.gitignore` jika mengandungi data sensitif.
+
+### Fasa 10 — Ketahanan, PWA dan pilihan masa depan
+- [x] Ketahanan storan: kendali `onblocked` dan `navigator.storage.persist()` dalam `core/store.js`.
+- [x] Peringatan sandaran (cap masa sandaran terakhir) dalam komponen sandaran.
+- [x] Padam lembut dan tong kitar semula (`dipadamPada`, pulih/padam kekal dari halaman Data).
+- [x] Log aktiviti peranti (entiti `audit`, dipapar dalam Tetapan; dikecualikan daripada konteks AI dan carian).
+- [x] PWA: `manifest.webmanifest`, service worker (`sw.js`) dan ikon PNG (`icons/`).
+- [ ] Peranan pengguna dan penyegerakan berbilang peranti — perlukan pelayan (Worker + storan pusat); reka bentuk semasa offline-first satu peranti.
+- [ ] Korpus pendidikan luar (RAG) dalam Worker — perlukan dokumen rasmi dan keperluan sitasi yang jelas.
+- [ ] Instrumen rasmi — item dan rubrik mesti disediakan sekolah bagi menggantikan `pdp-sample-v1`.
+- [ ] Kunci `STITCH_API_KEY` — tetapkan pada persekitaran OpenCode untuk menggunakan MCP Stitch.
 
 ## 5. Model Data Aduan
 

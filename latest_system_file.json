@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "app": "TILIK 27",
-  "generatedAt": "2026-12-09T16:39:04.913Z",
-  "generatedAtLocal": "2026-12-10 00:39:04",
+  "generatedAt": "2026-12-09T17:22:23.218Z",
+  "generatedAtLocal": "2026-12-10 01:22:23",
   "generator": "tools/manifest.js",
   "root": ".",
   "system": {
@@ -17,98 +17,98 @@
     ]
   },
   "summary": {
-    "files": 131,
-    "directories": 18,
-    "totalBytes": 28452422,
-    "totalKB": 27785.6,
-    "totalMB": 27.13,
-    "latestUpdate": "2026-12-09T16:21:29.123Z",
-    "latestUpdateLocal": "2026-12-10 00:21:29"
+    "files": 135,
+    "directories": 19,
+    "totalBytes": 28491828,
+    "totalKB": 27824.1,
+    "totalMB": 27.17,
+    "latestUpdate": "2026-12-09T17:20:02.405Z",
+    "latestUpdateLocal": "2026-12-10 01:20:02"
   },
   "latestFiles": [
     {
-      "path": "docs/10-PELAN-UJIAN.md",
-      "size": 9369,
-      "sizeKB": 9.1,
-      "mtime": "2026-12-09T16:21:29.123Z",
-      "mtimeLocal": "2026-12-10 00:21:29"
+      "path": "plan.md",
+      "size": 12983,
+      "sizeKB": 12.7,
+      "mtime": "2026-12-09T17:20:02.405Z",
+      "mtimeLocal": "2026-12-10 01:20:02"
     },
     {
-      "path": "plan.md",
-      "size": 11665,
-      "sizeKB": 11.4,
-      "mtime": "2026-12-09T16:21:29.123Z",
-      "mtimeLocal": "2026-12-10 00:21:29"
+      "path": "docs/10-PELAN-UJIAN.md",
+      "size": 9726,
+      "sizeKB": 9.5,
+      "mtime": "2026-12-09T17:20:02.334Z",
+      "mtimeLocal": "2026-12-10 01:20:02"
     },
     {
       "path": "tools/harness.mjs",
-      "size": 33762,
-      "sizeKB": 33,
-      "mtime": "2026-12-09T16:20:24.108Z",
-      "mtimeLocal": "2026-12-10 00:20:24"
+      "size": 40340,
+      "sizeKB": 39.4,
+      "mtime": "2026-12-09T17:18:53.628Z",
+      "mtimeLocal": "2026-12-10 01:18:53"
     },
     {
-      "path": "css/base.css",
-      "size": 15258,
-      "sizeKB": 14.9,
-      "mtime": "2026-12-09T16:18:42.057Z",
-      "mtimeLocal": "2026-12-10 00:18:42"
+      "path": "core/components.js",
+      "size": 26700,
+      "sizeKB": 26.1,
+      "mtime": "2026-12-09T17:18:37.853Z",
+      "mtimeLocal": "2026-12-10 01:18:37"
     },
     {
-      "path": "core/app.js",
-      "size": 8094,
-      "sizeKB": 7.9,
-      "mtime": "2026-12-09T16:18:33.627Z",
-      "mtimeLocal": "2026-12-10 00:18:33"
-    },
-    {
-      "path": "config/app.json",
-      "size": 1549,
-      "sizeKB": 1.5,
-      "mtime": "2026-12-09T16:18:09.639Z",
-      "mtimeLocal": "2026-12-10 00:18:09"
-    },
-    {
-      "path": "css/chatbot.css",
-      "size": 7154,
-      "sizeKB": 7,
-      "mtime": "2026-12-09T16:14:13.667Z",
-      "mtimeLocal": "2026-12-10 00:14:13"
-    },
-    {
-      "path": "core/chatbot.js",
-      "size": 13199,
-      "sizeKB": 12.9,
-      "mtime": "2026-12-09T16:11:20.446Z",
-      "mtimeLocal": "2026-12-10 00:11:20"
-    },
-    {
-      "path": "core/chat-format.js",
-      "size": 5922,
-      "sizeKB": 5.8,
-      "mtime": "2026-12-09T16:11:11.894Z",
-      "mtimeLocal": "2026-12-10 00:11:11"
-    },
-    {
-      "path": "core/identiti.js",
-      "size": 4087,
-      "sizeKB": 4,
-      "mtime": "2026-12-09T16:09:44.018Z",
-      "mtimeLocal": "2026-12-10 00:09:44"
-    },
-    {
-      "path": "tools/manifest.js",
-      "size": 6192,
-      "sizeKB": 6,
-      "mtime": "2026-12-09T16:07:21.231Z",
-      "mtimeLocal": "2026-12-10 00:07:21"
+      "path": "pages/setting.html",
+      "size": 407,
+      "sizeKB": 0.4,
+      "mtime": "2026-12-09T17:18:37.853Z",
+      "mtimeLocal": "2026-12-10 01:18:37"
     },
     {
       "path": "core/carian.js",
-      "size": 8076,
+      "size": 8103,
       "sizeKB": 7.9,
-      "mtime": "2026-12-09T15:07:42.838Z",
-      "mtimeLocal": "2026-12-09 23:07:42"
+      "mtime": "2026-12-09T17:18:14.693Z",
+      "mtimeLocal": "2026-12-10 01:18:14"
+    },
+    {
+      "path": "core/konteks.js",
+      "size": 9572,
+      "sizeKB": 9.3,
+      "mtime": "2026-12-09T17:18:14.693Z",
+      "mtimeLocal": "2026-12-10 01:18:14"
+    },
+    {
+      "path": "core/pembantu.js",
+      "size": 14209,
+      "sizeKB": 13.9,
+      "mtime": "2026-12-09T17:18:14.693Z",
+      "mtimeLocal": "2026-12-10 01:18:14"
+    },
+    {
+      "path": "config/entities.json",
+      "size": 3507,
+      "sizeKB": 3.4,
+      "mtime": "2026-12-09T17:18:07.126Z",
+      "mtimeLocal": "2026-12-10 01:18:07"
+    },
+    {
+      "path": "core/store.js",
+      "size": 3336,
+      "sizeKB": 3.3,
+      "mtime": "2026-12-09T17:18:07.126Z",
+      "mtimeLocal": "2026-12-10 01:18:07"
+    },
+    {
+      "path": "core/app.js",
+      "size": 8344,
+      "sizeKB": 8.1,
+      "mtime": "2026-12-09T17:16:42.852Z",
+      "mtimeLocal": "2026-12-10 01:16:42"
+    },
+    {
+      "path": "index.html",
+      "size": 2887,
+      "sizeKB": 2.8,
+      "mtime": "2026-12-09T17:16:42.852Z",
+      "mtimeLocal": "2026-12-10 01:16:42"
     }
   ],
   "byFolder": [
@@ -121,20 +121,20 @@
     {
       "folder": "core",
       "files": 30,
-      "size": 201872,
-      "sizeKB": 197.1
+      "size": 215975,
+      "sizeKB": 210.9
     },
     {
       "folder": "docs",
       "files": 19,
-      "size": 186249,
-      "sizeKB": 181.9
+      "size": 186606,
+      "sizeKB": 182.2
     },
     {
       "folder": "config",
       "files": 10,
-      "size": 106117,
-      "sizeKB": 103.6
+      "size": 106435,
+      "sizeKB": 103.9
     },
     {
       "folder": "worker",
@@ -145,58 +145,64 @@
     {
       "folder": "tools",
       "files": 6,
-      "size": 60707,
-      "sizeKB": 59.3
+      "size": 67285,
+      "sizeKB": 65.7
     },
     {
       "folder": "css",
       "files": 7,
-      "size": 42419,
-      "sizeKB": 41.4
+      "size": 43354,
+      "sizeKB": 42.3
     },
     {
       "folder": "(akar)",
-      "files": 11,
-      "size": 23370,
-      "sizeKB": 22.8
+      "files": 13,
+      "size": 28446,
+      "sizeKB": 27.8
+    },
+    {
+      "folder": "icons",
+      "files": 2,
+      "size": 11769,
+      "sizeKB": 11.5
     },
     {
       "folder": "pages",
       "files": 8,
-      "size": 3128,
-      "sizeKB": 3.1
+      "size": 3398,
+      "sizeKB": 3.3
     }
   ],
   "byExtension": [
     {
       "ext": ".json",
       "files": 44,
-      "size": 2096260,
-      "sizeKB": 2047.1
+      "size": 2096578,
+      "sizeKB": 2047.4
     },
     {
       "ext": ".js",
-      "files": 33,
-      "size": 221318,
-      "sizeKB": 216.1
+      "files": 34,
+      "size": 238550,
+      "sizeKB": 233
     },
     {
       "ext": ".md",
       "files": 20,
-      "size": 203241,
-      "sizeKB": 198.5
+      "size": 204916,
+      "sizeKB": 200.1
     },
     {
       "ext": ".html",
       "files": 9,
-      "size": 5909,
-      "sizeKB": 5.8
+      "size": 6285,
+      "sizeKB": 6.1
     },
     {
       "ext": ".css",
       "files": 7,
-      "size": 42419,
-      "sizeKB": 41.4
+      "size": 43354,
+      "sizeKB": 42.3
     },
     {
       "ext": ".txt",
@@ -213,8 +219,14 @@
     {
       "ext": ".mjs",
       "files": 3,
-      "size": 40758,
-      "sizeKB": 39.8
+      "size": 47336,
+      "sizeKB": 46.2
+    },
+    {
+      "ext": ".png",
+      "files": 2,
+      "size": 11769,
+      "sizeKB": 11.5
     },
     {
       "ext": ".example",
@@ -257,6 +269,12 @@
       "files": 1,
       "size": 691,
       "sizeKB": 0.7
+    },
+    {
+      "ext": ".webmanifest",
+      "files": 1,
+      "size": 523,
+      "sizeKB": 0.5
     },
     {
       "ext": "(tiada)",
@@ -783,12 +801,12 @@
       "path": "config/entities.json",
       "name": "entities.json",
       "ext": ".json",
-      "size": 3189,
-      "sizeKB": 3.1,
-      "mtime": "2026-12-09T07:01:01.352Z",
-      "mtimeLocal": "2026-12-09 15:01:01",
-      "lines": 61,
-      "sha256": "dee1e49a1de5a552"
+      "size": 3507,
+      "sizeKB": 3.4,
+      "mtime": "2026-12-09T17:18:07.126Z",
+      "mtimeLocal": "2026-12-10 01:18:07",
+      "lines": 70,
+      "sha256": "f4c59a4eb80377b9"
     },
     {
       "type": "file",
@@ -903,36 +921,36 @@
       "path": "core/analisis.js",
       "name": "analisis.js",
       "ext": ".js",
-      "size": 7235,
+      "size": 7233,
       "sizeKB": 7.1,
-      "mtime": "2026-12-09T05:19:48.869Z",
-      "mtimeLocal": "2026-12-09 13:19:48",
+      "mtime": "2026-12-09T17:15:09.592Z",
+      "mtimeLocal": "2026-12-10 01:15:09",
       "lines": 211,
-      "sha256": "7e0c96e34e9d4255"
+      "sha256": "5500a5a7a606fbac"
     },
     {
       "type": "file",
       "path": "core/app.js",
       "name": "app.js",
       "ext": ".js",
-      "size": 8094,
-      "sizeKB": 7.9,
-      "mtime": "2026-12-09T16:18:33.627Z",
-      "mtimeLocal": "2026-12-10 00:18:33",
-      "lines": 155,
-      "sha256": "0f2e7b25342c112e"
+      "size": 8344,
+      "sizeKB": 8.1,
+      "mtime": "2026-12-09T17:16:42.852Z",
+      "mtimeLocal": "2026-12-10 01:16:42",
+      "lines": 160,
+      "sha256": "195d7f181874ccb0"
     },
     {
       "type": "file",
       "path": "core/carian.js",
       "name": "carian.js",
       "ext": ".js",
-      "size": 8076,
+      "size": 8103,
       "sizeKB": 7.9,
-      "mtime": "2026-12-09T15:07:42.838Z",
-      "mtimeLocal": "2026-12-09 23:07:42",
+      "mtime": "2026-12-09T17:18:14.693Z",
+      "mtimeLocal": "2026-12-10 01:18:14",
       "lines": 219,
-      "sha256": "64653f04a03792c3"
+      "sha256": "b16eb28da7bc6266"
     },
     {
       "type": "file",
@@ -975,12 +993,12 @@
       "path": "core/components.js",
       "name": "components.js",
       "ext": ".js",
-      "size": 14969,
-      "sizeKB": 14.6,
-      "mtime": "2026-12-09T09:09:54.580Z",
-      "mtimeLocal": "2026-12-09 17:09:54",
-      "lines": 202,
-      "sha256": "472062f9b5bede7c"
+      "size": 26700,
+      "sizeKB": 26.1,
+      "mtime": "2026-12-09T17:18:37.853Z",
+      "mtimeLocal": "2026-12-10 01:18:37",
+      "lines": 376,
+      "sha256": "7ac2b721906e6ab4"
     },
     {
       "type": "file",
@@ -1035,12 +1053,12 @@
       "path": "core/konteks.js",
       "name": "konteks.js",
       "ext": ".js",
-      "size": 9537,
+      "size": 9572,
       "sizeKB": 9.3,
-      "mtime": "2026-12-09T15:06:28.871Z",
-      "mtimeLocal": "2026-12-09 23:06:28",
-      "lines": 231,
-      "sha256": "25023e04ab89aa65"
+      "mtime": "2026-12-09T17:18:14.693Z",
+      "mtimeLocal": "2026-12-10 01:18:14",
+      "lines": 232,
+      "sha256": "09cdae5c39a77e71"
     },
     {
       "type": "file",
@@ -1083,12 +1101,12 @@
       "path": "core/pembantu.js",
       "name": "pembantu.js",
       "ext": ".js",
-      "size": 14177,
-      "sizeKB": 13.8,
-      "mtime": "2026-12-09T15:06:08.894Z",
-      "mtimeLocal": "2026-12-09 23:06:08",
-      "lines": 311,
-      "sha256": "a934c4e41f1d6382"
+      "size": 14209,
+      "sizeKB": 13.9,
+      "mtime": "2026-12-09T17:18:14.693Z",
+      "mtimeLocal": "2026-12-10 01:18:14",
+      "lines": 312,
+      "sha256": "e8a97afdf5f414d6"
     },
     {
       "type": "file",
@@ -1119,12 +1137,12 @@
       "path": "core/setting.js",
       "name": "setting.js",
       "ext": ".js",
-      "size": 18696,
+      "size": 18694,
       "sizeKB": 18.3,
-      "mtime": "2026-12-09T06:52:04.776Z",
-      "mtimeLocal": "2026-12-09 14:52:04",
+      "mtime": "2026-12-09T17:15:09.591Z",
+      "mtimeLocal": "2026-12-10 01:15:09",
       "lines": 420,
-      "sha256": "0d586322018e89eb"
+      "sha256": "0c34fc064311581a"
     },
     {
       "type": "file",
@@ -1143,12 +1161,12 @@
       "path": "core/store.js",
       "name": "store.js",
       "ext": ".js",
-      "size": 1304,
-      "sizeKB": 1.3,
-      "mtime": "2026-12-08T16:10:59.029Z",
-      "mtimeLocal": "2026-12-09 00:10:59",
-      "lines": 24,
-      "sha256": "93663ccf3329688e"
+      "size": 3336,
+      "sizeKB": 3.3,
+      "mtime": "2026-12-09T17:18:07.126Z",
+      "mtimeLocal": "2026-12-10 01:18:07",
+      "lines": 59,
+      "sha256": "4af6946763866012"
     },
     {
       "type": "file",
@@ -1251,12 +1269,12 @@
       "path": "css/dashboard.css",
       "name": "dashboard.css",
       "ext": ".css",
-      "size": 7942,
-      "sizeKB": 7.8,
-      "mtime": "2026-12-09T07:35:42.387Z",
-      "mtimeLocal": "2026-12-09 15:35:42",
-      "lines": 95,
-      "sha256": "331a7a5c06a84732"
+      "size": 8877,
+      "sizeKB": 8.7,
+      "mtime": "2026-12-09T17:13:10.871Z",
+      "mtimeLocal": "2026-12-10 01:13:10",
+      "lines": 109,
+      "sha256": "746214bba6244df5"
     },
     {
       "type": "file",
@@ -1419,12 +1437,12 @@
       "path": "docs/10-PELAN-UJIAN.md",
       "name": "10-PELAN-UJIAN.md",
       "ext": ".md",
-      "size": 9369,
-      "sizeKB": 9.1,
-      "mtime": "2026-12-09T16:21:29.123Z",
-      "mtimeLocal": "2026-12-10 00:21:29",
-      "lines": 293,
-      "sha256": "e72d11119197de4e"
+      "size": 9726,
+      "sizeKB": 9.5,
+      "mtime": "2026-12-09T17:20:02.334Z",
+      "mtimeLocal": "2026-12-10 01:20:02",
+      "lines": 296,
+      "sha256": "117c933b9ee26bff"
     },
     {
       "type": "file",
@@ -1536,15 +1554,48 @@
     },
     {
       "type": "file",
+      "path": "icons/icon-192.png",
+      "name": "icon-192.png",
+      "ext": ".png",
+      "size": 1482,
+      "sizeKB": 1.4,
+      "mtime": "2026-12-09T17:16:11.085Z",
+      "mtimeLocal": "2026-12-10 01:16:11",
+      "sha256": "3285764fd2a0cb99"
+    },
+    {
+      "type": "file",
+      "path": "icons/icon-512.png",
+      "name": "icon-512.png",
+      "ext": ".png",
+      "size": 10287,
+      "sizeKB": 10,
+      "mtime": "2026-12-09T17:16:11.226Z",
+      "mtimeLocal": "2026-12-10 01:16:11",
+      "sha256": "38d31fcf1fb61292"
+    },
+    {
+      "type": "file",
       "path": "index.html",
       "name": "index.html",
       "ext": ".html",
-      "size": 2781,
-      "sizeKB": 2.7,
-      "mtime": "2026-12-09T07:02:05.977Z",
-      "mtimeLocal": "2026-12-09 15:02:05",
-      "lines": 62,
-      "sha256": "b6dd6d66e6be5202"
+      "size": 2887,
+      "sizeKB": 2.8,
+      "mtime": "2026-12-09T17:16:42.852Z",
+      "mtimeLocal": "2026-12-10 01:16:42",
+      "lines": 64,
+      "sha256": "9f3a82b18354b231"
+    },
+    {
+      "type": "file",
+      "path": "manifest.webmanifest",
+      "name": "manifest.webmanifest",
+      "ext": ".webmanifest",
+      "size": 523,
+      "sizeKB": 0.5,
+      "mtime": "2026-12-09T17:16:36.412Z",
+      "mtimeLocal": "2026-12-10 01:16:36",
+      "sha256": "787afc87b61f6222"
     },
     {
       "type": "file",
@@ -1587,24 +1638,24 @@
       "path": "pages/dashboard.html",
       "name": "dashboard.html",
       "ext": ".html",
-      "size": 1170,
-      "sizeKB": 1.1,
-      "mtime": "2026-12-09T07:34:36.683Z",
-      "mtimeLocal": "2026-12-09 15:34:36",
-      "lines": 21,
-      "sha256": "4fc58ca96221170e"
+      "size": 1281,
+      "sizeKB": 1.3,
+      "mtime": "2026-12-09T17:13:10.901Z",
+      "mtimeLocal": "2026-12-10 01:13:10",
+      "lines": 23,
+      "sha256": "4cced3f7ca36c577"
     },
     {
       "type": "file",
       "path": "pages/data.html",
       "name": "data.html",
       "ext": ".html",
-      "size": 250,
-      "sizeKB": 0.2,
-      "mtime": "2026-12-09T05:02:08.569Z",
-      "mtimeLocal": "2026-12-09 13:02:08",
-      "lines": 7,
-      "sha256": "49390c64e057d0a7"
+      "size": 328,
+      "sizeKB": 0.3,
+      "mtime": "2026-12-09T17:12:19.259Z",
+      "mtimeLocal": "2026-12-10 01:12:19",
+      "lines": 8,
+      "sha256": "92be8af7b41b0015"
     },
     {
       "type": "file",
@@ -1635,12 +1686,12 @@
       "path": "pages/setting.html",
       "name": "setting.html",
       "ext": ".html",
-      "size": 326,
-      "sizeKB": 0.3,
-      "mtime": "2026-12-09T05:42:06.771Z",
-      "mtimeLocal": "2026-12-09 13:42:06",
-      "lines": 11,
-      "sha256": "d90e4a3b899477f2"
+      "size": 407,
+      "sizeKB": 0.4,
+      "mtime": "2026-12-09T17:18:37.853Z",
+      "mtimeLocal": "2026-12-10 01:18:37",
+      "lines": 12,
+      "sha256": "2732bd1f58eddc67"
     },
     {
       "type": "file",
@@ -1659,12 +1710,12 @@
       "path": "plan.md",
       "name": "plan.md",
       "ext": ".md",
-      "size": 11665,
-      "sizeKB": 11.4,
-      "mtime": "2026-12-09T16:21:29.123Z",
-      "mtimeLocal": "2026-12-10 00:21:29",
-      "lines": 248,
-      "sha256": "4b6139c51d351875"
+      "size": 12983,
+      "sizeKB": 12.7,
+      "mtime": "2026-12-09T17:20:02.405Z",
+      "mtimeLocal": "2026-12-10 01:20:02",
+      "lines": 260,
+      "sha256": "8538f024ff3d330e"
     },
     {
       "type": "file",
@@ -1704,15 +1755,27 @@
     },
     {
       "type": "file",
+      "path": "sw.js",
+      "name": "sw.js",
+      "ext": ".js",
+      "size": 3129,
+      "sizeKB": 3.1,
+      "mtime": "2026-12-09T17:16:36.412Z",
+      "mtimeLocal": "2026-12-10 01:16:36",
+      "lines": 119,
+      "sha256": "0096fc4ed42c03dd"
+    },
+    {
+      "type": "file",
       "path": "tools/harness.mjs",
       "name": "harness.mjs",
       "ext": ".mjs",
-      "size": 33762,
-      "sizeKB": 33,
-      "mtime": "2026-12-09T16:20:24.108Z",
-      "mtimeLocal": "2026-12-10 00:20:24",
-      "lines": 550,
-      "sha256": "2776190ec918f7ac"
+      "size": 40340,
+      "sizeKB": 39.4,
+      "mtime": "2026-12-09T17:18:53.628Z",
+      "mtimeLocal": "2026-12-10 01:18:53",
+      "lines": 638,
+      "sha256": "14a71d779d10e588"
     },
     {
       "type": "file",
@@ -1838,9 +1901,9 @@
     "type": "dir",
     "name": "tilik27",
     "path": ".",
-    "files": 131,
-    "size": 28452422,
-    "sizeKB": 27785.6,
+    "files": 135,
+    "size": 28491828,
+    "sizeKB": 27824.1,
     "children": [
       {
         "type": "dir",
@@ -2334,8 +2397,8 @@
         "name": "config",
         "path": "config",
         "files": 10,
-        "size": 106117,
-        "sizeKB": 103.6,
+        "size": 106435,
+        "sizeKB": 103.9,
         "children": [
           {
             "type": "dir",
@@ -2424,12 +2487,12 @@
             "path": "config/entities.json",
             "name": "entities.json",
             "ext": ".json",
-            "size": 3189,
-            "sizeKB": 3.1,
-            "mtime": "2026-12-09T07:01:01.352Z",
-            "mtimeLocal": "2026-12-09 15:01:01",
-            "lines": 61,
-            "sha256": "dee1e49a1de5a552"
+            "size": 3507,
+            "sizeKB": 3.4,
+            "mtime": "2026-12-09T17:18:07.126Z",
+            "mtimeLocal": "2026-12-10 01:18:07",
+            "lines": 70,
+            "sha256": "f4c59a4eb80377b9"
           },
           {
             "type": "file",
@@ -2474,8 +2537,8 @@
         "name": "core",
         "path": "core",
         "files": 30,
-        "size": 201872,
-        "sizeKB": 197.1,
+        "size": 215975,
+        "sizeKB": 210.9,
         "children": [
           {
             "type": "file",
@@ -2530,36 +2593,36 @@
             "path": "core/analisis.js",
             "name": "analisis.js",
             "ext": ".js",
-            "size": 7235,
+            "size": 7233,
             "sizeKB": 7.1,
-            "mtime": "2026-12-09T05:19:48.869Z",
-            "mtimeLocal": "2026-12-09 13:19:48",
+            "mtime": "2026-12-09T17:15:09.592Z",
+            "mtimeLocal": "2026-12-10 01:15:09",
             "lines": 211,
-            "sha256": "7e0c96e34e9d4255"
+            "sha256": "5500a5a7a606fbac"
           },
           {
             "type": "file",
             "path": "core/app.js",
             "name": "app.js",
             "ext": ".js",
-            "size": 8094,
-            "sizeKB": 7.9,
-            "mtime": "2026-12-09T16:18:33.627Z",
-            "mtimeLocal": "2026-12-10 00:18:33",
-            "lines": 155,
-            "sha256": "0f2e7b25342c112e"
+            "size": 8344,
+            "sizeKB": 8.1,
+            "mtime": "2026-12-09T17:16:42.852Z",
+            "mtimeLocal": "2026-12-10 01:16:42",
+            "lines": 160,
+            "sha256": "195d7f181874ccb0"
           },
           {
             "type": "file",
             "path": "core/carian.js",
             "name": "carian.js",
             "ext": ".js",
-            "size": 8076,
+            "size": 8103,
             "sizeKB": 7.9,
-            "mtime": "2026-12-09T15:07:42.838Z",
-            "mtimeLocal": "2026-12-09 23:07:42",
+            "mtime": "2026-12-09T17:18:14.693Z",
+            "mtimeLocal": "2026-12-10 01:18:14",
             "lines": 219,
-            "sha256": "64653f04a03792c3"
+            "sha256": "b16eb28da7bc6266"
           },
           {
             "type": "file",
@@ -2602,12 +2665,12 @@
             "path": "core/components.js",
             "name": "components.js",
             "ext": ".js",
-            "size": 14969,
-            "sizeKB": 14.6,
-            "mtime": "2026-12-09T09:09:54.580Z",
-            "mtimeLocal": "2026-12-09 17:09:54",
-            "lines": 202,
-            "sha256": "472062f9b5bede7c"
+            "size": 26700,
+            "sizeKB": 26.1,
+            "mtime": "2026-12-09T17:18:37.853Z",
+            "mtimeLocal": "2026-12-10 01:18:37",
+            "lines": 376,
+            "sha256": "7ac2b721906e6ab4"
           },
           {
             "type": "file",
@@ -2662,12 +2725,12 @@
             "path": "core/konteks.js",
             "name": "konteks.js",
             "ext": ".js",
-            "size": 9537,
+            "size": 9572,
             "sizeKB": 9.3,
-            "mtime": "2026-12-09T15:06:28.871Z",
-            "mtimeLocal": "2026-12-09 23:06:28",
-            "lines": 231,
-            "sha256": "25023e04ab89aa65"
+            "mtime": "2026-12-09T17:18:14.693Z",
+            "mtimeLocal": "2026-12-10 01:18:14",
+            "lines": 232,
+            "sha256": "09cdae5c39a77e71"
           },
           {
             "type": "file",
@@ -2710,12 +2773,12 @@
             "path": "core/pembantu.js",
             "name": "pembantu.js",
             "ext": ".js",
-            "size": 14177,
-            "sizeKB": 13.8,
-            "mtime": "2026-12-09T15:06:08.894Z",
-            "mtimeLocal": "2026-12-09 23:06:08",
-            "lines": 311,
-            "sha256": "a934c4e41f1d6382"
+            "size": 14209,
+            "sizeKB": 13.9,
+            "mtime": "2026-12-09T17:18:14.693Z",
+            "mtimeLocal": "2026-12-10 01:18:14",
+            "lines": 312,
+            "sha256": "e8a97afdf5f414d6"
           },
           {
             "type": "file",
@@ -2746,12 +2809,12 @@
             "path": "core/setting.js",
             "name": "setting.js",
             "ext": ".js",
-            "size": 18696,
+            "size": 18694,
             "sizeKB": 18.3,
-            "mtime": "2026-12-09T06:52:04.776Z",
-            "mtimeLocal": "2026-12-09 14:52:04",
+            "mtime": "2026-12-09T17:15:09.591Z",
+            "mtimeLocal": "2026-12-10 01:15:09",
             "lines": 420,
-            "sha256": "0d586322018e89eb"
+            "sha256": "0c34fc064311581a"
           },
           {
             "type": "file",
@@ -2770,12 +2833,12 @@
             "path": "core/store.js",
             "name": "store.js",
             "ext": ".js",
-            "size": 1304,
-            "sizeKB": 1.3,
-            "mtime": "2026-12-08T16:10:59.029Z",
-            "mtimeLocal": "2026-12-09 00:10:59",
-            "lines": 24,
-            "sha256": "93663ccf3329688e"
+            "size": 3336,
+            "sizeKB": 3.3,
+            "mtime": "2026-12-09T17:18:07.126Z",
+            "mtimeLocal": "2026-12-10 01:18:07",
+            "lines": 59,
+            "sha256": "4af6946763866012"
           },
           {
             "type": "file",
@@ -2844,8 +2907,8 @@
         "name": "css",
         "path": "css",
         "files": 7,
-        "size": 42419,
-        "sizeKB": 41.4,
+        "size": 43354,
+        "sizeKB": 42.3,
         "children": [
           {
             "type": "file",
@@ -2888,12 +2951,12 @@
             "path": "css/dashboard.css",
             "name": "dashboard.css",
             "ext": ".css",
-            "size": 7942,
-            "sizeKB": 7.8,
-            "mtime": "2026-12-09T07:35:42.387Z",
-            "mtimeLocal": "2026-12-09 15:35:42",
-            "lines": 95,
-            "sha256": "331a7a5c06a84732"
+            "size": 8877,
+            "sizeKB": 8.7,
+            "mtime": "2026-12-09T17:13:10.871Z",
+            "mtimeLocal": "2026-12-10 01:13:10",
+            "lines": 109,
+            "sha256": "746214bba6244df5"
           },
           {
             "type": "file",
@@ -2938,8 +3001,8 @@
         "name": "docs",
         "path": "docs",
         "files": 19,
-        "size": 186249,
-        "sizeKB": 181.9,
+        "size": 186606,
+        "sizeKB": 182.2,
         "children": [
           {
             "type": "file",
@@ -3066,12 +3129,12 @@
             "path": "docs/10-PELAN-UJIAN.md",
             "name": "10-PELAN-UJIAN.md",
             "ext": ".md",
-            "size": 9369,
-            "sizeKB": 9.1,
-            "mtime": "2026-12-09T16:21:29.123Z",
-            "mtimeLocal": "2026-12-10 00:21:29",
-            "lines": 293,
-            "sha256": "e72d11119197de4e"
+            "size": 9726,
+            "sizeKB": 9.5,
+            "mtime": "2026-12-09T17:20:02.334Z",
+            "mtimeLocal": "2026-12-10 01:20:02",
+            "lines": 296,
+            "sha256": "117c933b9ee26bff"
           },
           {
             "type": "file",
@@ -3173,11 +3236,43 @@
       },
       {
         "type": "dir",
+        "name": "icons",
+        "path": "icons",
+        "files": 2,
+        "size": 11769,
+        "sizeKB": 11.5,
+        "children": [
+          {
+            "type": "file",
+            "path": "icons/icon-192.png",
+            "name": "icon-192.png",
+            "ext": ".png",
+            "size": 1482,
+            "sizeKB": 1.4,
+            "mtime": "2026-12-09T17:16:11.085Z",
+            "mtimeLocal": "2026-12-10 01:16:11",
+            "sha256": "3285764fd2a0cb99"
+          },
+          {
+            "type": "file",
+            "path": "icons/icon-512.png",
+            "name": "icon-512.png",
+            "ext": ".png",
+            "size": 10287,
+            "sizeKB": 10,
+            "mtime": "2026-12-09T17:16:11.226Z",
+            "mtimeLocal": "2026-12-10 01:16:11",
+            "sha256": "38d31fcf1fb61292"
+          }
+        ]
+      },
+      {
+        "type": "dir",
         "name": "pages",
         "path": "pages",
         "files": 8,
-        "size": 3128,
-        "sizeKB": 3.1,
+        "size": 3398,
+        "sizeKB": 3.3,
         "children": [
           {
             "type": "file",
@@ -3220,24 +3315,24 @@
             "path": "pages/dashboard.html",
             "name": "dashboard.html",
             "ext": ".html",
-            "size": 1170,
-            "sizeKB": 1.1,
-            "mtime": "2026-12-09T07:34:36.683Z",
-            "mtimeLocal": "2026-12-09 15:34:36",
-            "lines": 21,
-            "sha256": "4fc58ca96221170e"
+            "size": 1281,
+            "sizeKB": 1.3,
+            "mtime": "2026-12-09T17:13:10.901Z",
+            "mtimeLocal": "2026-12-10 01:13:10",
+            "lines": 23,
+            "sha256": "4cced3f7ca36c577"
           },
           {
             "type": "file",
             "path": "pages/data.html",
             "name": "data.html",
             "ext": ".html",
-            "size": 250,
-            "sizeKB": 0.2,
-            "mtime": "2026-12-09T05:02:08.569Z",
-            "mtimeLocal": "2026-12-09 13:02:08",
-            "lines": 7,
-            "sha256": "49390c64e057d0a7"
+            "size": 328,
+            "sizeKB": 0.3,
+            "mtime": "2026-12-09T17:12:19.259Z",
+            "mtimeLocal": "2026-12-10 01:12:19",
+            "lines": 8,
+            "sha256": "92be8af7b41b0015"
           },
           {
             "type": "file",
@@ -3268,12 +3363,12 @@
             "path": "pages/setting.html",
             "name": "setting.html",
             "ext": ".html",
-            "size": 326,
-            "sizeKB": 0.3,
-            "mtime": "2026-12-09T05:42:06.771Z",
-            "mtimeLocal": "2026-12-09 13:42:06",
-            "lines": 11,
-            "sha256": "d90e4a3b899477f2"
+            "size": 407,
+            "sizeKB": 0.4,
+            "mtime": "2026-12-09T17:18:37.853Z",
+            "mtimeLocal": "2026-12-10 01:18:37",
+            "lines": 12,
+            "sha256": "2732bd1f58eddc67"
           }
         ]
       },
@@ -3282,20 +3377,20 @@
         "name": "tools",
         "path": "tools",
         "files": 6,
-        "size": 60707,
-        "sizeKB": 59.3,
+        "size": 67285,
+        "sizeKB": 65.7,
         "children": [
           {
             "type": "file",
             "path": "tools/harness.mjs",
             "name": "harness.mjs",
             "ext": ".mjs",
-            "size": 33762,
-            "sizeKB": 33,
-            "mtime": "2026-12-09T16:20:24.108Z",
-            "mtimeLocal": "2026-12-10 00:20:24",
-            "lines": 550,
-            "sha256": "2776190ec918f7ac"
+            "size": 40340,
+            "sizeKB": 39.4,
+            "mtime": "2026-12-09T17:18:53.628Z",
+            "mtimeLocal": "2026-12-10 01:18:53",
+            "lines": 638,
+            "sha256": "14a71d779d10e588"
           },
           {
             "type": "file",
@@ -3521,12 +3616,23 @@
         "path": "index.html",
         "name": "index.html",
         "ext": ".html",
-        "size": 2781,
-        "sizeKB": 2.7,
-        "mtime": "2026-12-09T07:02:05.977Z",
-        "mtimeLocal": "2026-12-09 15:02:05",
-        "lines": 62,
-        "sha256": "b6dd6d66e6be5202"
+        "size": 2887,
+        "sizeKB": 2.8,
+        "mtime": "2026-12-09T17:16:42.852Z",
+        "mtimeLocal": "2026-12-10 01:16:42",
+        "lines": 64,
+        "sha256": "9f3a82b18354b231"
+      },
+      {
+        "type": "file",
+        "path": "manifest.webmanifest",
+        "name": "manifest.webmanifest",
+        "ext": ".webmanifest",
+        "size": 523,
+        "sizeKB": 0.5,
+        "mtime": "2026-12-09T17:16:36.412Z",
+        "mtimeLocal": "2026-12-10 01:16:36",
+        "sha256": "787afc87b61f6222"
       },
       {
         "type": "file",
@@ -3545,12 +3651,12 @@
         "path": "plan.md",
         "name": "plan.md",
         "ext": ".md",
-        "size": 11665,
-        "sizeKB": 11.4,
-        "mtime": "2026-12-09T16:21:29.123Z",
-        "mtimeLocal": "2026-12-10 00:21:29",
-        "lines": 248,
-        "sha256": "4b6139c51d351875"
+        "size": 12983,
+        "sizeKB": 12.7,
+        "mtime": "2026-12-09T17:20:02.405Z",
+        "mtimeLocal": "2026-12-10 01:20:02",
+        "lines": 260,
+        "sha256": "8538f024ff3d330e"
       },
       {
         "type": "file",
@@ -3587,6 +3693,18 @@
         "mtimeLocal": "2026-12-09 02:04:01",
         "lines": 18,
         "sha256": "5d7d7e5ba09682b2"
+      },
+      {
+        "type": "file",
+        "path": "sw.js",
+        "name": "sw.js",
+        "ext": ".js",
+        "size": 3129,
+        "sizeKB": 3.1,
+        "mtime": "2026-12-09T17:16:36.412Z",
+        "mtimeLocal": "2026-12-10 01:16:36",
+        "lines": 119,
+        "sha256": "0096fc4ed42c03dd"
       }
     ]
   }

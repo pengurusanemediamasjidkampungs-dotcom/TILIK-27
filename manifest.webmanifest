@@ -1,0 +1,16 @@
+{
+  "name": "TILIK 27",
+  "short_name": "TILIK 27",
+  "description": "Sistem cerapan PdP SMK Jugra — cerap dengan teliti, pimpin dengan jelas.",
+  "id": ".",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffdf8",
+  "theme_color": "#fffdf8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

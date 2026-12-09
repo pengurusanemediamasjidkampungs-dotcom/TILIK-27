@@ -229,12 +229,12 @@ export async function setting(el, ctx) {
       return;
     }
     grid.innerHTML = guru.map(g => {
-      const teks = `${g.nama || ''} ${g.panjitia || ''}`.toLowerCase();
+      const teks = `${g.nama || ''} ${g.panitia || ''}`.toLowerCase();
       return `<article class="foto-kad" data-cari="${esc(teks)}">
         <div class="foto-avatar">${g.foto
           ? `<img src="${esc(g.foto)}" alt="Foto ${esc(g.nama)}" loading="lazy">`
           : `<span aria-hidden="true">${esc(inisial(g.nama))}</span>`}</div>
-        <div class="foto-info"><b>${esc(g.nama)}</b><small>${esc(g.panjitia || 'Panitia belum ditetapkan')}</small></div>
+        <div class="foto-info"><b>${esc(g.nama)}</b><small>${esc(g.panitia || 'Panitia belum ditetapkan')}</small></div>
         <div class="foto-act">
           <label class="btn ghost sm">Foto<input type="file" accept="image/png,image/jpeg,image/webp" data-foto-id="${esc(g.id)}" hidden></label>
           ${g.foto ? `<button class="btn ghost sm" type="button" data-foto-buang="${esc(g.id)}">Buang</button>` : ''}
