@@ -1,5 +1,5 @@
 # TILIK 27 - fail yang tidak dijejaki
-# Git ini setempat sahaja. Tiada remote.
+# Remote GitHub dikonfigurasi melalui .env (tidak dijejaki).
 
 # Sistem operasi
 Thumbs.db
@@ -25,10 +25,21 @@ backup/
 sandaran/
 *.backup.json
 
-# Persekitaran dan rahsia
+# Persekitaran dan rahsia - JANGAN push ke GitHub
 .env
-.env.*
+.env*
+.envrc
 !.env.example
+secrets.*
+*.secret
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.npmrc
+.netrc
 
 # Alatan tempatan
 .opencode/
