@@ -1,0 +1,16 @@
+{
+  "default": "kertas",
+  "auto": { "light": "kertas", "dark": "malam" },
+  "themes": [
+    { "id": "kertas",  "name": "Kertas",  "note": "Krim & terakota",        "bg": "#fffdf8", "panel": "#fffdf8", "accent": "#b4552d" },
+    { "id": "malam",   "name": "Malam",   "note": "Arang & emas",           "bg": "#14120e", "panel": "#1c1812", "accent": "#e7c47a" },
+    { "id": "gading",  "name": "Gading",  "note": "Ivory & gangsa",         "bg": "#f4efe3", "panel": "#fffaf0", "accent": "#9a6b1f" },
+    { "id": "sutera",  "name": "Sutera",  "note": "Mutiara & slategrey",    "bg": "#eef1f3", "panel": "#f9fbfc", "accent": "#5d7285" },
+    { "id": "lupin",   "name": "Lupin",   "note": "Lavender tenang",        "bg": "#f0eef5", "panel": "#faf9fd", "accent": "#6a5f8c" },
+    { "id": "zaitun",  "name": "Zaitun",  "note": "Zaitun & pasir",         "bg": "#f0eee2", "panel": "#fbf9f0", "accent": "#6f7040" },
+    { "id": "mutiara", "name": "Mutiara", "note": "Beige & champagne",      "bg": "#f4eadc", "panel": "#fdf8f0", "accent": "#8a6236" },
+    { "id": "zamrud",  "name": "Zamrud",  "note": "Hijau & emas",           "bg": "#061a14", "panel": "#0b2c22", "accent": "#d9b45f" },
+    { "id": "nilam",   "name": "Nilam",   "note": "Biru malam & emas",      "bg": "#071426", "panel": "#12305a", "accent": "#d9b45f" },
+    { "id": "delima",  "name": "Delima",  "note": "Marun & rose gold",      "bg": "#1b0b10", "panel": "#4a1522", "accent": "#e0b86a" }
+  ]
+}

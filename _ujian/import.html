@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Ujian import</title>
+<body>
+<pre id="out">menunggu</pre>
+<script type="module">
+import { bacaFail, susunBaris, gabungRekod } from '../core/import.js';
+const out = document.getElementById('out');
+const fields = [
+  { key: 'nama', label: 'Nama', required: true, aliases: ['nama guru', 'nama penuh', 'guru'] },
+  { key: 'panitia', label: 'Panitia', aliases: ['mata pelajaran', 'subjek'] },
+  { key: 'jawatan', label: 'Jawatan', aliases: ['jawatan guru', 'peranan'] }
+];
+try {
+  const buf = await (await fetch('guru.xlsx')).arrayBuffer();
+  const rows = await bacaFail(new File([buf], 'guru.xlsx'));
+  const { map, data } = susunBaris(rows, fields);
+  const hasil = gabungRekod([], data, map, fields);
+  const csv = 'Nama;Panitia;Jawatan\nAhmad;Matematik;Guru\n';
+  const rowsCsv = await bacaFail(new File([csv], 'guru.csv'));
+  const sCsv = susunBaris(rowsCsv, fields);
+  out.textContent = 'OK ' + JSON.stringify({ rows, map, data, tambah: hasil.tambah, csv: sCsv.data });
+} catch (e) {
+  out.textContent = 'ERR ' + (e.stack || e.message);
+}
+</script>

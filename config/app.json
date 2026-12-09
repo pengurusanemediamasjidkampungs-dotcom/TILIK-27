@@ -1,13 +1,17 @@
 {
   "app": { "name": "TILIK 27", "school": "SMK Jugra", "year": 2027, "tagline": "Cerap dengan teliti. Pimpin dengan jelas." },
   "default": "dashboard",
+  "nav": { "primary": ["dashboard", "data", "jadual", "cerapan", "laporan"] },
   "cycles": ["Cerapan 1", "Cerapan 2"],
   "defaultInstrument": "pdp-sample-v1",
   "pages": [
-    { "id": "dashboard", "file": "pages/dashboard.html", "label": "Dashboard" },
-    { "id": "data",      "file": "pages/data.html",      "label": "Data" },
-    { "id": "jadual",    "file": "pages/jadual.html",    "label": "Jadual" },
-    { "id": "cerapan",   "file": "pages/cerapan.html",   "label": "Cerapan" },
-    { "id": "laporan",   "file": "pages/laporan.html",   "label": "Laporan" }
+    { "id": "dashboard", "file": "pages/dashboard.html", "label": "Dashboard", "desc": "Ringkasan dan tindakan" },
+    { "id": "data",      "file": "pages/data.html",      "label": "Data",      "desc": "Guru, pencerap, sandaran" },
+    { "id": "jadual",    "file": "pages/jadual.html",    "label": "Jadual",    "desc": "Jana dan tarikhkan cerapan" },
+    { "id": "cerapan",   "file": "pages/cerapan.html",   "label": "Cerapan",   "desc": "Isi skor dan catatan" },
+    { "id": "laporan",   "file": "pages/laporan.html",   "label": "Laporan",   "desc": "Cetak laporan selesai" },
+    { "id": "chat-bot",  "file": "pages/chat-bot.html",  "label": "Pembantu",  "desc": "Chatbot data cerapan", "fab": false },
+    { "id": "setting",   "file": "pages/setting.html",   "label": "Tetapan",   "desc": "Identiti, tema, foto, AI" },
+    { "id": "aduan",     "file": "pages/aduan.html",     "label": "Aduan",     "desc": "Lapor masalah dan cadangan" }
   ]
 }

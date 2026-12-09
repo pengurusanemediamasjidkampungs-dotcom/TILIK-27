@@ -1,0 +1,51 @@
+/* Halaman Aduan: ringkasan, penapis, kad, butiran dan sejarah. */
+.aduan-top{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--s3);flex-wrap:wrap;margin-bottom:var(--s3)}
+.aduan-sum{display:flex;gap:var(--s2);flex-wrap:wrap}
+.aduan-stat{min-width:84px;padding:var(--s2) var(--s3);border:1px solid var(--line);border-radius:var(--r-sm);background:var(--strong);display:flex;flex-direction:column}
+.aduan-stat b{font-size:var(--fs-xl);line-height:1}
+.aduan-stat span{font-size:12px;color:var(--text-2);font-weight:600}
+.aduan-stat.ok{border-color:var(--ok)}
+.aduan-stat.danger{border-color:var(--danger)}
+.aduan-act{justify-content:flex-end}
+.aduan-filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--s3);align-items:end;margin-bottom:var(--s3)}
+.aduan-filters label{margin:0}
+.aduan-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--s3)}
+.aduan-kad{border:2px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);background:var(--surface);padding:var(--s3);display:flex;flex-direction:column;gap:var(--s2);min-width:0}
+.aduan-kad-head{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--s2);flex-wrap:wrap}
+.aduan-badges{display:flex;gap:4px;flex-wrap:wrap}
+.aduan-kad-head time{font-size:11px;color:var(--text-2)}
+.aduan-kad h3{margin:0;font-size:var(--fs-base);overflow-wrap:anywhere}
+.aduan-kad p{margin:0;color:var(--text-2);font-size:var(--fs-sm);overflow-wrap:anywhere}
+.aduan-kad-foot{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);margin-top:auto;padding-top:var(--s2);border-top:1px solid var(--line);font-size:12px;color:var(--text-2)}
+.aduan-kad-foot span{min-width:0;overflow-wrap:anywhere}
+.aduan-dialog{width:min(94vw,680px);max-height:90vh;overflow:auto}
+.aduan-detail-dialog{width:min(94vw,760px)}
+.aduan-detail-head{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--s2);flex-wrap:wrap;margin-bottom:var(--s2)}
+.aduan-detail h3{margin:var(--s3) 0 var(--s2)}
+.aduan-butiran{white-space:normal;overflow-wrap:anywhere;background:var(--strong);border:1px solid var(--line);border-radius:var(--r-sm);padding:var(--s3)}
+.aduan-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--s2);margin:0 0 var(--s3)}
+.aduan-meta div{border:1px solid var(--line);border-radius:var(--r-sm);padding:var(--s2);background:var(--surface)}
+.aduan-meta dt{font-size:11px;color:var(--text-2);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.aduan-meta dd{margin:2px 0 0;font-size:var(--fs-sm);overflow-wrap:anywhere}
+.aduan-form{border:1px solid var(--line);border-radius:var(--r-sm);padding:var(--s3);margin:0 0 var(--s3);background:var(--strong)}
+.aduan-form h3{margin-top:0}
+.aduan-sejarah{list-style:none;margin:0 0 var(--s3);padding:0;display:grid;gap:var(--s2)}
+.aduan-sejarah li{border-left:3px solid var(--line);padding:var(--s1) 0 var(--s1) var(--s3);display:flex;flex-direction:column;gap:2px;font-size:var(--fs-sm)}
+.aduan-sejarah time{font-size:11px;color:var(--text-2)}
+.aduan-sejarah small{color:var(--text-2);overflow-wrap:anywhere}
+.aduan-komen{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2)}
+.aduan-komen li{border:1px solid var(--line);border-radius:var(--r-sm);padding:var(--s2) var(--s3);background:var(--surface)}
+.aduan-komen time{font-size:11px;color:var(--text-2);margin-left:var(--s2)}
+.aduan-komen p{margin:var(--s1) 0 0;overflow-wrap:anywhere}
+@media (max-width:719px){
+  .aduan-top{flex-direction:column}
+  .aduan-filters{grid-template-columns:1fr 1fr}
+  .aduan-filters label:first-child{grid-column:1/-1}
+  .aduan-list{grid-template-columns:1fr}
+  .aduan-act{width:100%;display:grid;grid-template-columns:1fr 1fr}
+  .aduan-act .btn{width:100%}
+}
+@media (max-width:380px){
+  .aduan-filters{grid-template-columns:1fr}
+  .aduan-act{grid-template-columns:1fr}
+}

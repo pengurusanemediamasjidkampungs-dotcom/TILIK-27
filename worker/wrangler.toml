@@ -1,0 +1,17 @@
+name = "tilik-ai"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+UPSTREAM_URL = "https://api.openai.com/v1/chat/completions"
+DEFAULT_MODEL = "gpt-4o-mini"
+ALLOWED_MODELS = "gpt-4o-mini"
+ALLOWED_ORIGINS = "https://pengurusanemediamasjidkampungs-dotcom.github.io,http://localhost:8080,http://127.0.0.1:8080"
+MAX_TOKENS = "700"
+RATE_LIMIT = "30"
+
+# Pilihan: had kadar kekal merentas isolate.
+# Cipta KV namespace, kemudian buka komen di bawah dan isi id.
+# [[kv_namespaces]]
+# binding = "RATE_KV"
+# id = "GANTI_DENGAN_ID_KV"

@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Ujian muat turun</title>
+<body>
+<button id="b">Muat turun blob</button>
+<button id="d">Muat turun data</button>
+<script>
+document.getElementById('b').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['hello blob'], { type: 'text/plain' }));
+  a.download = 'blob.txt';
+  document.body.append(a); a.click();
+};
+document.getElementById('d').onclick = () => {
+  const a = document.createElement('a');
+  a.href = 'data:text/plain,hello%20data';
+  a.download = 'data.txt';
+  document.body.append(a); a.click();
+};
+</script>

@@ -1,0 +1,8 @@
+{
+  "app": "TILIK 27",
+  "versi": 1,
+  "nota": "Templat dan hasil eksport aduan. Rekod sebenar disimpan dalam IndexedDB pada peranti. Halaman Aduan memuat turun fail ini melalui butang Eksport.",
+  "dieksport": "",
+  "jumlah": 0,
+  "aduan": []
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TILIK 27">
+  <rect width="64" height="64" rx="14" fill="#17140d"/>
+  <path d="M14 18h20v7H27v21h-6V25h-7z" fill="#fffdf8"/>
+  <path d="M38 18h6l8 28h-7l-1.4-6h-8.2L34 46h-7zm1.6 16h4.8L42 25z" fill="#d9b45f"/>
+</svg>

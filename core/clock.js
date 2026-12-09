@@ -1,4 +1,4 @@
-// Jam dan tarikh masa nyata untuk bar atas.
+// Jam dan tarikh masa nyata untuk bar atas dan menu.
 // Format masa: 12 jam dengan AM/PM. Format tarikh: hari, bulan, tahun (Bahasa Melayu).
 const HARI = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
 const BULAN = ['Januari', 'Februari', 'Mac', 'April', 'Mei', 'Jun',
@@ -16,18 +16,24 @@ export function formatTarikh(d) {
 }
 
 export function startClock(root = document) {
-  const elMasa = root.getElementById('jam-masa');
-  const elTarikh = root.getElementById('jam-tarikh');
-  if (!elMasa || !elTarikh) return () => {};
+  const elMasa = [...root.querySelectorAll('[data-jam-masa]')];
+  const elTarikh = [...root.querySelectorAll('[data-jam-tarikh]')];
+  if (!elMasa.length && !elTarikh.length) return () => {};
 
   let timer = 0;
   const lukis = () => {
     const d = new Date();
     const tarikhIso = `${d.getFullYear()}-${dua(d.getMonth() + 1)}-${dua(d.getDate())}`;
-    elMasa.textContent = formatMasa(d);
-    elMasa.dateTime = `${tarikhIso}T${dua(d.getHours())}:${dua(d.getMinutes())}:${dua(d.getSeconds())}`;
-    elTarikh.textContent = formatTarikh(d);
-    elTarikh.dateTime = tarikhIso;
+    const masa = formatMasa(d);
+    const tarikh = formatTarikh(d);
+    elMasa.forEach(el => {
+      el.textContent = masa;
+      el.dateTime = `${tarikhIso}T${dua(d.getHours())}:${dua(d.getMinutes())}:${dua(d.getSeconds())}`;
+    });
+    elTarikh.forEach(el => {
+      el.textContent = tarikh;
+      el.dateTime = tarikhIso;
+    });
     clearTimeout(timer);
     timer = setTimeout(lukis, 1000 - d.getMilliseconds());
   };

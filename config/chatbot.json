@@ -1,0 +1,12 @@
+{
+  "welcome": "Salam! Saya Pembantu {app}. Tanya saya tentang guru, jadual, skor dan kemajuan cerapan di {school}.",
+  "nota": "Jawapan tempatan dikira daripada data pada peranti ini. Mod AI pilihan boleh diaktifkan di halaman Tetapan.",
+  "quick": [
+    "Ringkasan cerapan",
+    "Siapa guru belum dicerap?",
+    "Apakah cerapan tertunggak?",
+    "Purata skor dan taburan band",
+    "Kemajuan panitia",
+    "Jadual akan datang"
+  ]
+}

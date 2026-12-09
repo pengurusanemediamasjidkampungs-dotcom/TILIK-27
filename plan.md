@@ -1,0 +1,234 @@
+# Pelan Induk TILIK 27
+
+Dokumen ini ialah pelan hidup untuk kerja UI, tema, identiti sekolah, dashboard, Pembantu TILIK dan sistem aduan. Kemas kini status di sini setiap kali satu fasa selesai.
+
+## 1. Matlamat
+
+1. Paparan telefon 412px yang kemas, profesional dan mudah digunakan.
+2. Dashboard yang lengkap dengan data sebenar, bukan angka contoh.
+3. Tema boleh dipilih (10 preset + tema adat) tanpa menjejaskan cetakan.
+4. Identiti sekolah boleh diubah: nama, nama pendek, kod, alamat, telefon, e-mel dan logo.
+5. Foto guru boleh dimuat naik dan dipaparkan pada dashboard serta halaman berkaitan.
+6. Pembantu TILIK boleh menjawab soalan data tanpa API, dengan pilihan mod AI.
+7. Semua aduan, cadangan dan komentar direkodkan dengan cap masa, status dan sejarah perubahan.
+8. Tiada data pengguna dipadam secara senyap. Import dan pemulihan menggabung, bukan menimpa seluruh pangkalan data.
+
+## 2. Prinsip
+
+- **Config-driven**: nama, menu, kitaran, medan data, instrumen, rubrik dan tema datang daripada `config/`.
+- **Offline-first**: data utama dalam IndexedDB. Tiada muat naik automatik ke pelayan.
+- **Tiada build step**: HTML, CSS dan JS tulen. Jalankan melalui `run.bat`.
+- **Aksesibel**: sasaran sentuh 48px, fokus kelihatan, kontras WCAG AA, hormati `prefers-reduced-motion`.
+- **Selamat secara lalai**: kunci API AI tidak disertakan dalam repo; jika diaktifkan, ia disimpan pada peranti dengan amaran.
+- **Boleh diaudit**: setiap aduan mempunyai `dicipta`, `dikemasKini` dan `sejarah[]`.
+
+## 3. Seni Bina Fail
+
+```text
+config/
+  app.json            # aplikasi, halaman, nav.primary
+  entities.json       # guru, pencerah, cerapan, aduan
+  themes.json         # 10 tema preset + auto light/dark
+  instruments/        # instrumen dan rubrik
+core/
+  app.js              # boot, nav, menu, identiti, butang terapung
+  tema.js             # enjin tema + tema adat
+  identiti.js         # nama sekolah + logo (localStorage)
+  imej.js             # kecilkan logo/foto sebelum simpan
+  analisis.js         # enjin statistik tunggal
+  pembantu.js         # jawapan data tempatan
+  chatbot.js          # halaman chatbot
+  ai.js               # mod AI pilihan (OpenAI-compatible) + status ujian
+  aduan.js            # CRUD aduan + sejarah + eksport/import
+  aduan-ui.js         # dialog aduan dikongsi
+  ui-aduan.js         # halaman aduan
+  setting.js          # halaman tetapan
+  pilihan.js          # keutamaan paparan (butang terapung)
+  components.js       # REG komponen
+css/
+  tokens.css          # token asas
+  base.css            # susun atur, borang, nav, dialog, FAB
+  tema.css            # pemilih tema
+  dashboard.css       # dashboard
+  setting.css         # identiti, logo, foto guru, sumber
+  chatbot.css         # chat
+  aduan.css           # aduan
+worker/
+  src/index.js        # proksi AI Cloudflare (kunci di pelayan)
+  wrangler.toml
+  README.md
+pages/
+  dashboard.html
+  data.html
+  jadual.html
+  cerapan.html
+  laporan.html
+  chat-bot.html
+  setting.html
+  aduan.html
+bugs.report           # templat/salinan JSON aduan
+plan.md               # dokumen ini
+```
+
+## 4. Fasa Kerja
+
+### Fasa 1 — Tema dan Identiti
+- [x] `config/themes.json` dengan 10 preset.
+- [x] `core/tema.js` menerbitkan token penuh daripada 3 warna.
+- [x] Tema adat tanpa had, disimpan pada peranti.
+- [x] Cache tema untuk elak kelipan semasa muat semula.
+- [x] `css/tema.css` dan pemilih tema dalam halaman Tetapan.
+- [x] `core/identiti.js` dan `core/imej.js`.
+- [x] Halaman Tetapan untuk identiti dan logo.
+
+### Fasa 2 — Navigasi dan Appbar
+- [x] Logo sekolah dalam appbar (fallback monogram).
+- [x] Menu boleh buka/tutup; butang kurang penting disorok pada telefon.
+- [x] Nav bawah daripada `config/app.json` → `nav.primary`.
+- [x] Menu penuh mengandungi semua halaman, tema, Tetapan dan Aduan.
+- [x] Jam dipaparkan pada desktop dan dalam menu telefon.
+- [x] Butang terapung Pembantu dengan logo sekolah, penanda AI hijau, lapisan paling hadapan (`z-index: 60`) dan togol hidup/mati dalam Tetapan.
+- [x] Butang terapung disembunyikan pada halaman chatbot melalui `"fab": false` dalam `config/app.json`.
+
+### Fasa 3 — Dashboard Ultra
+- [ ] `core/analisis.js` sebagai sumber angka tunggal.
+- [ ] Hero dengan cincin kemajuan dan tindakan seterusnya.
+- [ ] 6 KPI: guru, pencerap, selesai, purata, tertunggak, tanpa tarikh.
+- [ ] Kemajuan setiap kitaran.
+- [ ] Taburan band daripada instrumen.
+- [ ] Jadual terdekat dan tindakan segera.
+- [ ] Aktiviti terkini.
+- [ ] Liputan data dan kemajuan panitia.
+- [ ] Animasi kiraan, bar dan cincin; hormati reduced-motion.
+
+### Fasa 4 — Tetapan
+- [x] Nama sekolah, nama pendek, kod, alamat, telefon, e-mel.
+- [x] Muat naik, pratonton dan buang logo.
+- [x] Senarai guru dengan foto, muat naik dan buang foto.
+- [x] Carian guru.
+- [x] Tetapan AI pilihan (URL, model, kunci) dengan amaran keselamatan.
+- [x] Uji sambungan AI dan penanda status hijau pada butang terapung.
+- [x] Pemilih tema, butang terapung dan ringkasan sumber data dalam Tetapan.
+
+### Fasa 5 — Pembantu TILIK
+- [x] Halaman chat dengan logo sekolah.
+- [x] Jawapan tempatan berdasarkan `core/analisis.js`.
+- [x] Soalan pantas dan sejarah perbualan pada peranti.
+- [x] Mod AI pilihan melalui endpoint OpenAI-compatible atau Worker.
+- [x] Butang “Laporkan” untuk mencipta aduan daripada perbualan.
+- [x] Jika AI gagal, jawapan tempatan digunakan sebagai sandaran.
+
+### Fasa 6 — Aduan
+- [x] Entiti `aduan` dalam `config/entities.json`.
+- [x] `core/aduan.js`: cipta, kemas kini, komen, sejarah, eksport, import.
+- [x] `pages/aduan.html`: borang, penapis, senarai, butiran, tindak balas.
+- [x] Setiap rekod mempunyai `dicipta`, `dikemasKini`, `status`, `keutamaan`, `sumber`, `sejarah[]`.
+- [x] Eksport `bugs.report` (JSON) dan import semula dengan gabungan.
+- [x] Integrasi chatbot: aduan daripada chat ditandakan `sumber: "chat"`.
+
+### Fasa 7 — Pengujian
+- [ ] `node --check` untuk semua JS yang diubah.
+- [ ] JSON config sah.
+- [ ] Ujian 412px, 360px dan 320px.
+- [ ] Tiada ralat konsol (termasuk favicon 404).
+- [ ] Import CSV/XLSX masih berfungsi.
+- [ ] Sandaran dan pemulihan masih menggabung.
+- [ ] Tema kekal selepas muat semula.
+- [ ] Aduan kekal selepas muat semula dan boleh dieksport/import.
+
+### Fasa 8 — Deploy
+- [ ] Commit dan push ke GitHub Pages hanya selepas pengesahan pengguna.
+- [ ] Uji versi GitHub Pages pada telefon.
+- [ ] Simpan salinan `bugs.report` dalam repo jika perlu.
+
+### Fasa 9 — Manifes Sistem
+- [x] `tools/manifest.js` mengimbas pokok projek.
+- [x] `latest_system_file.json` merekod saiz fail, cap masa, pokok folder, ringkasan folder dan jenis fail.
+- [x] `run.bat` menjana semula manifes sebelum pelayan dimulakan.
+- [x] `tools/push.js` menjana semula manifes sebelum commit/push.
+- [x] Semak manifes selepas setiap fasa pembangunan.
+
+Manifes ini ialah rujukan pantas untuk:
+- fail mana yang berubah dan bila;
+- saiz fail yang semakin membesar;
+- folder yang perlu dipecahkan atau dibersihkan;
+- fail yang perlu ditambah ke `.gitignore` jika mengandungi data sensitif.
+
+## 5. Model Data Aduan
+
+```json
+{
+  "id": "uuid",
+  "tajuk": "Butang simpan tidak berfungsi",
+  "jenis": "Bug",
+  "keutamaan": "Tinggi",
+  "status": "Baru",
+  "halaman": "Cerapan",
+  "butiran": "Butang simpan tidak memberi respons.",
+  "nama": "Nama pengguna",
+  "hubungan": "e-mel atau telefon",
+  "sumber": "halaman",
+  "tindakBalas": "",
+  "dicipta": "2026-12-09T08:00:00.000Z",
+  "dikemasKini": "2026-12-09T08:00:00.000Z",
+  "sejarah": [
+    {
+      "masa": "2026-12-09T08:00:00.000Z",
+      "oleh": "Pengguna",
+      "tindakan": "Aduan dicipta",
+      "nota": "Butang simpan tidak berfungsi."
+    }
+  ]
+}
+```
+
+Peraturan:
+- `dicipta` tidak berubah selepas rekod dibuat.
+- `dikemasKini` dikemas kini pada setiap perubahan.
+- Setiap perubahan status, tindak balas atau komen menambah satu entri `sejarah`.
+- Tiada padam. Aduan ditutup dengan status `Ditutup`.
+- Import menggabung mengikut `id`; rekod tanpa `id` dianggap baharu.
+
+## 6. Format `bugs.report`
+
+```json
+{
+  "app": "TILIK 27",
+  "versi": 1,
+  "dieksport": "2026-12-09T08:00:00.000Z",
+  "jumlah": 0,
+  "aduan": []
+}
+```
+
+Fail ini ialah **templat dan hasil eksport**. Pelayar tidak boleh menulis terus ke fail dalam repo; halaman Aduan menyimpan rekod dalam IndexedDB dan memuat turun `bugs.report` apabila diminta.
+
+## 7. Keselamatan dan Had
+
+- GitHub Pages ialah hosting statik. Tiada pelayan untuk menyimpan aduan secara pusat.
+- Aduan, logo dan foto guru disimpan pada peranti pengguna.
+- Kunci API AI dalam `localStorage` boleh dilihat oleh pengguna peranti itu. Untuk produksi, gunakan proksi pelayan (contoh: Google Apps Script) dan jangan simpan kunci di pelayar.
+- Data sandaran dan aduan boleh dieksport sebagai JSON untuk disimpan dalam repo atau dihantar kepada penyelaras.
+- Jangan masukkan data murid atau guru sebenar ke dalam repo awam.
+
+## 8. Risiko dan Mitigasi
+
+| Risiko | Mitigasi |
+|---|---|
+| Storan pelayar penuh | Kecilkan gambar, had saiz, beri mesej jelas, benarkan buang logo/foto |
+| Tema tidak konsisten | Semua warna melalui token; tema hanya menukar token |
+| Nombor dashboard bercanggah | Satu enjin `core/analisis.js` untuk semua paparan |
+| Aduan hilang | Eksport `bugs.report`; import menggabung |
+| Kunci AI terdedah | Amaran jelas, mod AI lalai mati, cadangan proksi |
+| Navigasi sesak pada 412px | Nav utama 5 item; halaman lain dalam menu boleh buka/tutup |
+| Cetakan terjejas oleh tema gelap | Tema hanya `@media screen`; cetakan hitam atas putih |
+
+## 9. Definisi Selesai
+
+Satu fasa dianggap selesai apabila:
+1. Tiada ralat konsol pada halaman yang diuji.
+2. Paparan 412px kemas dan tiada teks terpotong.
+3. Semua butang penting boleh dicapai dengan sentuhan 48px.
+4. Data lama tidak berubah kecuali medan yang diedit.
+5. `node --check` lulus dan JSON sah.
+6. Perubahan dilaporkan dalam jawapan akhir.

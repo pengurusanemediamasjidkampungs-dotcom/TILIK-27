@@ -159,6 +159,14 @@ for (const pattern of WAJIB_ABAI) {
 const msg = process.argv.slice(2).join(' ')
   || 'Kemas kini TILIK 27 ' + new Date().toLocaleString('sv-SE').slice(0, 16);
 
+// Segarkan manifes supaya latest_system_file.json sentiasa sepadan dengan fail yang di-push.
+try {
+  console.log('🧾 Menjana latest_system_file.json…');
+  execFileSync(process.execPath, [path.join(ROOT, 'tools', 'manifest.js')], { stdio: 'inherit' });
+} catch (e) {
+  console.warn('[!] Manifes gagal dijana: ' + e.message);
+}
+
 git(['add', '-A']);
 
 const diff = git(['diff', '--cached', '--name-only']);

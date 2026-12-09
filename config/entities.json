@@ -1,17 +1,18 @@
 {
   "guru": {
-    "label": "Guru", "empty": "Tiada guru. Tambah atau tampal senarai nama.", "import": true,
+    "label": "Guru", "empty": "Tiada guru. Tambah, tampal, atau muat naik fail.", "import": true,
     "fields": [
-      { "key": "nama", "label": "Nama", "type": "text", "required": true },
-      { "key": "panitia", "label": "Panitia", "type": "text" },
-      { "key": "jawatan", "label": "Jawatan", "type": "text" }
+      { "key": "nama", "label": "Nama", "type": "text", "required": true, "aliases": ["nama guru", "nama penuh", "guru"] },
+      { "key": "panitia", "label": "Panitia", "type": "text", "aliases": ["mata pelajaran", "subjek"] },
+      { "key": "jawatan", "label": "Jawatan", "type": "text", "aliases": ["jawatan guru", "peranan"] },
+      { "key": "foto", "label": "Foto", "type": "foto", "hideInTable": true, "hideInForm": true }
     ]
   },
   "pencerap": {
-    "label": "Pencerap", "empty": "Tiada pencerap. Tambah Pengetua dan PK.", "import": true,
+    "label": "Pencerap", "empty": "Tiada pencerap. Tambah, tampal, atau muat naik fail.", "import": true,
     "fields": [
-      { "key": "nama", "label": "Nama", "type": "text", "required": true },
-      { "key": "jawatan", "label": "Jawatan", "type": "text" }
+      { "key": "nama", "label": "Nama", "type": "text", "required": true, "aliases": ["nama pencerap", "pencerap", "nama penuh"] },
+      { "key": "jawatan", "label": "Jawatan", "type": "text", "aliases": ["jawatan pencerap", "peranan"] }
     ]
   },
   "cerapan": {
@@ -22,6 +23,20 @@
       { "key": "kitaran", "label": "Kitaran", "type": "select", "options": "cfg:cycles" },
       { "key": "tarikh", "label": "Tarikh", "type": "date" },
       { "key": "status", "label": "Status", "type": "select", "options": ["dirancang", "selesai"] }
+    ]
+  },
+  "aduan": {
+    "label": "Aduan", "empty": "Tiada aduan. Tekan Lapor masalah untuk mula.",
+    "fields": [
+      { "key": "tajuk", "label": "Tajuk", "type": "text", "required": true },
+      { "key": "jenis", "label": "Jenis", "type": "select", "options": ["Bug", "Cadangan", "Soalan", "Data", "Paparan"] },
+      { "key": "keutamaan", "label": "Keutamaan", "type": "select", "options": ["Rendah", "Sederhana", "Tinggi", "Kritikal"] },
+      { "key": "status", "label": "Status", "type": "select", "options": ["Baru", "Disemak", "Sedang dibaiki", "Selesai", "Ditutup"] },
+      { "key": "halaman", "label": "Halaman", "type": "text" },
+      { "key": "butiran", "label": "Butiran", "type": "textarea" },
+      { "key": "nama", "label": "Nama", "type": "text" },
+      { "key": "hubungan", "label": "Hubungan", "type": "text" },
+      { "key": "tindakBalas", "label": "Tindak balas", "type": "textarea" }
     ]
   }
 }
