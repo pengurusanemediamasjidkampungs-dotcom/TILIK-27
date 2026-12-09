@@ -7,6 +7,14 @@ const IMAGE = /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/;
 
 const bersih = (value, max = 80) => String(value ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
 
+// Monogram 1–2 huruf daripada nama sekolah (cth. "SMK Jugra" → "SJ").
+function monogram(teks, fallback = 'T') {
+  const kata = String(teks || '').trim().split(/\s+/).filter(Boolean);
+  if (!kata.length) return fallback;
+  if (kata.length === 1) return kata[0].slice(0, 2).toUpperCase();
+  return kata.map(x => x[0]).join('').slice(0, 2).toUpperCase();
+}
+
 function asas(cfg) {
   return {
     sekolah: bersih(cfg?.app?.school || cfg?.app?.name || '', 80),
@@ -94,7 +102,10 @@ export function guna(cfg) {
     } else {
       logo.removeAttribute('src');
       logo.hidden = true;
-      if (mark) mark.hidden = false;
+      if (mark) {
+        mark.hidden = false;
+        mark.textContent = monogram(s.sekolah, monogram(cfg?.app?.name));
+      }
     }
   }
 
@@ -111,8 +122,7 @@ export function guna(cfg) {
       fabLogo.removeAttribute('src');
       fabLogo.hidden = true;
       fabMark.hidden = false;
-      fabMark.textContent = String(s.sekolah || cfg?.app?.name || 'T').trim()
-        .split(/\s+/).map(x => x[0] || '').join('').slice(0, 2).toUpperCase();
+      fabMark.textContent = monogram(s.sekolah, monogram(cfg?.app?.name));
     }
   }
   const fab = document.getElementById('fab-chat');

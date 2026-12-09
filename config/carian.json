@@ -1,0 +1,22 @@
+{
+  "minPanjang": 2,
+  "maksHasil": 8,
+  "entiti": {
+    "guru": { "utama": "nama", "halaman": "data" },
+    "pencerap": { "utama": "nama", "halaman": "data" },
+    "cerapan": {
+      "utama": "guru",
+      "tajuk": ["guru", "kitaran"],
+      "halaman": ["jadual", "cerapan"],
+      "medan": ["guru", "pencerap", "kitaran", "tarikh", "status", "catatan", "band", "peratus"],
+      "labelMedan": { "catatan": "Catatan", "band": "Band", "peratus": "Peratus" }
+    },
+    "aduan": { "utama": "tajuk", "halaman": "aduan" },
+    "memo": { "utama": "tajuk", "halaman": "dashboard" },
+    "memoItem": {
+      "utama": "teks",
+      "halaman": "dashboard",
+      "induk": { "entiti": "memo", "medan": "memoId", "tajuk": "tajuk" }
+    }
+  }
+}

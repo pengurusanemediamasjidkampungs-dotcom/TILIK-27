@@ -8,9 +8,9 @@ import {
   cariSeterusnya, tambahHari
 } from './masa.js';
 import { ringkasanAnalisis, cadanganAnalisis, ringkasanEntiti } from './rumusan.js';
+import { cariGlobal, teksCarianKonteks } from './carian.js';
 
 const had = (v, min, max) => Math.max(min, Math.min(max, Math.floor(Number(v) || 0)));
-const teks = v => String(v ?? '').trim();
 
 let cacheSolat = null;
 
@@ -30,12 +30,11 @@ export async function bacaSolat(ctx, tarikh = tarikhMalaysia()) {
   const senarai = Array.isArray(cfg.waktu) ? cfg.waktu : [];
   const hari = (cfg.hari || []).find(h => h.tarikh === tarikh) || null;
   const hariIni = tarikhMalaysia();
-  const sekarang = tarikh === hariIni
-    ? new Date()
-    : new Date(`${tarikh}T${tarikh > hariIni ? '00:00:00' : '23:59:59'}+08:00`);
-  let next = hari ? cariSeterusnya(hari, senarai, sekarang) : null;
+  const sekarang = new Date();
+  const adalahHariIni = tarikh === hariIni;
+  let next = adalahHariIni && hari ? cariSeterusnya(hari, senarai, sekarang) : null;
   let esok = false;
-  if (hari && !next) {
+  if (adalahHariIni && hari && !next) {
     const hariEsok = (cfg.hari || []).find(h => h.tarikh === tambahHari(tarikh, 1));
     const calon = hariEsok ? cariSeterusnya(hariEsok, senarai, sekarang) : null;
     if (calon) { next = calon; esok = true; }
@@ -64,20 +63,21 @@ function rekodRingkas(rec, def) {
 function teksEntiti(senaraiEntiti, maxRekod, maxAksara) {
   const bahagian = [];
   let jumlahAksara = 0;
+  let dipotong = false;
   for (const e of senaraiEntiti) {
     const baris = [`${e.label} (${e.key}) — ${e.rows.length} rekod`];
     const hadRekod = Math.min(e.rows.length, maxRekod);
     for (let i = 0; i < hadRekod; i++) {
+      if (jumlahAksara >= maxAksara) { dipotong = true; break; }
       const satu = JSON.stringify(rekodRingkas(e.rows[i], e.def));
-      if (jumlahAksara + satu.length > maxAksara) {
-        baris.push('  … data dipotong kerana had panjang konteks.');
-        break;
-      }
+      if (jumlahAksara + satu.length > maxAksara) { dipotong = true; break; }
       jumlahAksara += satu.length;
       baris.push(`  ${i + 1}. ${satu}`);
     }
     if (e.rows.length > hadRekod) baris.push(`  … dan ${e.rows.length - hadRekod} rekod lagi.`);
+    if (dipotong) baris.push('  … data dipotong kerana had panjang konteks.');
     bahagian.push(baris.join('\n'));
+    if (dipotong) break;
   }
   return bahagian.join('\n\n');
 }
@@ -189,6 +189,13 @@ export async function konteksPenuh(ctx, pilihan = {}) {
   const waktuTeks = solat?.hari
     ? solat.senarai.map(w => `${w.label} ${peta[`solat.${w.key}`]}`).join(', ')
     : '';
+  let carianTeks = '';
+  if (pilihan.soalan) {
+    try {
+      const hasil = await cariGlobal(ctx, pilihan.soalan, { maks: 6, sumber: entiti });
+      if (hasil.hasil.length) carianTeks = teksCarianKonteks(hasil);
+    } catch { /* carian pilihan sahaja */ }
+  }
 
   return [
     'SISTEM',
@@ -216,6 +223,7 @@ export async function konteksPenuh(ctx, pilihan = {}) {
     'CADANGAN OTOMATIK',
     peta['analisis.cadangan'],
     '',
+    ...(carianTeks ? ['HASIL CARIAN RELEVAN', carianTeks, ''] : []),
     'SEMUA DATA PADA PERANTI',
     teksEntiti(entiti, maxRekod, maxAksara)
   ].filter(x => x !== '').join('\n');

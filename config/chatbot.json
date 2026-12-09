@@ -1,12 +1,13 @@
 {
-  "welcome": "Salam! Saya Pembantu {app}. Saya boleh membaca semua data pada peranti, keadaan sistem, masa Malaysia dan waktu solat di {school}. Gunakan menu shortcut di atas atau taip soalan.",
-  "nota": "Jawapan tempatan dikira daripada data pada peranti ini. Mod AI pilihan boleh mengolah draf laporan menggunakan konteks sistem, data dan waktu yang sama. Tetapan AI di halaman Tetapan.",
+  "welcome": "Salam! Saya Pembantu {app}. Saya boleh membaca semua data pada peranti, membuat carian global, menyemak keadaan sistem, masa Malaysia dan waktu solat di {school}. Gunakan menu shortcut di atas atau taip soalan.",
+  "nota": "Jawapan tempatan dikira daripada data pada peranti ini. Carian global menggunakan kata kunci nama, panitia, tajuk atau tarikh. Mod AI pilihan boleh mengolah draf laporan menggunakan konteks sistem, data dan waktu yang sama. Tetapan AI di halaman Tetapan.",
   "konteks": {
     "maxRekod": 100,
     "maxAksara": 24000
   },
   "menu": [
     { "label": "Ringkasan cerapan", "prompt": "Ringkasan cerapan" },
+    { "label": "Cari data", "prompt": "Cari data" },
     { "label": "Guru belum dicerap", "prompt": "Siapa guru belum dicerap?" },
     { "label": "Cerapan tertunggak", "prompt": "Apakah cerapan tertunggak?" },
     { "label": "Purata & band", "prompt": "Purata skor dan taburan band" },

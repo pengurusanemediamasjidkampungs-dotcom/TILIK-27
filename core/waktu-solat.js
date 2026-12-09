@@ -135,6 +135,10 @@ export async function waktuSolat(el, { j }) {
       clearInterval(jam);
       return;
     }
+    if (tarikhMalaysia() !== hariIni) {
+      lukis();
+      return;
+    }
     if (!next) return;
     const baki = next.masa - Date.now();
     if (baki <= 0 || !elBaki) {

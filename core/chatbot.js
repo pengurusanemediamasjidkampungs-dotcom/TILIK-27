@@ -8,6 +8,7 @@ import { jawabSoalan } from './pembantu.js';
 import { bukaAduanBaru } from './aduan-ui.js';
 import { bacaLaluan } from './laluan.js';
 import { konteksPenuh, petaKonteks, isiTemplate } from './konteks.js';
+import { formatChat } from './chat-format.js';
 import { simpanDraf } from './draf.js';
 
 const KUNCI = 'tilik.chatbot';
@@ -25,7 +26,13 @@ function bacaSejarah() {
         text: m.text.slice(0, 12000),
         masa: String(m.masa || ''),
         nota: String(m.nota || ''),
-        jenis: m.jenis === 'draf' ? 'draf' : ''
+        jenis: m.jenis === 'draf' ? 'draf' : '',
+        pautan: Array.isArray(m.pautan)
+          ? m.pautan
+            .filter(p => p && /^#\/[a-z0-9-]+$/i.test(String(p.hash || '')))
+            .slice(0, 3)
+            .map(p => ({ label: String(p.label || '').slice(0, 40), hash: String(p.hash) }))
+          : []
       }));
   } catch {
     return [];
@@ -139,11 +146,14 @@ export async function chatbot(el, ctx) {
   const lukis = () => {
     log.innerHTML = sejarah.length
       ? sejarah.map((m, i) => `<div class="chat-msg ${m.role === 'user' ? 'user' : 'bot'}" data-i="${i}">
-          <div class="chat-bubble">${esc(m.text).replace(/\n/g, '<br>')}</div>
+          <div class="chat-bubble">${formatChat(m.text)}</div>
           <span class="chat-masa">${esc(m.masa)}</span>
           ${m.jenis === 'draf' ? `<div class="chat-act">
             <button class="btn ghost sm" type="button" data-draf-simpan="${i}">Guna dalam laporan</button>
             <button class="btn ghost sm" type="button" data-draf-salin="${i}">Salin</button>
+          </div>` : ''}
+          ${Array.isArray(m.pautan) && m.pautan.length ? `<div class="chat-act">
+            ${m.pautan.map(p => `<a class="btn ghost sm" href="${esc(p.hash)}">${esc(p.label)}</a>`).join('')}
           </div>` : ''}
           ${m.nota ? `<small class="chat-nota-msg">${esc(m.nota)}</small>` : ''}
         </div>`).join('')
@@ -186,6 +196,8 @@ export async function chatbot(el, ctx) {
     let jawapan = '';
     let nota = '';
     let jenis = '';
+    let pautan = [];
+    const meta = {};
 
     try {
       if (draf) {
@@ -216,20 +228,22 @@ export async function chatbot(el, ctx) {
         }
       } else if (sediaAI(ai)) {
         try {
-          const konteks = await konteksPenuh(ctx, conf.konteks || {});
+          const konteks = await konteksPenuh(ctx, { ...(conf.konteks || {}), soalan: q });
           jawapan = await tanyaAI({ soalan: q, konteks, sejarah: sejarah.slice(0, -1) });
         } catch (err) {
           nota = 'Mod AI gagal: ' + (err.message || 'ralat') + '. Jawapan tempatan digunakan.';
-          jawapan = await jawabSoalan(q, ctx);
+          jawapan = await jawabSoalan(q, ctx, meta);
+          pautan = meta.pautan || [];
         }
       } else {
-        jawapan = await jawabSoalan(q, ctx);
+        jawapan = await jawabSoalan(q, ctx, meta);
+        pautan = meta.pautan || [];
       }
     } catch (err) {
       jawapan = 'Maaf, saya tidak dapat membaca data: ' + (err.message || 'ralat') + '.';
     } finally {
       taip.remove();
-      sejarah.push({ role: 'assistant', text: jawapan, masa: masaSekarang(), nota, jenis });
+      sejarah.push({ role: 'assistant', text: jawapan, masa: masaSekarang(), nota, jenis, pautan });
       sejarah = sejarah.slice(-MAKS);
       simpanSejarah(sejarah);
       sibuk = false;

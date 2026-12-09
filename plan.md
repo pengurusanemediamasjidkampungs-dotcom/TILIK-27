@@ -104,6 +104,8 @@ plan.md               # dokumen ini
 - [ ] Liputan data dan kemajuan panitia.
 - [ ] Animasi kiraan, bar dan cincin; hormati reduced-motion.
 - [x] Memo peribadi dengan senarai semak bercap masa (`core/memo.js`).
+- [x] Kad waktu solat daripada `config/waktu-solat.json` dengan sorotan waktu seterusnya, kira detik dan ulang ke Subuh esok (`core/waktu-solat.js`).
+- [x] Bar navigasi bawah 5 item utama berikon dengan keadaan aktif jelas, sheet menu berikon untuk semua halaman, dan badge kiraan Cerapan/Aduan daripada `config/app.json` (`pages[].icon`, `pages[].badge`).
 - [x] Jam randik dan kira detik dengan keadaan kekal merentas halaman (`core/alat-masa.js`).
 - [x] Harness automatik dashboard untuk memo, alat masa dan susun atur (`tools/harness.mjs`).
 
@@ -125,6 +127,9 @@ plan.md               # dokumen ini
 - [x] Butang “Laporkan” untuk mencipta aduan daripada perbualan.
 - [x] Jika AI gagal, jawapan tempatan digunakan sebagai sandaran.
 - [x] Butang pangkah (X) dalam kepala chatbot untuk kembali ke halaman sebelumnya; kekunci Escape juga berfungsi.
+- [x] Konteks penuh untuk mod AI: identiti sistem, semua entiti, analisis, masa Malaysia dan waktu solat (`core/konteks.js`); templat draf laporan dalam `config/chatbot.json`.
+- [x] Carian data global merentas semua entiti dengan metadata dalam `config/carian.json` dan enjin `core/carian.js`; hasil dipaparkan dengan pautan halaman berkaitan, dan hasil relevan disisipkan ke dalam konteks AI.
+- [x] Format mesej chat selamat (`core/chat-format.js`): subset Markdown (tajuk, tebal, condong, kod, senarai, jadual, pautan) dirender tanpa simbol tertinggal; HTML kekal teks; jawapan panjang tidak melimpah keluar skrin.
 
 ### Fasa 6 — Aduan
 - [x] Entiti `aduan` dalam `config/entities.json`.

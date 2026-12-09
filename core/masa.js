@@ -33,13 +33,6 @@ export function labelTarikh(nilai) {
   });
 }
 
-export function labelHari(nilai) {
-  if (!nilai) return '—';
-  return new Date(`${nilai}T00:00:00+08:00`).toLocaleDateString('ms-MY', {
-    weekday: 'long', timeZone: TZ
-  });
-}
-
 export function bakiTeks(ms) {
   const t = Math.max(0, Math.ceil(ms / 1000));
   return `${dua(Math.floor(t / 3600))}:${dua(Math.floor(t / 60) % 60)}:${dua(t % 60)}`;

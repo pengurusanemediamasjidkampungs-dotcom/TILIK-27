@@ -11,7 +11,7 @@ const crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'latest_system_file.json');
 
-const ABAI = new Set(['.git', 'node_modules', '_ujian', 'backup', 'sandaran', 'data', '.idea', '.vscode']);
+const ABAI = new Set(['.git', 'node_modules', 'backup', 'sandaran', 'data', '.idea', '.vscode']);
 const ABAI_FAIL = new Set(['.env', 'latest_system_file.json', '.DS_Store', 'Thumbs.db']);
 const TEKS = new Set(['.js', '.mjs', '.cjs', '.json', '.html', '.css', '.md', '.txt', '.bat', '.ps1', '.report', '.svg', '.yml', '.yaml', '.gitignore']);
 const HASH_MAKS = 2 * 1024 * 1024;

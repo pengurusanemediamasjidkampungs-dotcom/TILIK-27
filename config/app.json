@@ -5,13 +5,13 @@
   "cycles": ["Cerapan 1", "Cerapan 2"],
   "defaultInstrument": "pdp-sample-v1",
   "pages": [
-    { "id": "dashboard", "file": "pages/dashboard.html", "label": "Dashboard", "desc": "Ringkasan dan tindakan" },
-    { "id": "data",      "file": "pages/data.html",      "label": "Data",      "desc": "Guru, pencerap, sandaran" },
-    { "id": "jadual",    "file": "pages/jadual.html",    "label": "Jadual",    "desc": "Jana dan tarikhkan cerapan" },
-    { "id": "cerapan",   "file": "pages/cerapan.html",   "label": "Cerapan",   "desc": "Isi skor dan catatan" },
-    { "id": "laporan",   "file": "pages/laporan.html",   "label": "Laporan",   "desc": "Cetak laporan selesai" },
-    { "id": "chat-bot",  "file": "pages/chat-bot.html",  "label": "Pembantu",  "desc": "Chatbot data cerapan", "fab": false },
-    { "id": "setting",   "file": "pages/setting.html",   "label": "Tetapan",   "desc": "Identiti, tema, foto, AI" },
-    { "id": "aduan",     "file": "pages/aduan.html",     "label": "Aduan",     "desc": "Lapor masalah dan cadangan" }
+    { "id": "dashboard", "file": "pages/dashboard.html", "label": "Dashboard", "desc": "Ringkasan dan tindakan", "icon": "grid" },
+    { "id": "data",      "file": "pages/data.html",      "label": "Data",      "desc": "Guru, pencerap, sandaran", "icon": "data" },
+    { "id": "jadual",    "file": "pages/jadual.html",    "label": "Jadual",    "desc": "Jana dan tarikhkan cerapan", "icon": "calendar" },
+    { "id": "cerapan",   "file": "pages/cerapan.html",   "label": "Cerapan",   "desc": "Isi skor dan catatan", "icon": "clipboard", "badge": { "entity": "cerapan", "field": "status", "not": "selesai" } },
+    { "id": "laporan",   "file": "pages/laporan.html",   "label": "Laporan",   "desc": "Cetak laporan selesai", "icon": "file" },
+    { "id": "chat-bot",  "file": "pages/chat-bot.html",  "label": "Pembantu",  "desc": "Chatbot data cerapan", "fab": false, "icon": "chat" },
+    { "id": "setting",   "file": "pages/setting.html",   "label": "Tetapan",   "desc": "Identiti, tema, foto, AI", "icon": "gear" },
+    { "id": "aduan",     "file": "pages/aduan.html",     "label": "Aduan",     "desc": "Lapor masalah dan cadangan", "icon": "flag", "badge": { "entity": "aduan", "field": "status", "equals": "Baru" } }
   ]
 }

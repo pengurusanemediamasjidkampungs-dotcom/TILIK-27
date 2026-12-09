@@ -151,7 +151,13 @@ Prasyarat: `run.bat` aktif di `http://127.0.0.1:8080`. Ujian menggunakan profil 
 - Memo: tambah, ubah, senarai semak, cap masa ISO, kekal selepas muat semula, padam bersama item.
 - Jam randik: mula, jeda, set semula dan kekal selepas muat semula.
 - Kira detik: pratetap, mula, tamat, set semula dan kekal selepas muat semula.
-- 412px dan 320px tanpa skrol mendatar; butang sentuh 48px; tiada ralat konsol.
+- Waktu solat: lima waktu daripada config, highlight waktu seterusnya dengan masa diuji, kira detik berjalan, julat data dipaparkan.
+- Chatbot: menu shortcut dan templat daripada config, jawapan waktu solat, draf cadangan disimpan dan boleh dimasukkan ke medan Catatan pada Cerapan, kemudian dipadam.
+- Carian global: kata kunci panitia/nama/tajuk merentas guru, cerapan, aduan, memo dan item semakan (ikut induk memo), pautan halaman, dan hasil kosong yang jelas.
+- Format mesej chat: markdown subset selamat (tajuk, **tebal**, *condong*, kod, senarai, jadual paip, pautan) dipaparkan tanpa simbol tertinggal; HTML berbahaya kekal teks; buih panjang tidak melimpah keluar skrin.
+- Polish mudah alih: kad KPI padat, monogram brand daripada nama sekolah, FAB 56px dengan clearance bawah, dan ruang chat kosong yang padat.
+- Navigasi: bar bawah 5 item utama berikon dengan keadaan aktif jelas, sheet menu berikon untuk semua halaman, dan badge kiraan Cerapan tertunggak / Aduan baharu daripada config.
+- 412px dan 320px tanpa skrol mendatar; butang sentuh 48px; tiada ralat konsol. Jumlah semasa: 84 ujian lulus (2026-12-10).
 
 Harness keluar dengan kod 1 jika ada kegagalan.
 

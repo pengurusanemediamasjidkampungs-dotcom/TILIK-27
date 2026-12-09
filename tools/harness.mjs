@@ -10,6 +10,9 @@ import { join } from 'node:path';
 const BASE = process.env.TILIK_URL || 'http://127.0.0.1:8080';
 const PORT_DIMINTA = Number(process.env.CDP_PORT || 0);
 const SOLAT = JSON.parse(readFileSync(new URL('../config/waktu-solat.json', import.meta.url), 'utf8'));
+const CHATBOT = JSON.parse(readFileSync(new URL('../config/chatbot.json', import.meta.url), 'utf8'));
+const CARIAN = JSON.parse(readFileSync(new URL('../config/carian.json', import.meta.url), 'utf8'));
+const APP = JSON.parse(readFileSync(new URL('../config/app.json', import.meta.url), 'utf8'));
 const CALON_CHROME = [
   process.env.CHROME_PATH,
   'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
@@ -148,6 +151,22 @@ try {
     return !!i && i.min === awal && i.max === akhir && i.value >= awal && i.value <= akhir;
   })()`));
   lapor('Sumber waktu solat dipaparkan', await nilai(`/Takwim Waktu Solat/.test(document.querySelector('.solat-nota')?.textContent || '')`));
+  lapor('Kad KPI padat', await nilai(`(() => { const c = document.querySelector('.kpis .card'); return !!c && c.getBoundingClientRect().height <= 100; })()`), await nilai(`Math.round(document.querySelector('.kpis .card')?.getBoundingClientRect().height || 0) + 'px'`));
+  const kataSekolah = String(APP.app.school || '').trim().split(/\s+/).filter(Boolean);
+  const markJangka = kataSekolah.length > 1
+    ? kataSekolah.map(w => w[0]).join('').slice(0, 2).toUpperCase()
+    : (kataSekolah[0] || 'T').slice(0, 2).toUpperCase();
+  lapor('Monogram brand ikut sekolah', await nilai(`document.getElementById('brand-mark')?.textContent`) === markJangka, markJangka);
+  lapor('FAB kompak dengan clearance bawah', await nilai(`(() => { const f = document.querySelector('#fab-chat'); const m = document.getElementById('main'); const r = f?.getBoundingClientRect(); return !!r && r.height >= 48 && r.height <= 56 && parseFloat(getComputedStyle(m).paddingBottom) >= 120; })()`));
+  const labelNavJangka = APP.nav.primary.map(id => APP.pages.find(p => p.id === id)?.label).join('|');
+  const labelNav = await nilai(`[...document.querySelectorAll('#nav a .nav-label')].map(x => x.textContent).join('|')`);
+  const ikonNavOk = await nilai(`[...document.querySelectorAll('#nav a')].every(a => a.querySelector('svg.nav-svg'))`);
+  lapor('Bar bawah berikon', labelNav === labelNavJangka && ikonNavOk, labelNav);
+  lapor('Item bar bawah aktif jelas', await nilai(`(() => { const a = document.querySelector('#nav a[aria-current]'); return !!a && a.dataset.id === 'dashboard' && getComputedStyle(a.querySelector('.nav-label')).fontWeight === '800'; })()`));
+  await klik('#btn-menu');
+  lapor('Menu sheet berikon', await tunggu(`document.getElementById('menu-sheet')?.open === true`) && await nilai(`(() => { const a = [...document.querySelectorAll('#menu-links a')]; return a.length === ${APP.pages.length} && a.every(x => x.querySelector('.menu-ikon svg.nav-svg')); })()`));
+  await klik('[data-tutup-menu]');
+  await tunggu(`!document.getElementById('menu-sheet')?.open`);
   lapor('Jam navbar di tengah', await nilai(`(() => {
     const c = document.querySelector('.appbar-clock');
     if (!c) return false;
@@ -375,7 +394,8 @@ try {
   })();`;
 
   await hantar('Emulation.setDeviceMetricsOverride', { width: 412, height: 915, deviceScaleFactor: 1, mobile: true });
-  await hantar('Page.addScriptToEvaluateOnNewDocument', { source: mock });
+  const mockRes = await hantar('Page.addScriptToEvaluateOnNewDocument', { source: mock });
+  const mockId = mockRes.result?.identifier;
   await hantar('Page.reload');
   lapor('Waktu solat live dimuat', await tunggu(`!!document.querySelector('.solat-next [data-solat-baki]')`));
   const solatInfo = await nilai(`(() => {
@@ -396,6 +416,122 @@ try {
   await tidur(1400);
   const bakiKedua = await nilai(`document.querySelector('[data-solat-baki]')?.textContent || ''`);
   lapor('Kiraan detik solat berjalan', detik(bakiKedua) < detik(solatInfo.baki) && detik(bakiKedua) > 0, bakiKedua);
+
+  // Chatbot — konteks penuh, menu config, templat dan draf laporan
+  await hantar('Page.removeScriptToEvaluateOnNewDocument', { identifier: mockId });
+  await nilai(`localStorage.removeItem('tilik.chatbot'); localStorage.removeItem('tilik.draf.laporan'); true`);
+  await hantar('Page.navigate', { url: `${BASE}/?chatbot=1#/chat-bot` });
+  lapor('Chatbot dimuat', await tunggu(`!!document.querySelector('.chat-shell')`));
+  lapor('Ruang chat kosong padat', await nilai(`(() => { const s = document.querySelector('.chat-shell')?.getBoundingClientRect(); const l = document.querySelector('.chat-log')?.getBoundingClientRect(); return !!s && !!l && s.height < 650 && l.height < 280; })()`), await nilai(`Math.round(document.querySelector('.chat-shell')?.getBoundingClientRect().height || 0) + 'px'`));
+  lapor('Menu shortcut daripada config', await nilai(`[...document.querySelectorAll('.chat-chip')].map(b => b.textContent).join('|')`) === CHATBOT.menu.map(m => m.label).join('|'));
+  lapor('Menu templat ditanda', await nilai(`[...document.querySelectorAll('.chat-chip.draf')].map(b => b.textContent).join('|')`) === CHATBOT.menu.filter(m => m.template || m.teks).map(m => m.label).join('|'));
+
+  await nilai(`[...document.querySelectorAll('.chat-chip')].find(b => b.textContent === ${JSON.stringify(CHATBOT.menu.find(m => m.prompt === 'Waktu solat hari ini').label)})?.click(); true`);
+  lapor('Chatbot jawab waktu solat', await tunggu(`/Data tersedia|Waktu solat/.test([...document.querySelectorAll('.chat-msg.bot .chat-bubble')].at(-1)?.textContent || '')`));
+  lapor('Chatbot baca julat data solat', await nilai(`/1 Januari 2027/.test([...document.querySelectorAll('.chat-msg.bot .chat-bubble')].at(-1)?.textContent || '')`));
+
+  await nilai(`[...document.querySelectorAll('.chat-chip')].find(b => b.textContent === ${JSON.stringify(CHATBOT.menu.find(m => m.template === 'draf-cadangan').label)})?.click(); true`);
+  lapor('Draf cadangan dijana', await tunggu(`!!document.querySelector('[data-draf-simpan]')`));
+  lapor('Draf guna identiti config', await nilai(`(() => {
+    const t = (document.querySelector('.chat-msg.bot:has([data-draf-simpan]) .chat-bubble')?.innerText || '').replace(/\\s+/g, ' ');
+    return t.includes(${JSON.stringify(APP.app.school)}) && /CADANGAN PENAMBAHBAIKAN/.test(t);
+  })()`));
+  lapor('Draf guna analisis sebenar', await nilai(`/Cerapan selesai: \\d+ daripada \\d+/.test(document.querySelector('.chat-msg.bot:has([data-draf-simpan]) .chat-bubble')?.innerText || '')`));
+  lapor('Draf guna waktu solat config', await nilai(`/Waktu solat|Tiada data untuk/.test(document.querySelector('.chat-msg.bot:has([data-draf-simpan]) .chat-bubble')?.innerText || '')`));
+
+  await nilai(`document.querySelector('[data-draf-simpan]')?.click(); true`);
+  lapor('Draf disimpan ke peranti', await tunggu(`!!JSON.parse(localStorage.getItem('tilik.draf.laporan') || 'null')?.teks`));
+  await nilai(`document.querySelector('dialog[open] button')?.click(); true`);
+  await tidur(250);
+
+  // Draf chatbot boleh dimasukkan ke medan Catatan dan cadangan pada Cerapan.
+  await nilai(`new Promise((res, rej) => {
+    const r = indexedDB.open('tilik');
+    r.onsuccess = () => {
+      const db = r.result;
+      const tx = db.transaction(['guru', 'cerapan'], 'readwrite');
+      tx.objectStore('guru').put({ id: 'harness-guru', nama: 'Guru Harness', panitia: 'Sains' });
+      tx.objectStore('cerapan').put({ id: 'harness-cerapan', guru: 'Guru Harness', kitaran: ${JSON.stringify(APP.cycles[0])}, status: 'dirancang', tarikh: '' });
+      tx.oncomplete = () => { db.close(); res(true); };
+      tx.onerror = () => rej(tx.error);
+    };
+    r.onerror = () => rej(r.error);
+  })`);
+  await hantar('Page.navigate', { url: `${BASE}/#/cerapan` });
+  lapor('Borang cerapan dimuat', await tunggu(`!!document.querySelector('#ct')`));
+  lapor('Butang guna draf dipaparkan', await nilai(`!!document.querySelector('#ct-draf')`));
+  await nilai(`document.querySelector('#ct-draf')?.click(); true`);
+  lapor('Draf masuk ke medan catatan', await nilai(`(() => {
+    const t = (document.querySelector('#ct')?.value || '').replace(/\\s+/g, ' ');
+    return t.includes(${JSON.stringify(APP.app.school)}) && /CADANGAN PENAMBAHBAIKAN/.test(t);
+  })()`));
+  await nilai(`window.confirm = () => true; document.querySelector('#ct-draf-padam')?.click(); true`);
+  lapor('Draf boleh dipadam', await nilai(`localStorage.getItem('tilik.draf.laporan') === null && !document.querySelector('#ct-draf')`));
+
+  // Carian global — seed data khusus, kemudian kembali ke chatbot.
+  await nilai(`new Promise((res, rej) => {
+    const r = indexedDB.open('tilik');
+    r.onsuccess = () => {
+      const db = r.result;
+      const tx = db.transaction(['guru', 'pencerap', 'cerapan', 'memo', 'memoItem', 'aduan'], 'readwrite');
+      tx.objectStore('guru').put({ id: 'harness-cari-guru', nama: 'Ahmad Zulkarnain', panitia: 'Sains', jawatan: 'Guru Kanan' });
+      tx.objectStore('pencerap').put({ id: 'harness-cari-pencerap', nama: 'Puan Rohana', jawatan: 'Pengetua' });
+      tx.objectStore('cerapan').put({ id: 'harness-cari-cerapan', guru: 'Ahmad Zulkarnain', pencerap: 'Puan Rohana', kitaran: ${JSON.stringify(APP.cycles[0])}, tarikh: '2027-02-14', status: 'dirancang' });
+      tx.objectStore('memo').put({ id: 'harness-cari-memo', tajuk: 'Semak jawatankuasa Sains', tarikh: '2027-02-20', butiran: 'Bincang jadual cerapan Sains.' });
+      tx.objectStore('memoItem').put({ id: 'harness-cari-item', memoId: 'harness-cari-memo', teks: 'Semak borang Sains baharu', selesai: '' });
+      tx.objectStore('aduan').put({ id: 'harness-cari-aduan', tajuk: 'Butang simpan Sains rosak', jenis: 'Bug', status: 'Baru', halaman: 'Cerapan', butiran: 'Butang tidak berfungsi pada skrin kecil.' });
+      tx.oncomplete = () => { db.close(); res(true); };
+      tx.onerror = () => rej(tx.error);
+    };
+    r.onerror = () => rej(r.error);
+  })`);
+
+  const kiraJawapan = async kata => {
+    await hantar('Page.navigate', { url: `${BASE}/?carian=${encodeURIComponent(kata)}#/chat-bot` });
+    await tunggu(`!!document.querySelector('.chat-shell')`);
+    await nilai(`(() => {
+      const e = document.querySelector('textarea[name="soalan"]');
+      if (!e) return false;
+      e.value = ${JSON.stringify(kata)};
+      e.closest('form').requestSubmit();
+      return true;
+    })()`);
+    await tunggu(`/Hasil carian|Tiada rekod sepadan/.test([...document.querySelectorAll('.chat-msg.bot .chat-bubble')].at(-1)?.textContent || '')`, 12000);
+    return await nilai(`[...document.querySelectorAll('.chat-msg.bot .chat-bubble')].at(-1)?.textContent || ''`);
+  };
+
+  await hantar('Page.navigate', { url: `${BASE}/?cari-menu=1#/chat-bot` });
+  await tunggu(`!!document.querySelector('.chat-shell')`);
+  lapor('Menu cari data daripada config', (await nilai(`[...document.querySelectorAll('.chat-chip')].map(b => b.textContent)`))?.includes('Cari data'));
+  const jawapanCari = await kiraJawapan('Cari Sains');
+  lapor('Carian kata kunci jumps rekod', /Hasil carian/.test(jawapanCari) && /Sains/.test(jawapanCari), jawapanCari.slice(0, 80).replace(/\s+/g, ' '));
+  lapor('Carian pautan halaman', await nilai(`[...document.querySelectorAll('.chat-msg.bot a.btn')].map(a => a.href).join('|')`).then(v => String(v).includes('#/data') || String(v).includes('#/dashboard')));
+
+  const jawapanMemo = await kiraJawapan('Cari semak borang');
+  lapor('Carian item memo ikut induk', /Item semakan/.test(jawapanMemo) && /Semak jawatankuasa/.test(jawapanMemo), jawapanMemo.slice(0, 100).replace(/\s+/g, ' '));
+
+  const jawapanGuru = await kiraJawapan('Zulkarnain');
+  lapor('Carian nama guru', /Guru:.*Ahmad Zulkarnain/.test(jawapanGuru.replace(/\s+/g, ' ')), jawapanGuru.slice(0, 100).replace(/\s+/g, ' '));
+
+  const jawapanKosong = await kiraJawapan('cari qwertyxyz');
+  lapor('Carian tiada hasil', /Tiada rekod sepadan/.test(jawapanKosong));
+  lapor('Konfigurasi carian lengkap', Object.keys(CARIAN.entiti || {}).length >= 6);
+
+  // Format mesej panjang — markdown selamat dipapar tanpa simbol bersepah.
+  await nilai(`(() => {
+    const bt = String.fromCharCode(96);
+    const teks = ['# Tajuk Ujian', '', 'Ini **tebal** dan *condong* dan ' + bt + 'kod.' + bt + '.', '', '- satu', '- dua **bold**', '', '| Nama | Skor |', '| --- | --- |', '| Ahmad | 90 |', '', '<script>alert(1)</script>', '', 'Pautan [Portal](https://example.com)', '', bt + bt + bt, 'const purata = skor.reduce((a, b) => a + b, 0) / skor.length;', bt + bt + bt].join('\\n');
+    localStorage.setItem('tilik.chatbot', JSON.stringify([{ role: 'assistant', text: teks, masa: '10:00', nota: '', jenis: '', pautan: [] }]));
+    return true;
+  })()`);
+  await hantar('Page.navigate', { url: `${BASE}/?format=1#/chat-bot` });
+  await tunggu(`!!document.querySelector('.chat-bubble strong')`);
+  lapor('Markdown bold/italic/kod dipaparkan', await nilai(`(() => { const b = document.querySelector('.chat-msg.bot .chat-bubble'); return !!b && (b.querySelector('strong')?.textContent || '').includes('tebal') && (b.querySelector('em')?.textContent || '').includes('condong') && (b.querySelector('code')?.textContent || '').includes('kod'); })()`));
+  lapor('Markdown tajuk/senarai/jadual dipaparkan', await nilai(`(() => { const b = document.querySelector('.chat-msg.bot .chat-bubble'); return !!b && !!b.querySelector('.chat-md-h') && !!b.querySelector('ul.chat-md-list li') && !!b.querySelector('table.chat-md-table td'); })()`));
+  lapor('Pautan markdown dipaparkan', await nilai(`!!document.querySelector('.chat-msg.bot .chat-bubble a[href="https://example.com"]')`));
+  lapor('HTML berbahaya kekal teks', await nilai(`(() => { const b = document.querySelector('.chat-msg.bot .chat-bubble'); return !!b && !b.querySelector('script') && !b.textContent.includes('**tebal**'); })()`));
+  lapor('Buih panjang tidak melimpah', await nilai(`(() => { const b = document.querySelector('.chat-msg.bot .chat-bubble'); const s = document.querySelector('.chat-shell'); if (!b || !s) return false; const br = b.getBoundingClientRect(); const sr = s.getBoundingClientRect(); return br.right <= sr.right + 1 && document.documentElement.scrollWidth <= innerWidth; })()`));
+  lapor('Badge bar bawah dikemas kini', await nilai(`(() => { const c = document.querySelector('[data-badge="cerapan"]'); const a = document.querySelector('[data-badge-menu="aduan"]'); return !!c && !c.hidden && Number(c.textContent) >= 1 && !!a && !a.hidden && a.textContent === '1'; })()`), await nilai(`(document.querySelector('[data-badge="cerapan"]')?.textContent || '') + '/' + (document.querySelector('[data-badge-menu="aduan"]')?.textContent || '')`));
 
   lapor('Tiada ralat konsol', ralat.length === 0, ralat.slice(0, 3).join(' | '));
 
