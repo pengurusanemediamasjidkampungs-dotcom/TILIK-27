@@ -6,6 +6,7 @@ import { baca } from './identiti.js';
 import { bacaAI, sediaAI, tanyaAI } from './ai.js';
 import { jawabSoalan, konteksData } from './pembantu.js';
 import { bukaAduanBaru } from './aduan-ui.js';
+import { bacaLaluan } from './laluan.js';
 
 const KUNCI = 'tilik.chatbot';
 const MAKS = 40;
@@ -59,6 +60,9 @@ export async function chatbot(el, ctx) {
           <small>${esc(ident.sekolah)}</small>
         </div>
       </div>
+      <button class="chat-close" type="button" data-tutup aria-label="Tutup chatbot" title="Tutup">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
       <div class="chat-head-act">
         <span class="badge${sediaAI(ai) ? ' ok' : ''}" data-ai-badge>${sediaAI(ai) ? 'AI aktif' : 'Data tempatan'}</span>
         <button class="btn ghost sm" type="button" data-lapor>Lapor</button>
@@ -83,6 +87,22 @@ export async function chatbot(el, ctx) {
   const input = form.elements.soalan;
   const btn = el.querySelector('[data-hantar]');
   const badge = el.querySelector('[data-ai-badge]');
+  const btnTutup = el.querySelector('[data-tutup]');
+
+  const tutupChat = () => {
+    const lalai = cfg.default;
+    let prev = bacaLaluan(lalai);
+    if (!cfg.pages.some(p => p.id === prev) || prev === ctx.page?.id) prev = lalai;
+    location.hash = `#/${prev}`;
+  };
+
+  btnTutup.addEventListener('click', tutupChat);
+  el.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (document.querySelector('dialog[open]')) return;
+    e.preventDefault();
+    tutupChat();
+  });
 
   const lukis = () => {
     log.innerHTML = sejarah.length

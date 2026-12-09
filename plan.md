@@ -44,6 +44,7 @@ core/
   ui-aduan.js         # halaman aduan
   setting.js          # halaman tetapan
   pilihan.js          # keutamaan paparan (butang terapung)
+  laluan.js           # laluan halaman sebelumnya dalam sesi
   components.js       # REG komponen
 css/
   tokens.css          # token asas
@@ -89,6 +90,7 @@ plan.md               # dokumen ini
 - [x] Jam dipaparkan pada desktop dan dalam menu telefon.
 - [x] Butang terapung Pembantu dengan logo sekolah, penanda AI hijau, lapisan paling hadapan (`z-index: 60`) dan togol hidup/mati dalam Tetapan.
 - [x] Butang terapung disembunyikan pada halaman chatbot melalui `"fab": false` dalam `config/app.json`.
+- [x] Skrol halaman dikunci semasa menu dibuka; skrol dalam menu tidak menyeret halaman di belakang.
 
 ### Fasa 3 — Dashboard Ultra
 - [ ] `core/analisis.js` sebagai sumber angka tunggal.
@@ -117,6 +119,7 @@ plan.md               # dokumen ini
 - [x] Mod AI pilihan melalui endpoint OpenAI-compatible atau Worker.
 - [x] Butang “Laporkan” untuk mencipta aduan daripada perbualan.
 - [x] Jika AI gagal, jawapan tempatan digunakan sebagai sandaran.
+- [x] Butang pangkah (X) dalam kepala chatbot untuk kembali ke halaman sebelumnya; kekunci Escape juga berfungsi.
 
 ### Fasa 6 — Aduan
 - [x] Entiti `aduan` dalam `config/entities.json`.

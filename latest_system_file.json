@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "app": "TILIK 27",
-  "generatedAt": "2026-12-09T06:11:18.659Z",
-  "generatedAtLocal": "2026-12-09 14:11:18",
+  "generatedAt": "2026-12-09T06:28:54.028Z",
+  "generatedAtLocal": "2026-12-09 14:28:54",
   "generator": "tools/manifest.js",
   "root": ".",
   "system": {
@@ -17,28 +17,84 @@
     ]
   },
   "summary": {
-    "files": 78,
+    "files": 80,
     "directories": 9,
-    "totalBytes": 405183,
-    "totalKB": 395.7,
-    "totalMB": 0.39,
-    "latestUpdate": "2026-12-09T05:52:16.248Z",
-    "latestUpdateLocal": "2026-12-09 13:52:16"
+    "totalBytes": 478654,
+    "totalKB": 467.4,
+    "totalMB": 0.46,
+    "latestUpdate": "2026-12-09T06:27:14.389Z",
+    "latestUpdateLocal": "2026-12-09 14:27:14"
   },
   "latestFiles": [
     {
       "path": "plan.md",
-      "size": 9822,
-      "sizeKB": 9.6,
-      "mtime": "2026-12-09T05:52:16.248Z",
-      "mtimeLocal": "2026-12-09 13:52:16"
+      "size": 10098,
+      "sizeKB": 9.9,
+      "mtime": "2026-12-09T06:27:14.389Z",
+      "mtimeLocal": "2026-12-09 14:27:14"
+    },
+    {
+      "path": "css/base.css",
+      "size": 13198,
+      "sizeKB": 12.9,
+      "mtime": "2026-12-09T06:25:28.751Z",
+      "mtimeLocal": "2026-12-09 14:25:28"
+    },
+    {
+      "path": "css/chatbot.css",
+      "size": 4731,
+      "sizeKB": 4.6,
+      "mtime": "2026-12-09T06:25:21.345Z",
+      "mtimeLocal": "2026-12-09 14:25:21"
+    },
+    {
+      "path": "core/chatbot.js",
+      "size": 8074,
+      "sizeKB": 7.9,
+      "mtime": "2026-12-09T06:25:07.571Z",
+      "mtimeLocal": "2026-12-09 14:25:07"
     },
     {
       "path": "core/app.js",
-      "size": 4730,
-      "sizeKB": 4.6,
-      "mtime": "2026-12-09T05:50:46.497Z",
-      "mtimeLocal": "2026-12-09 13:50:46"
+      "size": 5036,
+      "sizeKB": 4.9,
+      "mtime": "2026-12-09T06:24:57.153Z",
+      "mtimeLocal": "2026-12-09 14:24:57"
+    },
+    {
+      "path": "core/laluan.js",
+      "size": 442,
+      "sizeKB": 0.4,
+      "mtime": "2026-12-09T06:24:45.884Z",
+      "mtimeLocal": "2026-12-09 14:24:45"
+    },
+    {
+      "path": "worker/wrangler.toml",
+      "size": 691,
+      "sizeKB": 0.7,
+      "mtime": "2026-12-09T06:21:26.024Z",
+      "mtimeLocal": "2026-12-09 14:21:26"
+    },
+    {
+      "path": "worker/README.md",
+      "size": 3263,
+      "sizeKB": 3.2,
+      "mtime": "2026-12-09T06:21:26.018Z",
+      "mtimeLocal": "2026-12-09 14:21:26"
+    },
+    {
+      "path": "worker/package.json",
+      "size": 318,
+      "sizeKB": 0.3,
+      "mtime": "2026-12-09T06:12:45.000Z",
+      "mtimeLocal": "2026-12-09 14:12:45"
+    },
+    {
+      "path": "worker/package-lock.json",
+      "size": 70036,
+      "sizeKB": 68.4,
+      "mtime": "2026-12-09T06:12:08.377Z",
+      "mtimeLocal": "2026-12-09 14:12:08"
     },
     {
       "path": "config/app.json",
@@ -53,62 +109,6 @@
       "sizeKB": 18.2,
       "mtime": "2026-12-09T05:46:58.725Z",
       "mtimeLocal": "2026-12-09 13:46:58"
-    },
-    {
-      "path": "css/base.css",
-      "size": 13081,
-      "sizeKB": 12.8,
-      "mtime": "2026-12-09T05:46:48.545Z",
-      "mtimeLocal": "2026-12-09 13:46:48"
-    },
-    {
-      "path": "core/pilihan.js",
-      "size": 747,
-      "sizeKB": 0.7,
-      "mtime": "2026-12-09T05:46:32.270Z",
-      "mtimeLocal": "2026-12-09 13:46:32"
-    },
-    {
-      "path": ".gitignore",
-      "size": 651,
-      "sizeKB": 0.6,
-      "mtime": "2026-12-09T05:45:49.821Z",
-      "mtimeLocal": "2026-12-09 13:45:49"
-    },
-    {
-      "path": "worker/package.json",
-      "size": 232,
-      "sizeKB": 0.2,
-      "mtime": "2026-12-09T05:45:49.805Z",
-      "mtimeLocal": "2026-12-09 13:45:49"
-    },
-    {
-      "path": "worker/README.md",
-      "size": 2948,
-      "sizeKB": 2.9,
-      "mtime": "2026-12-09T05:45:49.805Z",
-      "mtimeLocal": "2026-12-09 13:45:49"
-    },
-    {
-      "path": "worker/src/index.js",
-      "size": 6309,
-      "sizeKB": 6.2,
-      "mtime": "2026-12-09T05:45:49.792Z",
-      "mtimeLocal": "2026-12-09 13:45:49"
-    },
-    {
-      "path": "worker/wrangler.toml",
-      "size": 539,
-      "sizeKB": 0.5,
-      "mtime": "2026-12-09T05:45:49.787Z",
-      "mtimeLocal": "2026-12-09 13:45:49"
-    },
-    {
-      "path": "css/aduan.css",
-      "size": 3916,
-      "sizeKB": 3.8,
-      "mtime": "2026-12-09T05:44:41.944Z",
-      "mtimeLocal": "2026-12-09 13:44:41"
     }
   ],
   "byFolder": [
@@ -120,33 +120,33 @@
     },
     {
       "folder": "core",
-      "files": 20,
-      "size": 130055,
-      "sizeKB": 127
+      "files": 21,
+      "size": 131667,
+      "sizeKB": 128.6
+    },
+    {
+      "folder": "worker",
+      "files": 5,
+      "size": 80617,
+      "sizeKB": 78.7
     },
     {
       "folder": "css",
       "files": 6,
-      "size": 29000,
-      "sizeKB": 28.3
+      "size": 29994,
+      "sizeKB": 29.3
     },
     {
       "folder": "(akar)",
       "files": 11,
-      "size": 21470,
-      "sizeKB": 21
+      "size": 21746,
+      "sizeKB": 21.2
     },
     {
       "folder": "tools",
       "files": 3,
       "size": 19959,
       "sizeKB": 19.5
-    },
-    {
-      "folder": "worker",
-      "files": 4,
-      "size": 10028,
-      "sizeKB": 9.8
     },
     {
       "folder": "config",
@@ -164,15 +164,15 @@
   "byExtension": [
     {
       "ext": ".js",
-      "files": 23,
-      "size": 149511,
-      "sizeKB": 146
+      "files": 24,
+      "size": 151123,
+      "sizeKB": 147.6
     },
     {
       "ext": ".md",
       "files": 19,
-      "size": 179165,
-      "sizeKB": 175
+      "size": 179756,
+      "sizeKB": 175.5
     },
     {
       "ext": ".html",
@@ -182,15 +182,15 @@
     },
     {
       "ext": ".json",
-      "files": 8,
-      "size": 7359,
-      "sizeKB": 7.2
+      "files": 9,
+      "size": 77481,
+      "sizeKB": 75.7
     },
     {
       "ext": ".css",
       "files": 6,
-      "size": 29000,
-      "sizeKB": 28.3
+      "size": 29994,
+      "sizeKB": 29.3
     },
     {
       "ext": ".txt",
@@ -231,8 +231,8 @@
     {
       "ext": ".toml",
       "files": 1,
-      "size": 539,
-      "sizeKB": 0.5
+      "size": 691,
+      "sizeKB": 0.7
     },
     {
       "ext": "(tiada)",
@@ -426,24 +426,24 @@
       "path": "core/app.js",
       "name": "app.js",
       "ext": ".js",
-      "size": 4730,
-      "sizeKB": 4.6,
-      "mtime": "2026-12-09T05:50:46.497Z",
-      "mtimeLocal": "2026-12-09 13:50:46",
-      "lines": 114,
-      "sha256": "5151ec1c962a229d"
+      "size": 5036,
+      "sizeKB": 4.9,
+      "mtime": "2026-12-09T06:24:57.153Z",
+      "mtimeLocal": "2026-12-09 14:24:57",
+      "lines": 123,
+      "sha256": "d1b639000afafc7c"
     },
     {
       "type": "file",
       "path": "core/chatbot.js",
       "name": "chatbot.js",
       "ext": ".js",
-      "size": 7210,
-      "sizeKB": 7,
-      "mtime": "2026-12-09T05:39:20.886Z",
-      "mtimeLocal": "2026-12-09 13:39:20",
-      "lines": 204,
-      "sha256": "e2f93ae858d80e09"
+      "size": 8074,
+      "sizeKB": 7.9,
+      "mtime": "2026-12-09T06:25:07.571Z",
+      "mtimeLocal": "2026-12-09 14:25:07",
+      "lines": 224,
+      "sha256": "6091b3ecbfa98330"
     },
     {
       "type": "file",
@@ -504,6 +504,18 @@
       "mtimeLocal": "2026-12-09 12:45:59",
       "lines": 266,
       "sha256": "c6edf2ed3a5c0f1a"
+    },
+    {
+      "type": "file",
+      "path": "core/laluan.js",
+      "name": "laluan.js",
+      "ext": ".js",
+      "size": 442,
+      "sizeKB": 0.4,
+      "mtime": "2026-12-09T06:24:45.884Z",
+      "mtimeLocal": "2026-12-09 14:24:45",
+      "lines": 19,
+      "sha256": "53f426b1cc848ae4"
     },
     {
       "type": "file",
@@ -630,24 +642,24 @@
       "path": "css/base.css",
       "name": "base.css",
       "ext": ".css",
-      "size": 13081,
-      "sizeKB": 12.8,
-      "mtime": "2026-12-09T05:46:48.545Z",
-      "mtimeLocal": "2026-12-09 13:46:48",
-      "lines": 129,
-      "sha256": "ef9e9acc0a38cec5"
+      "size": 13198,
+      "sizeKB": 12.9,
+      "mtime": "2026-12-09T06:25:28.751Z",
+      "mtimeLocal": "2026-12-09 14:25:28",
+      "lines": 130,
+      "sha256": "ac9517d62dd66064"
     },
     {
       "type": "file",
       "path": "css/chatbot.css",
       "name": "chatbot.css",
       "ext": ".css",
-      "size": 3854,
-      "sizeKB": 3.8,
-      "mtime": "2026-12-09T05:44:41.930Z",
-      "mtimeLocal": "2026-12-09 13:44:41",
-      "lines": 49,
-      "sha256": "f7272dc10ae77aa3"
+      "size": 4731,
+      "sizeKB": 4.6,
+      "mtime": "2026-12-09T06:25:21.345Z",
+      "mtimeLocal": "2026-12-09 14:25:21",
+      "lines": 58,
+      "sha256": "22b729144e88c608"
     },
     {
       "type": "file",
@@ -1050,12 +1062,12 @@
       "path": "plan.md",
       "name": "plan.md",
       "ext": ".md",
-      "size": 9822,
-      "sizeKB": 9.6,
-      "mtime": "2026-12-09T05:52:16.248Z",
-      "mtimeLocal": "2026-12-09 13:52:16",
-      "lines": 235,
-      "sha256": "74220ada4a58f036"
+      "size": 10098,
+      "sizeKB": 9.9,
+      "mtime": "2026-12-09T06:27:14.389Z",
+      "mtimeLocal": "2026-12-09 14:27:14",
+      "lines": 238,
+      "sha256": "586980b1241d1e5b"
     },
     {
       "type": "file",
@@ -1131,27 +1143,39 @@
     },
     {
       "type": "file",
+      "path": "worker/package-lock.json",
+      "name": "package-lock.json",
+      "ext": ".json",
+      "size": 70036,
+      "sizeKB": 68.4,
+      "mtime": "2026-12-09T06:12:08.377Z",
+      "mtimeLocal": "2026-12-09 14:12:08",
+      "lines": 2148,
+      "sha256": "625635912b4f6aaf"
+    },
+    {
+      "type": "file",
       "path": "worker/package.json",
       "name": "package.json",
       "ext": ".json",
-      "size": 232,
-      "sizeKB": 0.2,
-      "mtime": "2026-12-09T05:45:49.805Z",
-      "mtimeLocal": "2026-12-09 13:45:49",
-      "lines": 14,
-      "sha256": "ebd64cd62f78780c"
+      "size": 318,
+      "sizeKB": 0.3,
+      "mtime": "2026-12-09T06:12:45.000Z",
+      "mtimeLocal": "2026-12-09 14:12:45",
+      "lines": 18,
+      "sha256": "b501eae8a1002732"
     },
     {
       "type": "file",
       "path": "worker/README.md",
       "name": "README.md",
       "ext": ".md",
-      "size": 2948,
-      "sizeKB": 2.9,
-      "mtime": "2026-12-09T05:45:49.805Z",
-      "mtimeLocal": "2026-12-09 13:45:49",
-      "lines": 114,
-      "sha256": "4301b19ab7af31cd"
+      "size": 3263,
+      "sizeKB": 3.2,
+      "mtime": "2026-12-09T06:21:26.018Z",
+      "mtimeLocal": "2026-12-09 14:21:26",
+      "lines": 124,
+      "sha256": "f8b660aa1142fd82"
     },
     {
       "type": "file",
@@ -1170,20 +1194,20 @@
       "path": "worker/wrangler.toml",
       "name": "wrangler.toml",
       "ext": ".toml",
-      "size": 539,
-      "sizeKB": 0.5,
-      "mtime": "2026-12-09T05:45:49.787Z",
-      "mtimeLocal": "2026-12-09 13:45:49",
-      "sha256": "4603411c6a628450"
+      "size": 691,
+      "sizeKB": 0.7,
+      "mtime": "2026-12-09T06:21:26.024Z",
+      "mtimeLocal": "2026-12-09 14:21:26",
+      "sha256": "31790318b56e4e0c"
     }
   ],
   "tree": {
     "type": "dir",
     "name": "tilik27",
     "path": ".",
-    "files": 78,
-    "size": 405183,
-    "sizeKB": 395.7,
+    "files": 80,
+    "size": 478654,
+    "sizeKB": 467.4,
     "children": [
       {
         "type": "dir",
@@ -1293,9 +1317,9 @@
         "type": "dir",
         "name": "core",
         "path": "core",
-        "files": 20,
-        "size": 130055,
-        "sizeKB": 127,
+        "files": 21,
+        "size": 131667,
+        "sizeKB": 128.6,
         "children": [
           {
             "type": "file",
@@ -1350,24 +1374,24 @@
             "path": "core/app.js",
             "name": "app.js",
             "ext": ".js",
-            "size": 4730,
-            "sizeKB": 4.6,
-            "mtime": "2026-12-09T05:50:46.497Z",
-            "mtimeLocal": "2026-12-09 13:50:46",
-            "lines": 114,
-            "sha256": "5151ec1c962a229d"
+            "size": 5036,
+            "sizeKB": 4.9,
+            "mtime": "2026-12-09T06:24:57.153Z",
+            "mtimeLocal": "2026-12-09 14:24:57",
+            "lines": 123,
+            "sha256": "d1b639000afafc7c"
           },
           {
             "type": "file",
             "path": "core/chatbot.js",
             "name": "chatbot.js",
             "ext": ".js",
-            "size": 7210,
-            "sizeKB": 7,
-            "mtime": "2026-12-09T05:39:20.886Z",
-            "mtimeLocal": "2026-12-09 13:39:20",
-            "lines": 204,
-            "sha256": "e2f93ae858d80e09"
+            "size": 8074,
+            "sizeKB": 7.9,
+            "mtime": "2026-12-09T06:25:07.571Z",
+            "mtimeLocal": "2026-12-09 14:25:07",
+            "lines": 224,
+            "sha256": "6091b3ecbfa98330"
           },
           {
             "type": "file",
@@ -1428,6 +1452,18 @@
             "mtimeLocal": "2026-12-09 12:45:59",
             "lines": 266,
             "sha256": "c6edf2ed3a5c0f1a"
+          },
+          {
+            "type": "file",
+            "path": "core/laluan.js",
+            "name": "laluan.js",
+            "ext": ".js",
+            "size": 442,
+            "sizeKB": 0.4,
+            "mtime": "2026-12-09T06:24:45.884Z",
+            "mtimeLocal": "2026-12-09 14:24:45",
+            "lines": 19,
+            "sha256": "53f426b1cc848ae4"
           },
           {
             "type": "file",
@@ -1544,8 +1580,8 @@
         "name": "css",
         "path": "css",
         "files": 6,
-        "size": 29000,
-        "sizeKB": 28.3,
+        "size": 29994,
+        "sizeKB": 29.3,
         "children": [
           {
             "type": "file",
@@ -1564,24 +1600,24 @@
             "path": "css/base.css",
             "name": "base.css",
             "ext": ".css",
-            "size": 13081,
-            "sizeKB": 12.8,
-            "mtime": "2026-12-09T05:46:48.545Z",
-            "mtimeLocal": "2026-12-09 13:46:48",
-            "lines": 129,
-            "sha256": "ef9e9acc0a38cec5"
+            "size": 13198,
+            "sizeKB": 12.9,
+            "mtime": "2026-12-09T06:25:28.751Z",
+            "mtimeLocal": "2026-12-09 14:25:28",
+            "lines": 130,
+            "sha256": "ac9517d62dd66064"
           },
           {
             "type": "file",
             "path": "css/chatbot.css",
             "name": "chatbot.css",
             "ext": ".css",
-            "size": 3854,
-            "sizeKB": 3.8,
-            "mtime": "2026-12-09T05:44:41.930Z",
-            "mtimeLocal": "2026-12-09 13:44:41",
-            "lines": 49,
-            "sha256": "f7272dc10ae77aa3"
+            "size": 4731,
+            "sizeKB": 4.6,
+            "mtime": "2026-12-09T06:25:21.345Z",
+            "mtimeLocal": "2026-12-09 14:25:21",
+            "lines": 58,
+            "sha256": "22b729144e88c608"
           },
           {
             "type": "file",
@@ -2015,9 +2051,9 @@
         "type": "dir",
         "name": "worker",
         "path": "worker",
-        "files": 4,
-        "size": 10028,
-        "sizeKB": 9.8,
+        "files": 5,
+        "size": 80617,
+        "sizeKB": 78.7,
         "children": [
           {
             "type": "dir",
@@ -2043,38 +2079,50 @@
           },
           {
             "type": "file",
+            "path": "worker/package-lock.json",
+            "name": "package-lock.json",
+            "ext": ".json",
+            "size": 70036,
+            "sizeKB": 68.4,
+            "mtime": "2026-12-09T06:12:08.377Z",
+            "mtimeLocal": "2026-12-09 14:12:08",
+            "lines": 2148,
+            "sha256": "625635912b4f6aaf"
+          },
+          {
+            "type": "file",
             "path": "worker/package.json",
             "name": "package.json",
             "ext": ".json",
-            "size": 232,
-            "sizeKB": 0.2,
-            "mtime": "2026-12-09T05:45:49.805Z",
-            "mtimeLocal": "2026-12-09 13:45:49",
-            "lines": 14,
-            "sha256": "ebd64cd62f78780c"
+            "size": 318,
+            "sizeKB": 0.3,
+            "mtime": "2026-12-09T06:12:45.000Z",
+            "mtimeLocal": "2026-12-09 14:12:45",
+            "lines": 18,
+            "sha256": "b501eae8a1002732"
           },
           {
             "type": "file",
             "path": "worker/README.md",
             "name": "README.md",
             "ext": ".md",
-            "size": 2948,
-            "sizeKB": 2.9,
-            "mtime": "2026-12-09T05:45:49.805Z",
-            "mtimeLocal": "2026-12-09 13:45:49",
-            "lines": 114,
-            "sha256": "4301b19ab7af31cd"
+            "size": 3263,
+            "sizeKB": 3.2,
+            "mtime": "2026-12-09T06:21:26.018Z",
+            "mtimeLocal": "2026-12-09 14:21:26",
+            "lines": 124,
+            "sha256": "f8b660aa1142fd82"
           },
           {
             "type": "file",
             "path": "worker/wrangler.toml",
             "name": "wrangler.toml",
             "ext": ".toml",
-            "size": 539,
-            "sizeKB": 0.5,
-            "mtime": "2026-12-09T05:45:49.787Z",
-            "mtimeLocal": "2026-12-09 13:45:49",
-            "sha256": "4603411c6a628450"
+            "size": 691,
+            "sizeKB": 0.7,
+            "mtime": "2026-12-09T06:21:26.024Z",
+            "mtimeLocal": "2026-12-09 14:21:26",
+            "sha256": "31790318b56e4e0c"
           }
         ]
       },
@@ -2166,12 +2214,12 @@
         "path": "plan.md",
         "name": "plan.md",
         "ext": ".md",
-        "size": 9822,
-        "sizeKB": 9.6,
-        "mtime": "2026-12-09T05:52:16.248Z",
-        "mtimeLocal": "2026-12-09 13:52:16",
-        "lines": 235,
-        "sha256": "74220ada4a58f036"
+        "size": 10098,
+        "sizeKB": 9.9,
+        "mtime": "2026-12-09T06:27:14.389Z",
+        "mtimeLocal": "2026-12-09 14:27:14",
+        "lines": 238,
+        "sha256": "586980b1241d1e5b"
       },
       {
         "type": "file",

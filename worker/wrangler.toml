@@ -3,9 +3,11 @@ main = "src/index.js"
 compatibility_date = "2026-01-01"
 
 [vars]
-UPSTREAM_URL = "https://api.openai.com/v1/chat/completions"
-DEFAULT_MODEL = "gpt-4o-mini"
-ALLOWED_MODELS = "gpt-4o-mini"
+# AMD Radeon Token Factory (OpenAI-compatible).
+# Model IDs disahkan daripada /radeon/api/v1/models.
+UPSTREAM_URL = "https://developer.amd.com.cn/radeon/api/v1/chat/completions"
+DEFAULT_MODEL = "DeepSeek-V4.1-Flash"
+ALLOWED_MODELS = "DeepSeek-V4.1-Flash,DeepSeek-V4-Flash"
 ALLOWED_ORIGINS = "https://pengurusanemediamasjidkampungs-dotcom.github.io,http://localhost:8080,http://127.0.0.1:8080"
 MAX_TOKENS = "700"
 RATE_LIMIT = "30"

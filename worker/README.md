@@ -61,6 +61,16 @@ Semua nilai berada dalam `wrangler.toml`:
 - `MAX_TOKENS` — had token jawapan.
 - `RATE_LIMIT` — permintaan seminit bagi setiap IP apabila KV diaktifkan.
 
+Contoh untuk AMD Radeon Token Factory:
+
+```toml
+UPSTREAM_URL = "https://developer.amd.com.cn/radeon/api/v1/chat/completions"
+DEFAULT_MODEL = "DeepSeek-V4.1-Flash"
+ALLOWED_MODELS = "DeepSeek-V4.1-Flash,DeepSeek-V4-Flash"
+```
+
+Kunci API dimasukkan melalui `wrangler secret put OPENAI_API_KEY`, bukan dalam fail ini.
+
 Contoh untuk OpenRouter:
 
 ```toml

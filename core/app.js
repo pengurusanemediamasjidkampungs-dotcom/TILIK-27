@@ -4,6 +4,7 @@ import { startClock } from './clock.js';
 import { guna } from './identiti.js';
 import { bacaAI, sediaAI, bacaStatusAI } from './ai.js';
 import { bacaPilihan } from './pilihan.js';
+import { simpanLaluan } from './laluan.js';
 
 const j = async u => { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
 const main = document.getElementById('main');
@@ -29,6 +30,7 @@ try {
   const fab = document.getElementById('fab-chat');
   const fabDot = document.getElementById('fab-dot');
   let halamanTanpaFab = false;
+  let halamanSemasa = '';
 
   const kemasKiniFAB = () => {
     if (!fab) return;
@@ -64,9 +66,13 @@ try {
     btnMenu.addEventListener('click', () => {
       if (menuSheet.open) { menuSheet.close(); return; }
       menuSheet.showModal();
+      document.body.classList.add('menu-open');
       btnMenu.setAttribute('aria-expanded', 'true');
     });
-    menuSheet.addEventListener('close', () => btnMenu.setAttribute('aria-expanded', 'false'));
+    menuSheet.addEventListener('close', () => {
+      document.body.classList.remove('menu-open');
+      btnMenu.setAttribute('aria-expanded', 'false');
+    });
     menuSheet.querySelector('[data-tutup-menu]')?.addEventListener('click', () => menuSheet.close());
     menuSheet.addEventListener('click', e => { if (e.target === menuSheet) menuSheet.close(); });
     menuLinks.addEventListener('click', e => { if (e.target.closest('a')) menuSheet.close(); });
@@ -89,6 +95,9 @@ try {
   const go = async () => {
     const id = location.hash.slice(2) || cfg.default;
     const p = cfg.pages.find(x => x.id === id) || cfg.pages[0];
+    if (halamanSemasa && halamanSemasa !== p.id) simpanLaluan(halamanSemasa);
+    halamanSemasa = p.id;
+    ctx.page = p;
     halamanTanpaFab = p.fab === false;
     kemasKiniFAB();
     nav.querySelectorAll('a').forEach(a => a.toggleAttribute('aria-current', a.dataset.id === p.id));
