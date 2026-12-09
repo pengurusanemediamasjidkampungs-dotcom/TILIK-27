@@ -1,0 +1,11 @@
+{
+  "tajuk": "Waktu solat",
+  "sumber": "api static waktu solat 2027/sgr03_2027_data.json",
+  "waktu": [
+    { "key": "subuh", "label": "Subuh" },
+    { "key": "zohor", "label": "Zohor" },
+    { "key": "asar", "label": "Asar" },
+    { "key": "maghrib", "label": "Maghrib" },
+    { "key": "isya", "label": "Isya" }
+  ]
+}

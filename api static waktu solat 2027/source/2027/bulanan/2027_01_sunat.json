@@ -1,0 +1,935 @@
+{
+  "lokasi": "Daerah Kuala Langat",
+  "hari": [
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 1,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-01-01"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 22,
+        "tarikh_penuh": "22 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:34",
+        "dhuha": "07:43",
+        "sepertiga_malam_terakhir": "02:54",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:04",
+          "zohor_qabliyah": "Sebelum 13:20",
+          "zohor_badiyah": "Selepas 13:20",
+          "asar_qabliyah": "Sebelum 16:43",
+          "maghrib_badiyah": "Selepas 19:18",
+          "isya_badiyah": "Selepas 20:32"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 2,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-01-02"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 23,
+        "tarikh_penuh": "23 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:34",
+        "dhuha": "07:43",
+        "sepertiga_malam_terakhir": "02:54",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:05",
+          "zohor_qabliyah": "Sebelum 13:20",
+          "zohor_badiyah": "Selepas 13:20",
+          "asar_qabliyah": "Sebelum 16:43",
+          "maghrib_badiyah": "Selepas 19:18",
+          "isya_badiyah": "Selepas 20:33"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 3,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-01-03"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 24,
+        "tarikh_penuh": "24 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:34",
+        "dhuha": "07:43",
+        "sepertiga_malam_terakhir": "02:55",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:05",
+          "zohor_qabliyah": "Sebelum 13:21",
+          "zohor_badiyah": "Selepas 13:21",
+          "asar_qabliyah": "Sebelum 16:44",
+          "maghrib_badiyah": "Selepas 19:18",
+          "isya_badiyah": "Selepas 20:33"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 4,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-01-04"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 25,
+        "tarikh_penuh": "25 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:35",
+        "dhuha": "07:44",
+        "sepertiga_malam_terakhir": "02:55",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:06",
+          "zohor_qabliyah": "Sebelum 13:21",
+          "zohor_badiyah": "Selepas 13:21",
+          "asar_qabliyah": "Sebelum 16:44",
+          "maghrib_badiyah": "Selepas 19:19",
+          "isya_badiyah": "Selepas 20:34"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 5,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-01-05"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 26,
+        "tarikh_penuh": "26 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:35",
+        "dhuha": "07:44",
+        "sepertiga_malam_terakhir": "02:56",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:06",
+          "zohor_qabliyah": "Sebelum 13:22",
+          "zohor_badiyah": "Selepas 13:22",
+          "asar_qabliyah": "Sebelum 16:45",
+          "maghrib_badiyah": "Selepas 19:19",
+          "isya_badiyah": "Selepas 20:34"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 6,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-01-06"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 27,
+        "tarikh_penuh": "27 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:36",
+        "dhuha": "07:45",
+        "sepertiga_malam_terakhir": "02:56",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:07",
+          "zohor_qabliyah": "Sebelum 13:22",
+          "zohor_badiyah": "Selepas 13:22",
+          "asar_qabliyah": "Sebelum 16:45",
+          "maghrib_badiyah": "Selepas 19:20",
+          "isya_badiyah": "Selepas 20:34"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 7,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-01-07"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 28,
+        "tarikh_penuh": "28 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:36",
+        "dhuha": "07:45",
+        "sepertiga_malam_terakhir": "02:57",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:07",
+          "zohor_qabliyah": "Sebelum 13:22",
+          "zohor_badiyah": "Selepas 13:22",
+          "asar_qabliyah": "Sebelum 16:45",
+          "maghrib_badiyah": "Selepas 19:20",
+          "isya_badiyah": "Selepas 20:35"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 8,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-01-08"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 29,
+        "tarikh_penuh": "29 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:37",
+        "dhuha": "07:46",
+        "sepertiga_malam_terakhir": "02:57",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:08",
+          "zohor_qabliyah": "Sebelum 13:23",
+          "zohor_badiyah": "Selepas 13:23",
+          "asar_qabliyah": "Sebelum 16:46",
+          "maghrib_badiyah": "Selepas 19:21",
+          "isya_badiyah": "Selepas 20:35"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 9,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-01-09"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Rajab",
+        "hari": 30,
+        "tarikh_penuh": "30 Rajab 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:37",
+        "dhuha": "07:46",
+        "sepertiga_malam_terakhir": "02:57",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:08",
+          "zohor_qabliyah": "Sebelum 13:23",
+          "zohor_badiyah": "Selepas 13:23",
+          "asar_qabliyah": "Sebelum 16:46",
+          "maghrib_badiyah": "Selepas 19:21",
+          "isya_badiyah": "Selepas 20:35"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 10,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-01-10"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 1,
+        "tarikh_penuh": "1 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:37",
+        "dhuha": "07:46",
+        "sepertiga_malam_terakhir": "02:58",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:08",
+          "zohor_qabliyah": "Sebelum 13:24",
+          "zohor_badiyah": "Selepas 13:24",
+          "asar_qabliyah": "Sebelum 16:47",
+          "maghrib_badiyah": "Selepas 19:22",
+          "isya_badiyah": "Selepas 20:36"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 11,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-01-11"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 2,
+        "tarikh_penuh": "2 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:38",
+        "dhuha": "07:47",
+        "sepertiga_malam_terakhir": "02:58",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:09",
+          "zohor_qabliyah": "Sebelum 13:24",
+          "zohor_badiyah": "Selepas 13:24",
+          "asar_qabliyah": "Sebelum 16:47",
+          "maghrib_badiyah": "Selepas 19:22",
+          "isya_badiyah": "Selepas 20:36"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 12,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-01-12"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 3,
+        "tarikh_penuh": "3 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:38",
+        "dhuha": "07:47",
+        "sepertiga_malam_terakhir": "02:59",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:09",
+          "zohor_qabliyah": "Sebelum 13:25",
+          "zohor_badiyah": "Selepas 13:25",
+          "asar_qabliyah": "Sebelum 16:47",
+          "maghrib_badiyah": "Selepas 19:23",
+          "isya_badiyah": "Selepas 20:37"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 13,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-01-13"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 4,
+        "tarikh_penuh": "4 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:38",
+        "dhuha": "07:47",
+        "sepertiga_malam_terakhir": "02:59",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:10",
+          "zohor_qabliyah": "Sebelum 13:25",
+          "zohor_badiyah": "Selepas 13:25",
+          "asar_qabliyah": "Sebelum 16:48",
+          "maghrib_badiyah": "Selepas 19:23",
+          "isya_badiyah": "Selepas 20:37"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 14,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-01-14"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 5,
+        "tarikh_penuh": "5 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:39",
+        "dhuha": "07:48",
+        "sepertiga_malam_terakhir": "03:00",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:10",
+          "zohor_qabliyah": "Sebelum 13:25",
+          "zohor_badiyah": "Selepas 13:25",
+          "asar_qabliyah": "Sebelum 16:48",
+          "maghrib_badiyah": "Selepas 19:23",
+          "isya_badiyah": "Selepas 20:37"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 15,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-01-15"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 6,
+        "tarikh_penuh": "6 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:39",
+        "dhuha": "07:48",
+        "sepertiga_malam_terakhir": "03:00",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:11",
+          "zohor_qabliyah": "Sebelum 13:26",
+          "zohor_badiyah": "Selepas 13:26",
+          "asar_qabliyah": "Sebelum 16:48",
+          "maghrib_badiyah": "Selepas 19:24",
+          "isya_badiyah": "Selepas 20:37"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 16,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-01-16"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 7,
+        "tarikh_penuh": "7 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:39",
+        "dhuha": "07:48",
+        "sepertiga_malam_terakhir": "03:00",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:11",
+          "zohor_qabliyah": "Sebelum 13:26",
+          "zohor_badiyah": "Selepas 13:26",
+          "asar_qabliyah": "Sebelum 16:49",
+          "maghrib_badiyah": "Selepas 19:24",
+          "isya_badiyah": "Selepas 20:38"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 17,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-01-17"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 8,
+        "tarikh_penuh": "8 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:40",
+        "dhuha": "07:49",
+        "sepertiga_malam_terakhir": "03:01",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:11",
+          "zohor_qabliyah": "Sebelum 13:26",
+          "zohor_badiyah": "Selepas 13:26",
+          "asar_qabliyah": "Sebelum 16:49",
+          "maghrib_badiyah": "Selepas 19:25",
+          "isya_badiyah": "Selepas 20:38"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 18,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-01-18"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 9,
+        "tarikh_penuh": "9 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:40",
+        "dhuha": "07:49",
+        "sepertiga_malam_terakhir": "03:01",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:12",
+          "zohor_qabliyah": "Sebelum 13:27",
+          "zohor_badiyah": "Selepas 13:27",
+          "asar_qabliyah": "Sebelum 16:49",
+          "maghrib_badiyah": "Selepas 19:25",
+          "isya_badiyah": "Selepas 20:38"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 19,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-01-19"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 10,
+        "tarikh_penuh": "10 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:40",
+        "dhuha": "07:49",
+        "sepertiga_malam_terakhir": "03:02",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:12",
+          "zohor_qabliyah": "Sebelum 13:27",
+          "zohor_badiyah": "Selepas 13:27",
+          "asar_qabliyah": "Sebelum 16:50",
+          "maghrib_badiyah": "Selepas 19:25",
+          "isya_badiyah": "Selepas 20:39"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 20,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-01-20"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 11,
+        "tarikh_penuh": "11 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:40",
+        "dhuha": "07:49",
+        "sepertiga_malam_terakhir": "03:02",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:13",
+          "zohor_qabliyah": "Sebelum 13:27",
+          "zohor_badiyah": "Selepas 13:27",
+          "asar_qabliyah": "Sebelum 16:50",
+          "maghrib_badiyah": "Selepas 19:26",
+          "isya_badiyah": "Selepas 20:39"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 21,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-01-21"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 12,
+        "tarikh_penuh": "12 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:41",
+        "dhuha": "07:50",
+        "sepertiga_malam_terakhir": "03:02",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:13",
+          "zohor_qabliyah": "Sebelum 13:28",
+          "zohor_badiyah": "Selepas 13:28",
+          "asar_qabliyah": "Sebelum 16:50",
+          "maghrib_badiyah": "Selepas 19:26",
+          "isya_badiyah": "Selepas 20:39"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 22,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-01-22"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 13,
+        "tarikh_penuh": "13 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:41",
+        "dhuha": "07:50",
+        "sepertiga_malam_terakhir": "03:02",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:13",
+          "zohor_qabliyah": "Sebelum 13:28",
+          "zohor_badiyah": "Selepas 13:28",
+          "asar_qabliyah": "Sebelum 16:50",
+          "maghrib_badiyah": "Selepas 19:26",
+          "isya_badiyah": "Selepas 20:39"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 23,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-01-23"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 14,
+        "tarikh_penuh": "14 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:41",
+        "dhuha": "07:50",
+        "sepertiga_malam_terakhir": "03:02",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:14",
+          "zohor_qabliyah": "Sebelum 13:28",
+          "zohor_badiyah": "Selepas 13:28",
+          "asar_qabliyah": "Sebelum 16:50",
+          "maghrib_badiyah": "Selepas 19:27",
+          "isya_badiyah": "Selepas 20:39"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 24,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-01-24"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 15,
+        "tarikh_penuh": "15 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:41",
+        "dhuha": "07:50",
+        "sepertiga_malam_terakhir": "03:03",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:14",
+          "zohor_qabliyah": "Sebelum 13:28",
+          "zohor_badiyah": "Selepas 13:28",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:27",
+          "isya_badiyah": "Selepas 20:40"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 25,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-01-25"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 16,
+        "tarikh_penuh": "16 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:41",
+        "dhuha": "07:50",
+        "sepertiga_malam_terakhir": "03:03",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:14",
+          "zohor_qabliyah": "Sebelum 13:29",
+          "zohor_badiyah": "Selepas 13:29",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:27",
+          "isya_badiyah": "Selepas 20:40"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 26,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-01-26"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 17,
+        "tarikh_penuh": "17 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:42",
+        "dhuha": "07:51",
+        "sepertiga_malam_terakhir": "03:03",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:15",
+          "zohor_qabliyah": "Sebelum 13:29",
+          "zohor_badiyah": "Selepas 13:29",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:27",
+          "isya_badiyah": "Selepas 20:40"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 27,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-01-27"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 18,
+        "tarikh_penuh": "18 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:42",
+        "dhuha": "07:51",
+        "sepertiga_malam_terakhir": "03:03",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:15",
+          "zohor_qabliyah": "Sebelum 13:29",
+          "zohor_badiyah": "Selepas 13:29",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:28",
+          "isya_badiyah": "Selepas 20:40"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 28,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-01-28"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 19,
+        "tarikh_penuh": "19 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:42",
+        "dhuha": "07:51",
+        "sepertiga_malam_terakhir": "03:03",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:15",
+          "zohor_qabliyah": "Sebelum 13:29",
+          "zohor_badiyah": "Selepas 13:29",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:28",
+          "isya_badiyah": "Selepas 20:40"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 29,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-01-29"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 20,
+        "tarikh_penuh": "20 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:42",
+        "dhuha": "07:51",
+        "sepertiga_malam_terakhir": "03:03",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:15",
+          "zohor_qabliyah": "Sebelum 13:29",
+          "zohor_badiyah": "Selepas 13:29",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:28",
+          "isya_badiyah": "Selepas 20:40"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 30,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-01-30"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 21,
+        "tarikh_penuh": "21 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:42",
+        "dhuha": "07:51",
+        "sepertiga_malam_terakhir": "03:04",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:15",
+          "zohor_qabliyah": "Sebelum 13:30",
+          "zohor_badiyah": "Selepas 13:30",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:28",
+          "isya_badiyah": "Selepas 20:41"
+        }
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 1,
+        "nama_bulan": "Januari",
+        "hari_ke": 31,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-01-31"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Sya'ban",
+        "hari": 22,
+        "tarikh_penuh": "22 Sya'ban 1448H"
+      },
+      "waktu_sunat": {
+        "isyraq": "07:42",
+        "dhuha": "07:51",
+        "sepertiga_malam_terakhir": "03:04",
+        "sepertiga_malam_anggaran": false,
+        "rawatib": {
+          "subuh_qabliyah": "Sebelum 06:16",
+          "zohor_qabliyah": "Sebelum 13:30",
+          "zohor_badiyah": "Selepas 13:30",
+          "asar_qabliyah": "Sebelum 16:51",
+          "maghrib_badiyah": "Selepas 19:29",
+          "isya_badiyah": "Selepas 20:41"
+        }
+      }
+    }
+  ]
+}

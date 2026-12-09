@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "app": "TILIK 27",
-  "generatedAt": "2026-12-09T07:15:26.961Z",
-  "generatedAtLocal": "2026-12-09 15:15:26",
+  "generatedAt": "2026-12-09T09:41:30.101Z",
+  "generatedAtLocal": "2026-12-09 17:41:30",
   "generator": "tools/manifest.js",
   "root": ".",
   "system": {
@@ -17,101 +17,107 @@
     ]
   },
   "summary": {
-    "files": 84,
-    "directories": 11,
-    "totalBytes": 518861,
-    "totalKB": 506.7,
-    "totalMB": 0.49,
-    "latestUpdate": "2026-12-09T07:10:34.919Z",
-    "latestUpdateLocal": "2026-12-09 15:10:34"
+    "files": 130,
+    "directories": 18,
+    "totalBytes": 28423720,
+    "totalKB": 27757.5,
+    "totalMB": 27.11,
+    "latestUpdate": "2026-12-09T09:39:48.193Z",
+    "latestUpdateLocal": "2026-12-09 17:39:48"
   },
   "latestFiles": [
     {
-      "path": "tools/harness.mjs",
-      "size": 14593,
-      "sizeKB": 14.3,
-      "mtime": "2026-12-09T07:10:34.919Z",
-      "mtimeLocal": "2026-12-09 15:10:34"
+      "path": "tools/diag-chat.mjs",
+      "size": 6098,
+      "sizeKB": 6,
+      "mtime": "2026-12-09T09:39:48.193Z",
+      "mtimeLocal": "2026-12-09 17:39:48"
     },
     {
-      "path": "core/memo.js",
-      "size": 9324,
-      "sizeKB": 9.1,
-      "mtime": "2026-12-09T07:10:34.878Z",
-      "mtimeLocal": "2026-12-09 15:10:34"
+      "path": "core/pembantu.js",
+      "size": 14845,
+      "sizeKB": 14.5,
+      "mtime": "2026-12-09T09:28:20.889Z",
+      "mtimeLocal": "2026-12-09 17:28:20"
     },
     {
-      "path": "core/alat-masa.js",
-      "size": 8491,
-      "sizeKB": 8.3,
-      "mtime": "2026-12-09T07:09:32.490Z",
-      "mtimeLocal": "2026-12-09 15:09:32"
+      "path": "tools/diag.mjs",
+      "size": 2580,
+      "sizeKB": 2.5,
+      "mtime": "2026-12-09T09:26:26.329Z",
+      "mtimeLocal": "2026-12-09 17:26:26"
     },
     {
-      "path": "docs/10-PELAN-UJIAN.md",
-      "size": 8325,
-      "sizeKB": 8.1,
-      "mtime": "2026-12-09T07:09:06.025Z",
-      "mtimeLocal": "2026-12-09 15:09:06"
-    },
-    {
-      "path": "plan.md",
-      "size": 10691,
-      "sizeKB": 10.4,
-      "mtime": "2026-12-09T07:08:59.423Z",
-      "mtimeLocal": "2026-12-09 15:08:59"
-    },
-    {
-      "path": "css/dashboard.css",
-      "size": 4233,
-      "sizeKB": 4.1,
-      "mtime": "2026-12-09T07:07:43.968Z",
-      "mtimeLocal": "2026-12-09 15:07:43"
-    },
-    {
-      "path": "core/components.js",
-      "size": 14029,
-      "sizeKB": 13.7,
-      "mtime": "2026-12-09T07:02:06.125Z",
-      "mtimeLocal": "2026-12-09 15:02:06"
-    },
-    {
-      "path": "index.html",
-      "size": 2781,
-      "sizeKB": 2.7,
-      "mtime": "2026-12-09T07:02:05.977Z",
-      "mtimeLocal": "2026-12-09 15:02:05"
-    },
-    {
-      "path": "config/entities.json",
-      "size": 3189,
-      "sizeKB": 3.1,
-      "mtime": "2026-12-09T07:01:01.352Z",
-      "mtimeLocal": "2026-12-09 15:01:01"
-    },
-    {
-      "path": "pages/dashboard.html",
-      "size": 1122,
-      "sizeKB": 1.1,
-      "mtime": "2026-12-09T07:01:01.352Z",
-      "mtimeLocal": "2026-12-09 15:01:01"
+      "path": "core/chatbot.js",
+      "size": 12524,
+      "sizeKB": 12.2,
+      "mtime": "2026-12-09T09:16:27.785Z",
+      "mtimeLocal": "2026-12-09 17:16:27"
     },
     {
       "path": "css/base.css",
-      "size": 13900,
+      "size": 13974,
       "sizeKB": 13.6,
-      "mtime": "2026-12-09T06:56:05.436Z",
-      "mtimeLocal": "2026-12-09 14:56:05"
+      "mtime": "2026-12-09T09:12:18.935Z",
+      "mtimeLocal": "2026-12-09 17:12:18"
     },
     {
-      "path": "core/clock.js",
-      "size": 2242,
-      "sizeKB": 2.2,
-      "mtime": "2026-12-09T06:54:54.708Z",
-      "mtimeLocal": "2026-12-09 14:54:54"
+      "path": "css/chatbot.css",
+      "size": 5048,
+      "sizeKB": 4.9,
+      "mtime": "2026-12-09T09:10:58.107Z",
+      "mtimeLocal": "2026-12-09 17:10:58"
+    },
+    {
+      "path": "core/components.js",
+      "size": 14969,
+      "sizeKB": 14.6,
+      "mtime": "2026-12-09T09:09:54.580Z",
+      "mtimeLocal": "2026-12-09 17:09:54"
+    },
+    {
+      "path": "config/chatbot.json",
+      "size": 2404,
+      "sizeKB": 2.3,
+      "mtime": "2026-12-09T09:08:34.461Z",
+      "mtimeLocal": "2026-12-09 17:08:34"
+    },
+    {
+      "path": "core/konteks.js",
+      "size": 9087,
+      "sizeKB": 8.9,
+      "mtime": "2026-12-09T09:07:25.998Z",
+      "mtimeLocal": "2026-12-09 17:07:25"
+    },
+    {
+      "path": "core/draf.js",
+      "size": 1305,
+      "sizeKB": 1.3,
+      "mtime": "2026-12-09T08:44:30.159Z",
+      "mtimeLocal": "2026-12-09 16:44:30"
+    },
+    {
+      "path": "core/rumusan.js",
+      "size": 4055,
+      "sizeKB": 4,
+      "mtime": "2026-12-09T08:36:56.358Z",
+      "mtimeLocal": "2026-12-09 16:36:56"
+    },
+    {
+      "path": "core/waktu-solat.js",
+      "size": 5034,
+      "sizeKB": 4.9,
+      "mtime": "2026-12-09T08:35:05.820Z",
+      "mtimeLocal": "2026-12-09 16:35:05"
     }
   ],
   "byFolder": [
+    {
+      "folder": "api static waktu solat 2027",
+      "files": 35,
+      "size": 27747943,
+      "sizeKB": 27097.6
+    },
     {
       "folder": "docs",
       "files": 19,
@@ -120,9 +126,15 @@
     },
     {
       "folder": "core",
-      "files": 23,
-      "size": 150074,
-      "sizeKB": 146.6
+      "files": 28,
+      "size": 184095,
+      "sizeKB": 179.8
+    },
+    {
+      "folder": "config",
+      "files": 9,
+      "size": 104950,
+      "sizeKB": 102.5
     },
     {
       "folder": "worker",
@@ -131,16 +143,16 @@
       "sizeKB": 78.7
     },
     {
-      "folder": "css",
-      "files": 7,
-      "size": 34929,
-      "sizeKB": 34.1
+      "folder": "tools",
+      "files": 8,
+      "size": 56357,
+      "sizeKB": 55
     },
     {
-      "folder": "tools",
-      "files": 4,
-      "size": 34552,
-      "sizeKB": 33.7
+      "folder": "css",
+      "files": 7,
+      "size": 39029,
+      "sizeKB": 38.1
     },
     {
       "folder": "(akar)",
@@ -149,48 +161,48 @@
       "sizeKB": 21.9
     },
     {
-      "folder": "config",
-      "files": 7,
-      "size": 8008,
-      "sizeKB": 7.8
-    },
-    {
       "folder": "pages",
       "files": 8,
-      "size": 3080,
-      "sizeKB": 3
+      "size": 3128,
+      "sizeKB": 3.1
     }
   ],
   "byExtension": [
     {
+      "ext": ".json",
+      "files": 43,
+      "size": 2095093,
+      "sizeKB": 2046
+    },
+    {
       "ext": ".js",
-      "files": 26,
-      "size": 169530,
-      "sizeKB": 165.6
+      "files": 31,
+      "size": 203551,
+      "sizeKB": 198.8
     },
     {
       "ext": ".md",
-      "files": 19,
-      "size": 181003,
-      "sizeKB": 176.8
+      "files": 20,
+      "size": 201223,
+      "sizeKB": 196.5
     },
     {
       "ext": ".html",
       "files": 9,
-      "size": 5861,
-      "sizeKB": 5.7
-    },
-    {
-      "ext": ".json",
-      "files": 9,
-      "size": 78362,
-      "sizeKB": 76.5
+      "size": 5909,
+      "sizeKB": 5.8
     },
     {
       "ext": ".css",
       "files": 7,
-      "size": 34929,
-      "sizeKB": 34.1
+      "size": 39029,
+      "sizeKB": 38.1
+    },
+    {
+      "ext": ".mjs",
+      "files": 5,
+      "size": 36398,
+      "sizeKB": 35.5
     },
     {
       "ext": ".txt",
@@ -211,16 +223,22 @@
       "sizeKB": 0.5
     },
     {
-      "ext": ".mjs",
+      "ext": ".pdf",
       "files": 1,
-      "size": 14593,
-      "sizeKB": 14.3
+      "size": 25792006,
+      "sizeKB": 25187.5
     },
     {
       "ext": ".ps1",
       "files": 1,
       "size": 6812,
       "sizeKB": 6.7
+    },
+    {
+      "ext": ".py",
+      "files": 1,
+      "size": 15928,
+      "sizeKB": 15.6
     },
     {
       "ext": ".report",
@@ -285,6 +303,423 @@
     },
     {
       "type": "file",
+      "path": "api static waktu solat 2027/hijri_2027_data.json",
+      "name": "hijri_2027_data.json",
+      "ext": ".json",
+      "size": 119212,
+      "sizeKB": 116.4,
+      "mtime": "2026-12-09T07:28:29.102Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 4629,
+      "sha256": "79b8784101aa1600"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/masihi_2027_data.json",
+      "name": "masihi_2027_data.json",
+      "ext": ".json",
+      "size": 189072,
+      "sizeKB": 184.6,
+      "mtime": "2026-12-09T07:28:29.125Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 7848,
+      "sha256": "74f2f121f83765ce"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/sgr03_2027_data.json",
+      "name": "sgr03_2027_data.json",
+      "ext": ".json",
+      "size": 599258,
+      "sizeKB": 585.2,
+      "mtime": "2026-12-09T07:28:29.149Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 25982,
+      "sha256": "cda0b5d49dca81d8"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/1_solat_fardhu.json",
+      "name": "1_solat_fardhu.json",
+      "ext": ".json",
+      "size": 204573,
+      "sizeKB": 199.8,
+      "mtime": "2026-12-09T07:28:29.248Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 9132,
+      "sha256": "88847f29937b391a"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/2_solat_sunat_waktu_tetap.json",
+      "name": "2_solat_sunat_waktu_tetap.json",
+      "ext": ".json",
+      "size": 300178,
+      "sizeKB": 293.1,
+      "mtime": "2026-12-09T07:28:29.276Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 10956,
+      "sha256": "02dcf2aa2b169a77"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/3_solat_sunat_khas.json",
+      "name": "3_solat_sunat_khas.json",
+      "ext": ".json",
+      "size": 1140,
+      "sizeKB": 1.1,
+      "mtime": "2026-12-09T07:28:29.458Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 44,
+      "sha256": "956f11e53f69b47c"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_01_fardhu.json",
+      "name": "2027_01_fardhu.json",
+      "ext": ".json",
+      "size": 17317,
+      "sizeKB": 16.9,
+      "mtime": "2026-12-09T07:28:29.527Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 782,
+      "sha256": "15f4e7a8320028c8"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_01_sunat.json",
+      "name": "2027_01_sunat.json",
+      "ext": ".json",
+      "size": 25415,
+      "sizeKB": 24.8,
+      "mtime": "2026-12-09T07:28:29.562Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 936,
+      "sha256": "89e43db01e00dec7"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_02_fardhu.json",
+      "name": "2027_02_fardhu.json",
+      "ext": ".json",
+      "size": 15749,
+      "sizeKB": 15.4,
+      "mtime": "2026-12-09T07:28:29.619Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 707,
+      "sha256": "a0cc5f4c32a82022"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_02_sunat.json",
+      "name": "2027_02_sunat.json",
+      "ext": ".json",
+      "size": 23061,
+      "sizeKB": 22.5,
+      "mtime": "2026-12-09T07:28:29.652Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 846,
+      "sha256": "ca20dd248fa51c01"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_03_fardhu.json",
+      "name": "2027_03_fardhu.json",
+      "ext": ".json",
+      "size": 17203,
+      "sizeKB": 16.8,
+      "mtime": "2026-12-09T07:28:29.687Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 782,
+      "sha256": "2420094f66bb5267"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_03_sunat.json",
+      "name": "2027_03_sunat.json",
+      "ext": ".json",
+      "size": 25301,
+      "sizeKB": 24.7,
+      "mtime": "2026-12-09T07:28:29.719Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 936,
+      "sha256": "cbd6f3c0fe3ba3b3"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_04_fardhu.json",
+      "name": "2027_04_fardhu.json",
+      "ext": ".json",
+      "size": 16809,
+      "sizeKB": 16.4,
+      "mtime": "2026-12-09T07:28:29.740Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 757,
+      "sha256": "72fb4ceb70ac5a9f"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_04_sunat.json",
+      "name": "2027_04_sunat.json",
+      "ext": ".json",
+      "size": 24645,
+      "sizeKB": 24.1,
+      "mtime": "2026-12-09T07:28:29.761Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 906,
+      "sha256": "f31016c39eb40847"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_05_fardhu.json",
+      "name": "2027_05_fardhu.json",
+      "ext": ".json",
+      "size": 17352,
+      "sizeKB": 16.9,
+      "mtime": "2026-12-09T07:28:29.778Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 782,
+      "sha256": "70ebfa3cc12ba1e4"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_05_sunat.json",
+      "name": "2027_05_sunat.json",
+      "ext": ".json",
+      "size": 25450,
+      "sizeKB": 24.9,
+      "mtime": "2026-12-09T07:28:29.798Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 936,
+      "sha256": "f99bfd61c0f71b6f"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_06_fardhu.json",
+      "name": "2027_06_fardhu.json",
+      "ext": ".json",
+      "size": 16745,
+      "sizeKB": 16.4,
+      "mtime": "2026-12-09T07:28:29.818Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 757,
+      "sha256": "d717730d8523e726"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_06_sunat.json",
+      "name": "2027_06_sunat.json",
+      "ext": ".json",
+      "size": 24581,
+      "sizeKB": 24,
+      "mtime": "2026-12-09T07:28:29.835Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 906,
+      "sha256": "0b37daa8435bede0"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_07_fardhu.json",
+      "name": "2027_07_fardhu.json",
+      "ext": ".json",
+      "size": 17199,
+      "sizeKB": 16.8,
+      "mtime": "2026-12-09T07:28:29.854Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 782,
+      "sha256": "4eae4be581de136b"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_07_sunat.json",
+      "name": "2027_07_sunat.json",
+      "ext": ".json",
+      "size": 25297,
+      "sizeKB": 24.7,
+      "mtime": "2026-12-09T07:28:29.872Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 936,
+      "sha256": "dabb11f7b5593093"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_08_fardhu.json",
+      "name": "2027_08_fardhu.json",
+      "ext": ".json",
+      "size": 17584,
+      "sizeKB": 17.2,
+      "mtime": "2026-12-09T07:28:29.891Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 782,
+      "sha256": "6db8de09b6d1e88d"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_08_sunat.json",
+      "name": "2027_08_sunat.json",
+      "ext": ".json",
+      "size": 25682,
+      "sizeKB": 25.1,
+      "mtime": "2026-12-09T07:28:29.909Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 936,
+      "sha256": "d6c6a089d1c79850"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_09_fardhu.json",
+      "name": "2027_09_fardhu.json",
+      "ext": ".json",
+      "size": 17215,
+      "sizeKB": 16.8,
+      "mtime": "2026-12-09T07:28:29.927Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 757,
+      "sha256": "1ca345643ffb2681"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_09_sunat.json",
+      "name": "2027_09_sunat.json",
+      "ext": ".json",
+      "size": 25051,
+      "sizeKB": 24.5,
+      "mtime": "2026-12-09T07:28:29.979Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 906,
+      "sha256": "5e3bca4df5ca3219"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_10_fardhu.json",
+      "name": "2027_10_fardhu.json",
+      "ext": ".json",
+      "size": 17642,
+      "sizeKB": 17.2,
+      "mtime": "2026-12-09T07:28:29.999Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 782,
+      "sha256": "dfbe0418d8b37df8"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_10_sunat.json",
+      "name": "2027_10_sunat.json",
+      "ext": ".json",
+      "size": 25740,
+      "sizeKB": 25.1,
+      "mtime": "2026-12-09T07:28:30.019Z",
+      "mtimeLocal": "2026-12-09 15:28:30",
+      "lines": 936,
+      "sha256": "fa6e853bd6ac7024"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_11_fardhu.json",
+      "name": "2027_11_fardhu.json",
+      "ext": ".json",
+      "size": 17316,
+      "sizeKB": 16.9,
+      "mtime": "2026-12-09T07:28:30.038Z",
+      "mtimeLocal": "2026-12-09 15:28:30",
+      "lines": 757,
+      "sha256": "431e422195cf6b82"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_11_sunat.json",
+      "name": "2027_11_sunat.json",
+      "ext": ".json",
+      "size": 25152,
+      "sizeKB": 24.6,
+      "mtime": "2026-12-09T07:28:30.057Z",
+      "mtimeLocal": "2026-12-09 15:28:30",
+      "lines": 906,
+      "sha256": "09db42bf67a3b7b4"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_12_fardhu.json",
+      "name": "2027_12_fardhu.json",
+      "ext": ".json",
+      "size": 17300,
+      "sizeKB": 16.9,
+      "mtime": "2026-12-09T07:28:30.076Z",
+      "mtimeLocal": "2026-12-09 15:28:30",
+      "lines": 782,
+      "sha256": "5b530b4123771ed1"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/2027/bulanan/2027_12_sunat.json",
+      "name": "2027_12_sunat.json",
+      "ext": ".json",
+      "size": 25397,
+      "sizeKB": 24.8,
+      "mtime": "2026-12-09T07:28:30.099Z",
+      "mtimeLocal": "2026-12-09 15:28:30",
+      "lines": 936,
+      "sha256": "0e0cc8ecf9f74cbf"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/arahan_cara_guna_fail_json_waktu_solat.md",
+      "name": "arahan_cara_guna_fail_json_waktu_solat.md",
+      "ext": ".md",
+      "size": 20220,
+      "sizeKB": 19.7,
+      "mtime": "2026-12-09T07:28:29.188Z",
+      "mtimeLocal": "2026-12-09 15:28:29",
+      "lines": 528,
+      "sha256": "558e517756b6261e"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/skrip/jana_waktu_solat.py",
+      "name": "jana_waktu_solat.py",
+      "ext": ".py",
+      "size": 15928,
+      "sizeKB": 15.6,
+      "mtime": "2026-12-09T07:28:30.249Z",
+      "mtimeLocal": "2026-12-09 15:28:30",
+      "sha256": "067d9f84f1d7daae"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/sumber/KUALA-LANGAT-JADUAL-WAKTU-SOLAT-2027.pdf",
+      "name": "KUALA-LANGAT-JADUAL-WAKTU-SOLAT-2027.pdf",
+      "ext": ".pdf",
+      "size": 25792006,
+      "sizeKB": 25187.5,
+      "mtime": "2026-12-09T07:28:31.289Z",
+      "mtimeLocal": "2026-12-09 15:28:31"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/urgent/4_solat_gerhana_urgent.json",
+      "name": "4_solat_gerhana_urgent.json",
+      "ext": ".json",
+      "size": 74,
+      "sizeKB": 0.1,
+      "mtime": "2026-12-09T07:28:31.356Z",
+      "mtimeLocal": "2026-12-09 15:28:31",
+      "lines": 6,
+      "sha256": "1261753d965b47c1"
+    },
+    {
+      "type": "file",
+      "path": "api static waktu solat 2027/source/urgent/5_solat_jenazah_urgent.json",
+      "name": "5_solat_jenazah_urgent.json",
+      "ext": ".json",
+      "size": 79,
+      "sizeKB": 0.1,
+      "mtime": "2026-12-09T07:28:31.403Z",
+      "mtimeLocal": "2026-12-09 15:28:31",
+      "lines": 6,
+      "sha256": "9caee8543bd8ea2b"
+    },
+    {
+      "type": "file",
       "path": "bugs.report",
       "name": "bugs.report",
       "ext": ".report",
@@ -324,12 +759,12 @@
       "path": "config/chatbot.json",
       "name": "chatbot.json",
       "ext": ".json",
-      "size": 435,
-      "sizeKB": 0.4,
-      "mtime": "2026-12-09T05:37:14.640Z",
-      "mtimeLocal": "2026-12-09 13:37:14",
-      "lines": 13,
-      "sha256": "c4b781eba2fc96a4"
+      "size": 2404,
+      "sizeKB": 2.3,
+      "mtime": "2026-12-09T09:08:34.461Z",
+      "mtimeLocal": "2026-12-09 17:08:34",
+      "lines": 36,
+      "sha256": "2de6c3c155c9ee6c"
     },
     {
       "type": "file",
@@ -381,6 +816,30 @@
     },
     {
       "type": "file",
+      "path": "config/waktu-solat.json",
+      "name": "waktu-solat.json",
+      "ext": ".json",
+      "size": 94653,
+      "sizeKB": 92.4,
+      "mtime": "2026-12-09T07:36:34.624Z",
+      "mtimeLocal": "2026-12-09 15:36:34",
+      "lines": 4416,
+      "sha256": "adc8240baed856ef"
+    },
+    {
+      "type": "file",
+      "path": "config/waktu-solat.meta.json",
+      "name": "waktu-solat.meta.json",
+      "ext": ".json",
+      "size": 320,
+      "sizeKB": 0.3,
+      "mtime": "2026-12-09T07:36:09.069Z",
+      "mtimeLocal": "2026-12-09 15:36:09",
+      "lines": 12,
+      "sha256": "8f9ded8559abee27"
+    },
+    {
+      "type": "file",
       "path": "core/aduan-ui.js",
       "name": "aduan-ui.js",
       "ext": ".js",
@@ -420,12 +879,12 @@
       "path": "core/alat-masa.js",
       "name": "alat-masa.js",
       "ext": ".js",
-      "size": 8491,
+      "size": 8488,
       "sizeKB": 8.3,
-      "mtime": "2026-12-09T07:09:32.490Z",
-      "mtimeLocal": "2026-12-09 15:09:32",
-      "lines": 253,
-      "sha256": "c147194fb5617eef"
+      "mtime": "2026-12-09T07:35:18.685Z",
+      "mtimeLocal": "2026-12-09 15:35:18",
+      "lines": 254,
+      "sha256": "949a2a89b9077df7"
     },
     {
       "type": "file",
@@ -456,12 +915,12 @@
       "path": "core/chatbot.js",
       "name": "chatbot.js",
       "ext": ".js",
-      "size": 8074,
-      "sizeKB": 7.9,
-      "mtime": "2026-12-09T06:25:07.571Z",
-      "mtimeLocal": "2026-12-09 14:25:07",
-      "lines": 224,
-      "sha256": "6091b3ecbfa98330"
+      "size": 12524,
+      "sizeKB": 12.2,
+      "mtime": "2026-12-09T09:16:27.785Z",
+      "mtimeLocal": "2026-12-09 17:16:27",
+      "lines": 330,
+      "sha256": "595dceb74cd224ef"
     },
     {
       "type": "file",
@@ -480,12 +939,24 @@
       "path": "core/components.js",
       "name": "components.js",
       "ext": ".js",
-      "size": 14029,
-      "sizeKB": 13.7,
-      "mtime": "2026-12-09T07:02:06.125Z",
-      "mtimeLocal": "2026-12-09 15:02:06",
-      "lines": 184,
-      "sha256": "3e6a140d52a83ddb"
+      "size": 14969,
+      "sizeKB": 14.6,
+      "mtime": "2026-12-09T09:09:54.580Z",
+      "mtimeLocal": "2026-12-09 17:09:54",
+      "lines": 202,
+      "sha256": "472062f9b5bede7c"
+    },
+    {
+      "type": "file",
+      "path": "core/draf.js",
+      "name": "draf.js",
+      "ext": ".js",
+      "size": 1305,
+      "sizeKB": 1.3,
+      "mtime": "2026-12-09T08:44:30.159Z",
+      "mtimeLocal": "2026-12-09 16:44:30",
+      "lines": 47,
+      "sha256": "fd2b46736146594a"
     },
     {
       "type": "file",
@@ -525,6 +996,18 @@
     },
     {
       "type": "file",
+      "path": "core/konteks.js",
+      "name": "konteks.js",
+      "ext": ".js",
+      "size": 9087,
+      "sizeKB": 8.9,
+      "mtime": "2026-12-09T09:07:25.998Z",
+      "mtimeLocal": "2026-12-09 17:07:25",
+      "lines": 223,
+      "sha256": "a94075b1b976f237"
+    },
+    {
+      "type": "file",
       "path": "core/laluan.js",
       "name": "laluan.js",
       "ext": ".js",
@@ -537,27 +1020,39 @@
     },
     {
       "type": "file",
+      "path": "core/masa.js",
+      "name": "masa.js",
+      "ext": ".js",
+      "size": 2269,
+      "sizeKB": 2.2,
+      "mtime": "2026-12-09T08:18:15.323Z",
+      "mtimeLocal": "2026-12-09 16:18:15",
+      "lines": 65,
+      "sha256": "e696c066e41244c7"
+    },
+    {
+      "type": "file",
       "path": "core/memo.js",
       "name": "memo.js",
       "ext": ".js",
-      "size": 9324,
-      "sizeKB": 9.1,
-      "mtime": "2026-12-09T07:10:34.878Z",
-      "mtimeLocal": "2026-12-09 15:10:34",
-      "lines": 237,
-      "sha256": "191fc63320603fab"
+      "size": 11172,
+      "sizeKB": 10.9,
+      "mtime": "2026-12-09T07:28:35.413Z",
+      "mtimeLocal": "2026-12-09 15:28:35",
+      "lines": 267,
+      "sha256": "b418cad863098379"
     },
     {
       "type": "file",
       "path": "core/pembantu.js",
       "name": "pembantu.js",
       "ext": ".js",
-      "size": 9809,
-      "sizeKB": 9.6,
-      "mtime": "2026-12-09T05:20:22.520Z",
-      "mtimeLocal": "2026-12-09 13:20:22",
-      "lines": 212,
-      "sha256": "50b8e27f0529dc66"
+      "size": 14845,
+      "sizeKB": 14.5,
+      "mtime": "2026-12-09T09:28:20.889Z",
+      "mtimeLocal": "2026-12-09 17:28:20",
+      "lines": 329,
+      "sha256": "8f93190cc074f958"
     },
     {
       "type": "file",
@@ -570,6 +1065,18 @@
       "mtimeLocal": "2026-12-09 13:46:32",
       "lines": 31,
       "sha256": "5ee87efc31e5822f"
+    },
+    {
+      "type": "file",
+      "path": "core/rumusan.js",
+      "name": "rumusan.js",
+      "ext": ".js",
+      "size": 4055,
+      "sizeKB": 4,
+      "mtime": "2026-12-09T08:36:56.358Z",
+      "mtimeLocal": "2026-12-09 16:36:56",
+      "lines": 82,
+      "sha256": "7162594ee9d810e8"
     },
     {
       "type": "file",
@@ -657,6 +1164,18 @@
     },
     {
       "type": "file",
+      "path": "core/waktu-solat.js",
+      "name": "waktu-solat.js",
+      "ext": ".js",
+      "size": 5034,
+      "sizeKB": 4.9,
+      "mtime": "2026-12-09T08:35:05.820Z",
+      "mtimeLocal": "2026-12-09 16:35:05",
+      "lines": 149,
+      "sha256": "476c864591e06177"
+    },
+    {
+      "type": "file",
       "path": "css/aduan.css",
       "name": "aduan.css",
       "ext": ".css",
@@ -672,36 +1191,36 @@
       "path": "css/base.css",
       "name": "base.css",
       "ext": ".css",
-      "size": 13900,
+      "size": 13974,
       "sizeKB": 13.6,
-      "mtime": "2026-12-09T06:56:05.436Z",
-      "mtimeLocal": "2026-12-09 14:56:05",
-      "lines": 142,
-      "sha256": "413b534f3f3f2f75"
+      "mtime": "2026-12-09T09:12:18.935Z",
+      "mtimeLocal": "2026-12-09 17:12:18",
+      "lines": 143,
+      "sha256": "d199bccfea2abab4"
     },
     {
       "type": "file",
       "path": "css/chatbot.css",
       "name": "chatbot.css",
       "ext": ".css",
-      "size": 4731,
-      "sizeKB": 4.6,
-      "mtime": "2026-12-09T06:25:21.345Z",
-      "mtimeLocal": "2026-12-09 14:25:21",
-      "lines": 58,
-      "sha256": "22b729144e88c608"
+      "size": 5048,
+      "sizeKB": 4.9,
+      "mtime": "2026-12-09T09:10:58.107Z",
+      "mtimeLocal": "2026-12-09 17:10:58",
+      "lines": 62,
+      "sha256": "0fb24b2108e83208"
     },
     {
       "type": "file",
       "path": "css/dashboard.css",
       "name": "dashboard.css",
       "ext": ".css",
-      "size": 4233,
-      "sizeKB": 4.1,
-      "mtime": "2026-12-09T07:07:43.968Z",
-      "mtimeLocal": "2026-12-09 15:07:43",
-      "lines": 71,
-      "sha256": "9cab06ddba075fcc"
+      "size": 7942,
+      "sizeKB": 7.8,
+      "mtime": "2026-12-09T07:35:42.387Z",
+      "mtimeLocal": "2026-12-09 15:35:42",
+      "lines": 95,
+      "sha256": "331a7a5c06a84732"
     },
     {
       "type": "file",
@@ -1032,12 +1551,12 @@
       "path": "pages/dashboard.html",
       "name": "dashboard.html",
       "ext": ".html",
-      "size": 1122,
+      "size": 1170,
       "sizeKB": 1.1,
-      "mtime": "2026-12-09T07:01:01.352Z",
-      "mtimeLocal": "2026-12-09 15:01:01",
-      "lines": 20,
-      "sha256": "4c5594d9f2934bc1"
+      "mtime": "2026-12-09T07:34:36.683Z",
+      "mtimeLocal": "2026-12-09 15:34:36",
+      "lines": 21,
+      "sha256": "4fc58ca96221170e"
     },
     {
       "type": "file",
@@ -1149,15 +1668,51 @@
     },
     {
       "type": "file",
+      "path": "tools/diag-chat.mjs",
+      "name": "diag-chat.mjs",
+      "ext": ".mjs",
+      "size": 6098,
+      "sizeKB": 6,
+      "mtime": "2026-12-09T09:39:48.193Z",
+      "mtimeLocal": "2026-12-09 17:39:48",
+      "lines": 104,
+      "sha256": "72ba507feafd5f4e"
+    },
+    {
+      "type": "file",
+      "path": "tools/diag.mjs",
+      "name": "diag.mjs",
+      "ext": ".mjs",
+      "size": 2580,
+      "sizeKB": 2.5,
+      "mtime": "2026-12-09T09:26:26.329Z",
+      "mtimeLocal": "2026-12-09 17:26:26",
+      "lines": 49,
+      "sha256": "fe3094facda466f7"
+    },
+    {
+      "type": "file",
       "path": "tools/harness.mjs",
       "name": "harness.mjs",
       "ext": ".mjs",
-      "size": 14593,
-      "sizeKB": 14.3,
-      "mtime": "2026-12-09T07:10:34.919Z",
-      "mtimeLocal": "2026-12-09 15:10:34",
-      "lines": 307,
-      "sha256": "fc5e1c8420b39b1c"
+      "size": 20724,
+      "sizeKB": 20.2,
+      "mtime": "2026-12-09T07:37:33.375Z",
+      "mtimeLocal": "2026-12-09 15:37:33",
+      "lines": 414,
+      "sha256": "dd865eeeeec099ba"
+    },
+    {
+      "type": "file",
+      "path": "tools/jana-solat.mjs",
+      "name": "jana-solat.mjs",
+      "ext": ".mjs",
+      "size": 2633,
+      "sizeKB": 2.6,
+      "mtime": "2026-12-09T07:36:15.668Z",
+      "mtimeLocal": "2026-12-09 15:36:15",
+      "lines": 66,
+      "sha256": "3a2b3f84558eb507"
     },
     {
       "type": "file",
@@ -1182,6 +1737,18 @@
       "mtimeLocal": "2026-12-09 13:23:36",
       "lines": 210,
       "sha256": "588bfce542f98244"
+    },
+    {
+      "type": "file",
+      "path": "tools/semak-solat.mjs",
+      "name": "semak-solat.mjs",
+      "ext": ".mjs",
+      "size": 4363,
+      "sizeKB": 4.3,
+      "mtime": "2026-12-09T07:36:30.033Z",
+      "mtimeLocal": "2026-12-09 15:36:30",
+      "lines": 101,
+      "sha256": "f89218c6467d62eb"
     },
     {
       "type": "file",
@@ -1259,17 +1826,504 @@
     "type": "dir",
     "name": "tilik27",
     "path": ".",
-    "files": 84,
-    "size": 518861,
-    "sizeKB": 506.7,
+    "files": 130,
+    "size": 28423720,
+    "sizeKB": 27757.5,
     "children": [
+      {
+        "type": "dir",
+        "name": "api static waktu solat 2027",
+        "path": "api static waktu solat 2027",
+        "files": 35,
+        "size": 27747943,
+        "sizeKB": 27097.6,
+        "children": [
+          {
+            "type": "dir",
+            "name": "source",
+            "path": "api static waktu solat 2027/source",
+            "files": 32,
+            "size": 26840401,
+            "sizeKB": 26211.3,
+            "children": [
+              {
+                "type": "dir",
+                "name": "2027",
+                "path": "api static waktu solat 2027/source/2027",
+                "files": 27,
+                "size": 1012094,
+                "sizeKB": 988.4,
+                "children": [
+                  {
+                    "type": "dir",
+                    "name": "bulanan",
+                    "path": "api static waktu solat 2027/source/2027/bulanan",
+                    "files": 24,
+                    "size": 506203,
+                    "sizeKB": 494.3,
+                    "children": [
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_01_fardhu.json",
+                        "name": "2027_01_fardhu.json",
+                        "ext": ".json",
+                        "size": 17317,
+                        "sizeKB": 16.9,
+                        "mtime": "2026-12-09T07:28:29.527Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 782,
+                        "sha256": "15f4e7a8320028c8"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_01_sunat.json",
+                        "name": "2027_01_sunat.json",
+                        "ext": ".json",
+                        "size": 25415,
+                        "sizeKB": 24.8,
+                        "mtime": "2026-12-09T07:28:29.562Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 936,
+                        "sha256": "89e43db01e00dec7"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_02_fardhu.json",
+                        "name": "2027_02_fardhu.json",
+                        "ext": ".json",
+                        "size": 15749,
+                        "sizeKB": 15.4,
+                        "mtime": "2026-12-09T07:28:29.619Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 707,
+                        "sha256": "a0cc5f4c32a82022"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_02_sunat.json",
+                        "name": "2027_02_sunat.json",
+                        "ext": ".json",
+                        "size": 23061,
+                        "sizeKB": 22.5,
+                        "mtime": "2026-12-09T07:28:29.652Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 846,
+                        "sha256": "ca20dd248fa51c01"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_03_fardhu.json",
+                        "name": "2027_03_fardhu.json",
+                        "ext": ".json",
+                        "size": 17203,
+                        "sizeKB": 16.8,
+                        "mtime": "2026-12-09T07:28:29.687Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 782,
+                        "sha256": "2420094f66bb5267"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_03_sunat.json",
+                        "name": "2027_03_sunat.json",
+                        "ext": ".json",
+                        "size": 25301,
+                        "sizeKB": 24.7,
+                        "mtime": "2026-12-09T07:28:29.719Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 936,
+                        "sha256": "cbd6f3c0fe3ba3b3"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_04_fardhu.json",
+                        "name": "2027_04_fardhu.json",
+                        "ext": ".json",
+                        "size": 16809,
+                        "sizeKB": 16.4,
+                        "mtime": "2026-12-09T07:28:29.740Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 757,
+                        "sha256": "72fb4ceb70ac5a9f"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_04_sunat.json",
+                        "name": "2027_04_sunat.json",
+                        "ext": ".json",
+                        "size": 24645,
+                        "sizeKB": 24.1,
+                        "mtime": "2026-12-09T07:28:29.761Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 906,
+                        "sha256": "f31016c39eb40847"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_05_fardhu.json",
+                        "name": "2027_05_fardhu.json",
+                        "ext": ".json",
+                        "size": 17352,
+                        "sizeKB": 16.9,
+                        "mtime": "2026-12-09T07:28:29.778Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 782,
+                        "sha256": "70ebfa3cc12ba1e4"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_05_sunat.json",
+                        "name": "2027_05_sunat.json",
+                        "ext": ".json",
+                        "size": 25450,
+                        "sizeKB": 24.9,
+                        "mtime": "2026-12-09T07:28:29.798Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 936,
+                        "sha256": "f99bfd61c0f71b6f"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_06_fardhu.json",
+                        "name": "2027_06_fardhu.json",
+                        "ext": ".json",
+                        "size": 16745,
+                        "sizeKB": 16.4,
+                        "mtime": "2026-12-09T07:28:29.818Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 757,
+                        "sha256": "d717730d8523e726"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_06_sunat.json",
+                        "name": "2027_06_sunat.json",
+                        "ext": ".json",
+                        "size": 24581,
+                        "sizeKB": 24,
+                        "mtime": "2026-12-09T07:28:29.835Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 906,
+                        "sha256": "0b37daa8435bede0"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_07_fardhu.json",
+                        "name": "2027_07_fardhu.json",
+                        "ext": ".json",
+                        "size": 17199,
+                        "sizeKB": 16.8,
+                        "mtime": "2026-12-09T07:28:29.854Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 782,
+                        "sha256": "4eae4be581de136b"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_07_sunat.json",
+                        "name": "2027_07_sunat.json",
+                        "ext": ".json",
+                        "size": 25297,
+                        "sizeKB": 24.7,
+                        "mtime": "2026-12-09T07:28:29.872Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 936,
+                        "sha256": "dabb11f7b5593093"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_08_fardhu.json",
+                        "name": "2027_08_fardhu.json",
+                        "ext": ".json",
+                        "size": 17584,
+                        "sizeKB": 17.2,
+                        "mtime": "2026-12-09T07:28:29.891Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 782,
+                        "sha256": "6db8de09b6d1e88d"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_08_sunat.json",
+                        "name": "2027_08_sunat.json",
+                        "ext": ".json",
+                        "size": 25682,
+                        "sizeKB": 25.1,
+                        "mtime": "2026-12-09T07:28:29.909Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 936,
+                        "sha256": "d6c6a089d1c79850"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_09_fardhu.json",
+                        "name": "2027_09_fardhu.json",
+                        "ext": ".json",
+                        "size": 17215,
+                        "sizeKB": 16.8,
+                        "mtime": "2026-12-09T07:28:29.927Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 757,
+                        "sha256": "1ca345643ffb2681"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_09_sunat.json",
+                        "name": "2027_09_sunat.json",
+                        "ext": ".json",
+                        "size": 25051,
+                        "sizeKB": 24.5,
+                        "mtime": "2026-12-09T07:28:29.979Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 906,
+                        "sha256": "5e3bca4df5ca3219"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_10_fardhu.json",
+                        "name": "2027_10_fardhu.json",
+                        "ext": ".json",
+                        "size": 17642,
+                        "sizeKB": 17.2,
+                        "mtime": "2026-12-09T07:28:29.999Z",
+                        "mtimeLocal": "2026-12-09 15:28:29",
+                        "lines": 782,
+                        "sha256": "dfbe0418d8b37df8"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_10_sunat.json",
+                        "name": "2027_10_sunat.json",
+                        "ext": ".json",
+                        "size": 25740,
+                        "sizeKB": 25.1,
+                        "mtime": "2026-12-09T07:28:30.019Z",
+                        "mtimeLocal": "2026-12-09 15:28:30",
+                        "lines": 936,
+                        "sha256": "fa6e853bd6ac7024"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_11_fardhu.json",
+                        "name": "2027_11_fardhu.json",
+                        "ext": ".json",
+                        "size": 17316,
+                        "sizeKB": 16.9,
+                        "mtime": "2026-12-09T07:28:30.038Z",
+                        "mtimeLocal": "2026-12-09 15:28:30",
+                        "lines": 757,
+                        "sha256": "431e422195cf6b82"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_11_sunat.json",
+                        "name": "2027_11_sunat.json",
+                        "ext": ".json",
+                        "size": 25152,
+                        "sizeKB": 24.6,
+                        "mtime": "2026-12-09T07:28:30.057Z",
+                        "mtimeLocal": "2026-12-09 15:28:30",
+                        "lines": 906,
+                        "sha256": "09db42bf67a3b7b4"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_12_fardhu.json",
+                        "name": "2027_12_fardhu.json",
+                        "ext": ".json",
+                        "size": 17300,
+                        "sizeKB": 16.9,
+                        "mtime": "2026-12-09T07:28:30.076Z",
+                        "mtimeLocal": "2026-12-09 15:28:30",
+                        "lines": 782,
+                        "sha256": "5b530b4123771ed1"
+                      },
+                      {
+                        "type": "file",
+                        "path": "api static waktu solat 2027/source/2027/bulanan/2027_12_sunat.json",
+                        "name": "2027_12_sunat.json",
+                        "ext": ".json",
+                        "size": 25397,
+                        "sizeKB": 24.8,
+                        "mtime": "2026-12-09T07:28:30.099Z",
+                        "mtimeLocal": "2026-12-09 15:28:30",
+                        "lines": 936,
+                        "sha256": "0e0cc8ecf9f74cbf"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "file",
+                    "path": "api static waktu solat 2027/source/2027/1_solat_fardhu.json",
+                    "name": "1_solat_fardhu.json",
+                    "ext": ".json",
+                    "size": 204573,
+                    "sizeKB": 199.8,
+                    "mtime": "2026-12-09T07:28:29.248Z",
+                    "mtimeLocal": "2026-12-09 15:28:29",
+                    "lines": 9132,
+                    "sha256": "88847f29937b391a"
+                  },
+                  {
+                    "type": "file",
+                    "path": "api static waktu solat 2027/source/2027/2_solat_sunat_waktu_tetap.json",
+                    "name": "2_solat_sunat_waktu_tetap.json",
+                    "ext": ".json",
+                    "size": 300178,
+                    "sizeKB": 293.1,
+                    "mtime": "2026-12-09T07:28:29.276Z",
+                    "mtimeLocal": "2026-12-09 15:28:29",
+                    "lines": 10956,
+                    "sha256": "02dcf2aa2b169a77"
+                  },
+                  {
+                    "type": "file",
+                    "path": "api static waktu solat 2027/source/2027/3_solat_sunat_khas.json",
+                    "name": "3_solat_sunat_khas.json",
+                    "ext": ".json",
+                    "size": 1140,
+                    "sizeKB": 1.1,
+                    "mtime": "2026-12-09T07:28:29.458Z",
+                    "mtimeLocal": "2026-12-09 15:28:29",
+                    "lines": 44,
+                    "sha256": "956f11e53f69b47c"
+                  }
+                ]
+              },
+              {
+                "type": "dir",
+                "name": "skrip",
+                "path": "api static waktu solat 2027/source/skrip",
+                "files": 1,
+                "size": 15928,
+                "sizeKB": 15.6,
+                "children": [
+                  {
+                    "type": "file",
+                    "path": "api static waktu solat 2027/source/skrip/jana_waktu_solat.py",
+                    "name": "jana_waktu_solat.py",
+                    "ext": ".py",
+                    "size": 15928,
+                    "sizeKB": 15.6,
+                    "mtime": "2026-12-09T07:28:30.249Z",
+                    "mtimeLocal": "2026-12-09 15:28:30",
+                    "sha256": "067d9f84f1d7daae"
+                  }
+                ]
+              },
+              {
+                "type": "dir",
+                "name": "sumber",
+                "path": "api static waktu solat 2027/source/sumber",
+                "files": 1,
+                "size": 25792006,
+                "sizeKB": 25187.5,
+                "children": [
+                  {
+                    "type": "file",
+                    "path": "api static waktu solat 2027/source/sumber/KUALA-LANGAT-JADUAL-WAKTU-SOLAT-2027.pdf",
+                    "name": "KUALA-LANGAT-JADUAL-WAKTU-SOLAT-2027.pdf",
+                    "ext": ".pdf",
+                    "size": 25792006,
+                    "sizeKB": 25187.5,
+                    "mtime": "2026-12-09T07:28:31.289Z",
+                    "mtimeLocal": "2026-12-09 15:28:31"
+                  }
+                ]
+              },
+              {
+                "type": "dir",
+                "name": "urgent",
+                "path": "api static waktu solat 2027/source/urgent",
+                "files": 2,
+                "size": 153,
+                "sizeKB": 0.1,
+                "children": [
+                  {
+                    "type": "file",
+                    "path": "api static waktu solat 2027/source/urgent/4_solat_gerhana_urgent.json",
+                    "name": "4_solat_gerhana_urgent.json",
+                    "ext": ".json",
+                    "size": 74,
+                    "sizeKB": 0.1,
+                    "mtime": "2026-12-09T07:28:31.356Z",
+                    "mtimeLocal": "2026-12-09 15:28:31",
+                    "lines": 6,
+                    "sha256": "1261753d965b47c1"
+                  },
+                  {
+                    "type": "file",
+                    "path": "api static waktu solat 2027/source/urgent/5_solat_jenazah_urgent.json",
+                    "name": "5_solat_jenazah_urgent.json",
+                    "ext": ".json",
+                    "size": 79,
+                    "sizeKB": 0.1,
+                    "mtime": "2026-12-09T07:28:31.403Z",
+                    "mtimeLocal": "2026-12-09 15:28:31",
+                    "lines": 6,
+                    "sha256": "9caee8543bd8ea2b"
+                  }
+                ]
+              },
+              {
+                "type": "file",
+                "path": "api static waktu solat 2027/source/arahan_cara_guna_fail_json_waktu_solat.md",
+                "name": "arahan_cara_guna_fail_json_waktu_solat.md",
+                "ext": ".md",
+                "size": 20220,
+                "sizeKB": 19.7,
+                "mtime": "2026-12-09T07:28:29.188Z",
+                "mtimeLocal": "2026-12-09 15:28:29",
+                "lines": 528,
+                "sha256": "558e517756b6261e"
+              }
+            ]
+          },
+          {
+            "type": "file",
+            "path": "api static waktu solat 2027/hijri_2027_data.json",
+            "name": "hijri_2027_data.json",
+            "ext": ".json",
+            "size": 119212,
+            "sizeKB": 116.4,
+            "mtime": "2026-12-09T07:28:29.102Z",
+            "mtimeLocal": "2026-12-09 15:28:29",
+            "lines": 4629,
+            "sha256": "79b8784101aa1600"
+          },
+          {
+            "type": "file",
+            "path": "api static waktu solat 2027/masihi_2027_data.json",
+            "name": "masihi_2027_data.json",
+            "ext": ".json",
+            "size": 189072,
+            "sizeKB": 184.6,
+            "mtime": "2026-12-09T07:28:29.125Z",
+            "mtimeLocal": "2026-12-09 15:28:29",
+            "lines": 7848,
+            "sha256": "74f2f121f83765ce"
+          },
+          {
+            "type": "file",
+            "path": "api static waktu solat 2027/sgr03_2027_data.json",
+            "name": "sgr03_2027_data.json",
+            "ext": ".json",
+            "size": 599258,
+            "sizeKB": 585.2,
+            "mtime": "2026-12-09T07:28:29.149Z",
+            "mtimeLocal": "2026-12-09 15:28:29",
+            "lines": 25982,
+            "sha256": "cda0b5d49dca81d8"
+          }
+        ]
+      },
       {
         "type": "dir",
         "name": "config",
         "path": "config",
-        "files": 7,
-        "size": 8008,
-        "sizeKB": 7.8,
+        "files": 9,
+        "size": 104950,
+        "sizeKB": 102.5,
         "children": [
           {
             "type": "dir",
@@ -1334,12 +2388,12 @@
             "path": "config/chatbot.json",
             "name": "chatbot.json",
             "ext": ".json",
-            "size": 435,
-            "sizeKB": 0.4,
-            "mtime": "2026-12-09T05:37:14.640Z",
-            "mtimeLocal": "2026-12-09 13:37:14",
-            "lines": 13,
-            "sha256": "c4b781eba2fc96a4"
+            "size": 2404,
+            "sizeKB": 2.3,
+            "mtime": "2026-12-09T09:08:34.461Z",
+            "mtimeLocal": "2026-12-09 17:08:34",
+            "lines": 36,
+            "sha256": "2de6c3c155c9ee6c"
           },
           {
             "type": "file",
@@ -1364,6 +2418,30 @@
             "mtimeLocal": "2026-12-09 13:14:47",
             "lines": 17,
             "sha256": "893a1f0bc5820fb5"
+          },
+          {
+            "type": "file",
+            "path": "config/waktu-solat.json",
+            "name": "waktu-solat.json",
+            "ext": ".json",
+            "size": 94653,
+            "sizeKB": 92.4,
+            "mtime": "2026-12-09T07:36:34.624Z",
+            "mtimeLocal": "2026-12-09 15:36:34",
+            "lines": 4416,
+            "sha256": "adc8240baed856ef"
+          },
+          {
+            "type": "file",
+            "path": "config/waktu-solat.meta.json",
+            "name": "waktu-solat.meta.json",
+            "ext": ".json",
+            "size": 320,
+            "sizeKB": 0.3,
+            "mtime": "2026-12-09T07:36:09.069Z",
+            "mtimeLocal": "2026-12-09 15:36:09",
+            "lines": 12,
+            "sha256": "8f9ded8559abee27"
           }
         ]
       },
@@ -1371,9 +2449,9 @@
         "type": "dir",
         "name": "core",
         "path": "core",
-        "files": 23,
-        "size": 150074,
-        "sizeKB": 146.6,
+        "files": 28,
+        "size": 184095,
+        "sizeKB": 179.8,
         "children": [
           {
             "type": "file",
@@ -1416,12 +2494,12 @@
             "path": "core/alat-masa.js",
             "name": "alat-masa.js",
             "ext": ".js",
-            "size": 8491,
+            "size": 8488,
             "sizeKB": 8.3,
-            "mtime": "2026-12-09T07:09:32.490Z",
-            "mtimeLocal": "2026-12-09 15:09:32",
-            "lines": 253,
-            "sha256": "c147194fb5617eef"
+            "mtime": "2026-12-09T07:35:18.685Z",
+            "mtimeLocal": "2026-12-09 15:35:18",
+            "lines": 254,
+            "sha256": "949a2a89b9077df7"
           },
           {
             "type": "file",
@@ -1452,12 +2530,12 @@
             "path": "core/chatbot.js",
             "name": "chatbot.js",
             "ext": ".js",
-            "size": 8074,
-            "sizeKB": 7.9,
-            "mtime": "2026-12-09T06:25:07.571Z",
-            "mtimeLocal": "2026-12-09 14:25:07",
-            "lines": 224,
-            "sha256": "6091b3ecbfa98330"
+            "size": 12524,
+            "sizeKB": 12.2,
+            "mtime": "2026-12-09T09:16:27.785Z",
+            "mtimeLocal": "2026-12-09 17:16:27",
+            "lines": 330,
+            "sha256": "595dceb74cd224ef"
           },
           {
             "type": "file",
@@ -1476,12 +2554,24 @@
             "path": "core/components.js",
             "name": "components.js",
             "ext": ".js",
-            "size": 14029,
-            "sizeKB": 13.7,
-            "mtime": "2026-12-09T07:02:06.125Z",
-            "mtimeLocal": "2026-12-09 15:02:06",
-            "lines": 184,
-            "sha256": "3e6a140d52a83ddb"
+            "size": 14969,
+            "sizeKB": 14.6,
+            "mtime": "2026-12-09T09:09:54.580Z",
+            "mtimeLocal": "2026-12-09 17:09:54",
+            "lines": 202,
+            "sha256": "472062f9b5bede7c"
+          },
+          {
+            "type": "file",
+            "path": "core/draf.js",
+            "name": "draf.js",
+            "ext": ".js",
+            "size": 1305,
+            "sizeKB": 1.3,
+            "mtime": "2026-12-09T08:44:30.159Z",
+            "mtimeLocal": "2026-12-09 16:44:30",
+            "lines": 47,
+            "sha256": "fd2b46736146594a"
           },
           {
             "type": "file",
@@ -1521,6 +2611,18 @@
           },
           {
             "type": "file",
+            "path": "core/konteks.js",
+            "name": "konteks.js",
+            "ext": ".js",
+            "size": 9087,
+            "sizeKB": 8.9,
+            "mtime": "2026-12-09T09:07:25.998Z",
+            "mtimeLocal": "2026-12-09 17:07:25",
+            "lines": 223,
+            "sha256": "a94075b1b976f237"
+          },
+          {
+            "type": "file",
             "path": "core/laluan.js",
             "name": "laluan.js",
             "ext": ".js",
@@ -1533,27 +2635,39 @@
           },
           {
             "type": "file",
+            "path": "core/masa.js",
+            "name": "masa.js",
+            "ext": ".js",
+            "size": 2269,
+            "sizeKB": 2.2,
+            "mtime": "2026-12-09T08:18:15.323Z",
+            "mtimeLocal": "2026-12-09 16:18:15",
+            "lines": 65,
+            "sha256": "e696c066e41244c7"
+          },
+          {
+            "type": "file",
             "path": "core/memo.js",
             "name": "memo.js",
             "ext": ".js",
-            "size": 9324,
-            "sizeKB": 9.1,
-            "mtime": "2026-12-09T07:10:34.878Z",
-            "mtimeLocal": "2026-12-09 15:10:34",
-            "lines": 237,
-            "sha256": "191fc63320603fab"
+            "size": 11172,
+            "sizeKB": 10.9,
+            "mtime": "2026-12-09T07:28:35.413Z",
+            "mtimeLocal": "2026-12-09 15:28:35",
+            "lines": 267,
+            "sha256": "b418cad863098379"
           },
           {
             "type": "file",
             "path": "core/pembantu.js",
             "name": "pembantu.js",
             "ext": ".js",
-            "size": 9809,
-            "sizeKB": 9.6,
-            "mtime": "2026-12-09T05:20:22.520Z",
-            "mtimeLocal": "2026-12-09 13:20:22",
-            "lines": 212,
-            "sha256": "50b8e27f0529dc66"
+            "size": 14845,
+            "sizeKB": 14.5,
+            "mtime": "2026-12-09T09:28:20.889Z",
+            "mtimeLocal": "2026-12-09 17:28:20",
+            "lines": 329,
+            "sha256": "8f93190cc074f958"
           },
           {
             "type": "file",
@@ -1566,6 +2680,18 @@
             "mtimeLocal": "2026-12-09 13:46:32",
             "lines": 31,
             "sha256": "5ee87efc31e5822f"
+          },
+          {
+            "type": "file",
+            "path": "core/rumusan.js",
+            "name": "rumusan.js",
+            "ext": ".js",
+            "size": 4055,
+            "sizeKB": 4,
+            "mtime": "2026-12-09T08:36:56.358Z",
+            "mtimeLocal": "2026-12-09 16:36:56",
+            "lines": 82,
+            "sha256": "7162594ee9d810e8"
           },
           {
             "type": "file",
@@ -1650,6 +2776,18 @@
             "mtimeLocal": "2026-12-09 13:37:14",
             "lines": 48,
             "sha256": "8ccb720fca45e12c"
+          },
+          {
+            "type": "file",
+            "path": "core/waktu-solat.js",
+            "name": "waktu-solat.js",
+            "ext": ".js",
+            "size": 5034,
+            "sizeKB": 4.9,
+            "mtime": "2026-12-09T08:35:05.820Z",
+            "mtimeLocal": "2026-12-09 16:35:05",
+            "lines": 149,
+            "sha256": "476c864591e06177"
           }
         ]
       },
@@ -1658,8 +2796,8 @@
         "name": "css",
         "path": "css",
         "files": 7,
-        "size": 34929,
-        "sizeKB": 34.1,
+        "size": 39029,
+        "sizeKB": 38.1,
         "children": [
           {
             "type": "file",
@@ -1678,36 +2816,36 @@
             "path": "css/base.css",
             "name": "base.css",
             "ext": ".css",
-            "size": 13900,
+            "size": 13974,
             "sizeKB": 13.6,
-            "mtime": "2026-12-09T06:56:05.436Z",
-            "mtimeLocal": "2026-12-09 14:56:05",
-            "lines": 142,
-            "sha256": "413b534f3f3f2f75"
+            "mtime": "2026-12-09T09:12:18.935Z",
+            "mtimeLocal": "2026-12-09 17:12:18",
+            "lines": 143,
+            "sha256": "d199bccfea2abab4"
           },
           {
             "type": "file",
             "path": "css/chatbot.css",
             "name": "chatbot.css",
             "ext": ".css",
-            "size": 4731,
-            "sizeKB": 4.6,
-            "mtime": "2026-12-09T06:25:21.345Z",
-            "mtimeLocal": "2026-12-09 14:25:21",
-            "lines": 58,
-            "sha256": "22b729144e88c608"
+            "size": 5048,
+            "sizeKB": 4.9,
+            "mtime": "2026-12-09T09:10:58.107Z",
+            "mtimeLocal": "2026-12-09 17:10:58",
+            "lines": 62,
+            "sha256": "0fb24b2108e83208"
           },
           {
             "type": "file",
             "path": "css/dashboard.css",
             "name": "dashboard.css",
             "ext": ".css",
-            "size": 4233,
-            "sizeKB": 4.1,
-            "mtime": "2026-12-09T07:07:43.968Z",
-            "mtimeLocal": "2026-12-09 15:07:43",
-            "lines": 71,
-            "sha256": "9cab06ddba075fcc"
+            "size": 7942,
+            "sizeKB": 7.8,
+            "mtime": "2026-12-09T07:35:42.387Z",
+            "mtimeLocal": "2026-12-09 15:35:42",
+            "lines": 95,
+            "sha256": "331a7a5c06a84732"
           },
           {
             "type": "file",
@@ -1990,8 +3128,8 @@
         "name": "pages",
         "path": "pages",
         "files": 8,
-        "size": 3080,
-        "sizeKB": 3,
+        "size": 3128,
+        "sizeKB": 3.1,
         "children": [
           {
             "type": "file",
@@ -2034,12 +3172,12 @@
             "path": "pages/dashboard.html",
             "name": "dashboard.html",
             "ext": ".html",
-            "size": 1122,
+            "size": 1170,
             "sizeKB": 1.1,
-            "mtime": "2026-12-09T07:01:01.352Z",
-            "mtimeLocal": "2026-12-09 15:01:01",
-            "lines": 20,
-            "sha256": "4c5594d9f2934bc1"
+            "mtime": "2026-12-09T07:34:36.683Z",
+            "mtimeLocal": "2026-12-09 15:34:36",
+            "lines": 21,
+            "sha256": "4fc58ca96221170e"
           },
           {
             "type": "file",
@@ -2095,21 +3233,57 @@
         "type": "dir",
         "name": "tools",
         "path": "tools",
-        "files": 4,
-        "size": 34552,
-        "sizeKB": 33.7,
+        "files": 8,
+        "size": 56357,
+        "sizeKB": 55,
         "children": [
+          {
+            "type": "file",
+            "path": "tools/diag-chat.mjs",
+            "name": "diag-chat.mjs",
+            "ext": ".mjs",
+            "size": 6098,
+            "sizeKB": 6,
+            "mtime": "2026-12-09T09:39:48.193Z",
+            "mtimeLocal": "2026-12-09 17:39:48",
+            "lines": 104,
+            "sha256": "72ba507feafd5f4e"
+          },
+          {
+            "type": "file",
+            "path": "tools/diag.mjs",
+            "name": "diag.mjs",
+            "ext": ".mjs",
+            "size": 2580,
+            "sizeKB": 2.5,
+            "mtime": "2026-12-09T09:26:26.329Z",
+            "mtimeLocal": "2026-12-09 17:26:26",
+            "lines": 49,
+            "sha256": "fe3094facda466f7"
+          },
           {
             "type": "file",
             "path": "tools/harness.mjs",
             "name": "harness.mjs",
             "ext": ".mjs",
-            "size": 14593,
-            "sizeKB": 14.3,
-            "mtime": "2026-12-09T07:10:34.919Z",
-            "mtimeLocal": "2026-12-09 15:10:34",
-            "lines": 307,
-            "sha256": "fc5e1c8420b39b1c"
+            "size": 20724,
+            "sizeKB": 20.2,
+            "mtime": "2026-12-09T07:37:33.375Z",
+            "mtimeLocal": "2026-12-09 15:37:33",
+            "lines": 414,
+            "sha256": "dd865eeeeec099ba"
+          },
+          {
+            "type": "file",
+            "path": "tools/jana-solat.mjs",
+            "name": "jana-solat.mjs",
+            "ext": ".mjs",
+            "size": 2633,
+            "sizeKB": 2.6,
+            "mtime": "2026-12-09T07:36:15.668Z",
+            "mtimeLocal": "2026-12-09 15:36:15",
+            "lines": 66,
+            "sha256": "3a2b3f84558eb507"
           },
           {
             "type": "file",
@@ -2134,6 +3308,18 @@
             "mtimeLocal": "2026-12-09 13:23:36",
             "lines": 210,
             "sha256": "588bfce542f98244"
+          },
+          {
+            "type": "file",
+            "path": "tools/semak-solat.mjs",
+            "name": "semak-solat.mjs",
+            "ext": ".mjs",
+            "size": 4363,
+            "sizeKB": 4.3,
+            "mtime": "2026-12-09T07:36:30.033Z",
+            "mtimeLocal": "2026-12-09 15:36:30",
+            "lines": 101,
+            "sha256": "f89218c6467d62eb"
           },
           {
             "type": "file",

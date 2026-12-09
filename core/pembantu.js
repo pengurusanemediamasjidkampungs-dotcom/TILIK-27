@@ -1,15 +1,118 @@
 // Pembantu data TILIK: jawapan tempatan tanpa API, berdasarkan rekod sebenar.
-// Jika mod AI diaktifkan, core/ai.js akan menerima konteks ringkas daripada sini.
+// Jika mod AI diaktifkan, core/ai.js akan menerima konteks penuh daripada
+// core/konteks.js. Tiada data sekolah ditaip dalam fail ini.
 
-import { analisisData, formatTarikh, tarikhDari, labelBeza, bezaHari } from './analisis.js';
+import { analisisData } from './analisis.js';
+import { bacaSolat } from './konteks.js';
+import { paparMasa, labelTarikh, masaMalaysia, bakiTeks, tarikhMalaysia } from './masa.js';
+import { ringkasanAnalisis, cadanganAnalisis, barisJadual, ringkasanEntiti } from './rumusan.js';
 
 const senarai = (arr, fn, max = 6) => arr.slice(0, max).map(fn).join('\n');
 const nama = v => String(v || '').trim() || '—';
 const pc = n => `${Math.round(Number(n) || 0)}%`;
 
-function barisJadual(r, a) {
-  const d = tarikhDari(r.tarikh);
-  return `• ${formatTarikh(d, true)} — ${nama(r.guru)} · ${nama(r.kitaran)}${r.pencerap ? ` · ${r.pencerap}` : ''}${d ? ` (${labelBeza(bezaHari(d, a.hariIni))})` : ''}`;
+function labelLokasi(cfg) {
+  return [cfg.lokasi, cfg.zon ? `Zon ${cfg.zon}` : ''].filter(Boolean).join(' · ');
+}
+
+function barisWaktu(hari, senaraiWaktu, waktuDiminta = null) {
+  return senaraiWaktu.map(w => {
+    const tanda = waktuDiminta && waktuDiminta.key === w.key ? '→ ' : '• ';
+    return `${tanda}${w.label}: ${paparMasa(hari.waktu[w.key])}`;
+  }).join('\n');
+}
+
+function teksHariSolat(solat, { tajuk = '', waktuDiminta = null } = {}) {
+  const { cfg, hari, senarai: senaraiWaktu, next, esok } = solat;
+  if (!hari) return '';
+  const baris = [
+    `${tajuk || 'Waktu solat'} ${labelTarikh(hari.tarikh)}${cfg.lokasi ? ` · ${labelLokasi(cfg)}` : ''}`,
+    barisWaktu(hari, senaraiWaktu, waktuDiminta),
+    hari.hijri ? `Hijri: ${hari.hijri}` : ''
+  ];
+  if (next) {
+    baris.push(`Seterusnya: ${next.label} ${paparMasa(next.nilai)}${esok ? ' (esok)' : ''} · baki ${bakiTeks(next.baki)}`);
+  } else if (hari.tarikh === tarikhMalaysia()) {
+    baris.push('Semua waktu solat hari ini telah berlalu.');
+  }
+  return baris.filter(Boolean).join('\n');
+}
+
+async function jawapanMasa(ctx, q) {
+  let solat;
+  try {
+    solat = await bacaSolat(ctx);
+  } catch {
+    return 'Data waktu solat tidak dapat dimuatkan. Pastikan config/waktu-solat.json tersedia.';
+  }
+
+  const padananTarikh = /(\d{4}-\d{2}-\d{2})/.exec(q);
+  if (padananTarikh && padananTarikh[1] !== solat.tarikh) {
+    try { solat = await bacaSolat(ctx, padananTarikh[1]); }
+    catch { return 'Tarikh itu tidak sah.'; }
+  }
+
+  const { cfg, hari, senarai: senaraiWaktu } = solat;
+  const waktuDiminta = senaraiWaktu.find(w =>
+    q.includes(String(w.label).toLowerCase()) || q.includes(String(w.key).toLowerCase())
+  ) || null;
+
+  const awal = cfg.hari?.[0]?.tarikh;
+  const akhir = cfg.hari?.[cfg.hari.length - 1]?.tarikh;
+  const julat = awal && akhir ? `${labelTarikh(awal)} hingga ${labelTarikh(akhir)}` : '';
+
+  if (!hari) {
+    const tarikh = padananTarikh?.[1] || tarikhMalaysia();
+    const baris = [`Tiada data waktu solat untuk ${labelTarikh(tarikh)}.`];
+    if (julat) baris.push(`Data tersedia: ${julat}.`);
+    if (cfg.hari?.length) {
+      const pertama = await bacaSolat(ctx, cfg.hari[0].tarikh);
+      baris.push('', teksHariSolat(pertama, { tajuk: 'Jadual terawal:' }));
+    }
+    return baris.filter(Boolean).join('\n');
+  }
+
+  const baris = [teksHariSolat(solat, { waktuDiminta })];
+  const mula = tarikhMalaysia();
+  if (mula < awal || mula > akhir) {
+    baris.push('', `Nota: hari ini ${labelTarikh(mula)} tiada dalam data. Data hanya ${julat}.`);
+  }
+  if (waktuDiminta && !padananTarikh) {
+    baris.push('', `Waktu ${waktuDiminta.label} pada ${labelTarikh(hari.tarikh)} ialah ${paparMasa(hari.waktu[waktuDiminta.key])}.`);
+  }
+  return baris.filter(Boolean).join('\n');
+}
+
+async function jawapanSistem(ctx) {
+  const senaraiEntiti = [];
+  for (const [key, def] of Object.entries(ctx.ent || {})) {
+    senaraiEntiti.push({ key, label: def?.label || key, rows: await ctx.store.all(key) });
+  }
+  const cfg = ctx.cfg;
+  const baris = [
+    `Sistem ${cfg.app.name} · ${cfg.app.school} · Sesi ${cfg.app.year}`,
+    `Halaman: ${(cfg.pages || []).map(p => p.label).join(', ') || '—'}`,
+    `Kitaran: ${(cfg.cycles || []).join(', ') || '—'}`,
+    `Instrumen lalai: ${cfg.defaultInstrument || '—'}`,
+    '',
+    'Entiti dan data pada peranti ini:',
+    ringkasanEntiti(senaraiEntiti),
+    `Jumlah keseluruhan: ${senaraiEntiti.reduce((n, e) => n + e.rows.length, 0)} rekod`,
+    '',
+    `Masa Malaysia: ${labelTarikh(tarikhMalaysia())}, ${masaMalaysia()}`
+  ];
+  try {
+    const solat = await bacaSolat(ctx);
+    if (solat.hari) {
+      baris.push(`Waktu solat: ${solat.senarai.map(w => `${w.label} ${paparMasa(solat.hari.waktu[w.key])}`).join(' · ')}`);
+      if (solat.next) baris.push(`Seterusnya: ${solat.next.label} ${paparMasa(solat.next.nilai)}${solat.esok ? ' (esok)' : ''} · baki ${bakiTeks(solat.next.baki)}`);
+    } else {
+      const awal = solat.cfg.hari?.[0]?.tarikh;
+      const akhir = solat.cfg.hari?.[solat.cfg.hari.length - 1]?.tarikh;
+      baris.push(`Waktu solat: tiada data untuk hari ini${awal && akhir ? `; data tersedia ${labelTarikh(awal)} hingga ${labelTarikh(akhir)}` : ''}.`);
+    }
+  } catch { /* data solat tidak tersedia */ }
+  return baris.join('\n');
 }
 
 export async function konteksData(ctx) {
@@ -45,29 +148,14 @@ export async function konteksData(ctx) {
   if (a.guruBelum.length) {
     baris.push('Guru belum dicerap: ' + senarai(a.guruBelum, g => g.nama, 12));
   }
+  baris.push(`Masa Malaysia: ${labelTarikh(tarikhMalaysia())}, ${masaMalaysia()}`);
+  try {
+    const solat = await bacaSolat(ctx);
+    if (solat.hari) {
+      baris.push('Waktu solat hari ini: ' + solat.senarai.map(w => `${w.label} ${paparMasa(solat.hari.waktu[w.key])}`).join('; '));
+    }
+  } catch { /* data solat tidak tersedia */ }
   return baris.join('\n');
-}
-
-function ringkasan(a, cfg) {
-  const next = a.lewat.length
-    ? 'Selesaikan cerapan tertunggak dahulu.'
-    : a.guru.length === 0
-      ? 'Mulakan dengan menambah senarai guru pada halaman Data.'
-      : a.cerapan.length === 0
-        ? 'Jana jadual cerapan pada halaman Jadual.'
-        : a.belum > 0
-          ? 'Teruskan cerapan yang belum selesai.'
-          : 'Semua cerapan selesai. Laporan boleh dicetak.';
-  const dekat = a.akan[0] ? `\nJadual terdekat: ${barisJadual(a.akan[0], a).replace(/^• /, '')}` : '';
-  return [
-    `Ringkasan ${cfg.app.name} — ${cfg.app.school}`,
-    `• Guru: ${a.guru.length} · Pencerap: ${a.pencerap.length}`,
-    `• Cerapan selesai: ${a.selesaiBil} daripada ${a.dijangka} (${pc(a.peratusSiap)})`,
-    `• Purata skor: ${a.purata}%${a.bandPurata ? ` · ${a.bandPurata}` : ''}`,
-    `• Tertunggak: ${a.lewat.length} · Tanpa tarikh: ${a.tanpaTarikh.length}`,
-    `• Guru belum ada cerapan selesai: ${a.guruBelum.length}`,
-    `Tindakan seterusnya: ${next}${dekat}`
-  ].join('\n');
 }
 
 function jawapanGuru(g, a, cfg) {
@@ -98,8 +186,8 @@ function jawapanTertunggak(a) {
   return [
     `Cerapan tertunggak: ${a.lewat.length}`,
     senarai(a.lewat, r => {
-      const d = tarikhDari(r.tarikh);
-      return `• ${nama(r.guru)} · ${nama(r.kitaran)} — ${d ? labelBeza(bezaHari(d, a.hariIni)) : r.tarikh}`;
+      const d = r.tarikh ? new Date(`${r.tarikh}T00:00:00`) : null;
+      return `• ${nama(r.guru)} · ${nama(r.kitaran)} — ${d ? labelTarikh(r.tarikh) : r.tarikh}`;
     }, 10),
     a.lewat.length > 10 ? `…dan ${a.lewat.length - 10} lagi.` : '',
     'Buka halaman Jadual untuk mengemas kini tarikh atau selesaikan cerapan.'
@@ -160,13 +248,23 @@ function jawapanPencerap(a) {
   ].join('\n');
 }
 
+function jawapanCadangan(a, cfg) {
+  return [
+    `Draf cadangan untuk ${cfg.app.school} · ${cfg.app.year}`,
+    '',
+    cadanganAnalisis(a),
+    '',
+    'Petua: tekan menu shortcut "Draf cadangan" untuk jana draf penuh, kemudian "Guna dalam laporan" untuk masukkan teks ke medan Catatan dan cadangan pada halaman Cerapan.'
+  ].join('\n');
+}
+
 export async function jawabSoalan(soalan, ctx) {
   const q = String(soalan || '').toLowerCase().replace(/\s+/g, ' ').trim();
   const a = await analisisData(ctx);
 
   if (!q) return 'Sila taip soalan tentang data cerapan.';
   if (/^(salam|hai|hello|hi|assalam|selamat)/.test(q)) {
-    return `Salam. Saya Pembantu ${ctx.cfg.app.name}. Saya boleh membaca data guru, pencerap, jadual, skor dan kemajuan cerapan. Cuba tanya “ringkasan”, “siapa tertunggak” atau “purata skor”.`;
+    return `Salam. Saya Pembantu ${ctx.cfg.app.name}. Saya boleh membaca data guru, pencerap, jadual, skor, kemajuan cerapan, masa Malaysia dan waktu solat. Cuba tanya “ringkasan”, “siapa tertunggak”, “purata skor” atau “waktu solat hari ini”.`;
   }
   if (/bantuan|apa boleh|boleh buat|fungsi|kemampuan|contoh soalan/.test(q)) {
     return [
@@ -177,8 +275,27 @@ export async function jawabSoalan(soalan, ctx) {
       '• “Purata skor dan taburan band”',
       '• “Kemajuan panitia”',
       '• “Jadual akan datang”',
+      '• “Waktu solat hari ini” / “Pukul berapa sekarang?”',
+      '• “Draf cadangan laporan”',
+      '• “Apa data dan sistem yang ada?”',
       '• “Bagaimana nak buat sandaran?”'
     ].join('\n');
+  }
+
+  if (/waktu solat|solat|subuh|zohor|asar|maghrib|isya|imsak|syuruq|berbuka|sahur|hijri|kalendar islam/.test(q)) {
+    return jawapanMasa(ctx, q);
+  }
+  if (/pukul berapa|jam berapa|masa sekarang|waktu sekarang|tarikh hari ini|hari ini tarikh|sekarang pukul/.test(q)) {
+    return [
+      `Tarikh hari ini: ${labelTarikh(tarikhMalaysia())} (waktu Malaysia)`,
+      `Masa sekarang: ${masaMalaysia()}`
+    ].join('\n');
+  }
+  if (/semua data|data apa|data sistem|sistem|entiti|medan|halaman|menu|config|berapa rekod|jumlah rekod|bilangan rekod/.test(q)) {
+    return jawapanSistem(ctx);
+  }
+  if (/draf laporan|draf cadangan|cadangan laporan|report cadangan|cadangan|saran|penambahbaikan|tindakan susulan/.test(q)) {
+    return jawapanCadangan(a, ctx.cfg);
   }
 
   const g = a.guru.find(x => x.nama && q.includes(String(x.nama).toLowerCase()));
@@ -191,7 +308,7 @@ export async function jawabSoalan(soalan, ctx) {
   if (/panitia|subjek|jabatan/.test(q)) return jawapanPanitia(a);
   if (/pencerap|penyelia/.test(q)) return jawapanPencerap(a);
   if (/laporan|cetak|print/.test(q)) {
-    return 'Untuk laporan: buka halaman Laporan, pilih cerapan yang selesai, kemudian tekan Cetak. Pelayar akan membuka dialog cetak; pilih “Save as PDF” untuk simpan fail.';
+    return 'Untuk laporan: buka halaman Laporan, pilih cerapan yang selesai, kemudian tekan Cetak. Pelayar akan membuka dialog cetak; pilih “Save as PDF” untuk simpan fail. Anda juga boleh jana draf cadangan melalui menu shortcut chatbot.';
   }
   if (/sandaran|backup|pulih|restore|salinan/.test(q)) {
     return 'Untuk sandaran: buka halaman Data, bahagian Sandaran, tekan “Muat turun sandaran”. Fail JSON akan dimuat turun. Untuk memulihkan, pilih fail JSON itu; rekod sedia ada digabung dan tidak dipadam.';
@@ -200,12 +317,12 @@ export async function jawabSoalan(soalan, ctx) {
     return 'Buka halaman Tetapan untuk menukar nama sekolah, logo, foto guru dan tema paparan. Logo dan identiti disimpan pada peranti ini; foto guru disimpan dalam pangkalan data pelayar.';
   }
   if (/ringkasan|status|dashboard|keadaan|keseluruhan|berapa|jumlah|progres|kemajuan/.test(q)) {
-    return ringkasan(a, ctx.cfg);
+    return ringkasanAnalisis(a, ctx.cfg);
   }
 
   return [
-    ringkasan(a, ctx.cfg),
+    ringkasanAnalisis(a, ctx.cfg),
     '',
-    'Cuba tanya: “siapa tertunggak”, “purata skor”, “kemajuan panitia” atau “jadual akan datang”.'
+    'Cuba tanya: “siapa tertunggak”, “purata skor”, “kemajuan panitia”, “jadual akan datang” atau “waktu solat hari ini”.'
   ].join('\n');
 }

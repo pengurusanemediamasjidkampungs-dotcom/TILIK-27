@@ -4,9 +4,11 @@
 import { esc, inisial, beritahu } from './util.js';
 import { baca } from './identiti.js';
 import { bacaAI, sediaAI, tanyaAI } from './ai.js';
-import { jawabSoalan, konteksData } from './pembantu.js';
+import { jawabSoalan } from './pembantu.js';
 import { bukaAduanBaru } from './aduan-ui.js';
 import { bacaLaluan } from './laluan.js';
+import { konteksPenuh, petaKonteks, isiTemplate } from './konteks.js';
+import { simpanDraf } from './draf.js';
 
 const KUNCI = 'tilik.chatbot';
 const MAKS = 40;
@@ -18,7 +20,13 @@ function bacaSejarah() {
     return a
       .filter(m => m && (m.role === 'user' || m.role === 'assistant') && typeof m.text === 'string')
       .slice(-MAKS)
-      .map(m => ({ role: m.role, text: m.text.slice(0, 8000), masa: String(m.masa || ''), nota: String(m.nota || '') }));
+      .map(m => ({
+        role: m.role,
+        text: m.text.slice(0, 12000),
+        masa: String(m.masa || ''),
+        nota: String(m.nota || ''),
+        jenis: m.jenis === 'draf' ? 'draf' : ''
+      }));
   } catch {
     return [];
   }
@@ -30,12 +38,36 @@ function simpanSejarah(a) {
 
 const masaSekarang = () => new Date().toLocaleTimeString('ms-MY', { hour: '2-digit', minute: '2-digit' });
 
+// Menu shortcut: sokong format lama (teks) dan format baharu (objek).
+// Setiap item boleh ada prompt, template (id config) atau teks templat terus.
+function bacaMenu(conf) {
+  const sumber = Array.isArray(conf.menu) ? conf.menu : (Array.isArray(conf.quick) ? conf.quick : []);
+  return sumber
+    .map(item => {
+      if (typeof item === 'string') return { label: item, prompt: item };
+      if (!item || typeof item !== 'object') return null;
+      return {
+        label: String(item.label || item.prompt || item.template || '').trim(),
+        prompt: String(item.prompt || '').trim(),
+        template: String(item.template || '').trim(),
+        teks: String(item.teks || ''),
+        ai: item.ai !== false
+      };
+    })
+    .filter(x => x && x.label && (x.prompt || x.template || x.teks));
+}
+
+function cariTemplate(conf, id) {
+  const senarai = Array.isArray(conf.templates) ? conf.templates : [];
+  return senarai.find(t => t && t.id === id) || null;
+}
+
 export async function chatbot(el, ctx) {
   const { cfg } = ctx;
   const ident = baca(cfg);
   const ai = bacaAI();
 
-  let conf = { welcome: '', nota: '', quick: [] };
+  let conf = { welcome: '', nota: '', menu: [], templates: [], konteks: {} };
   try {
     const data = await ctx.j('config/chatbot.json');
     if (data && typeof data === 'object') conf = { ...conf, ...data };
@@ -106,20 +138,36 @@ export async function chatbot(el, ctx) {
 
   const lukis = () => {
     log.innerHTML = sejarah.length
-      ? sejarah.map(m => `<div class="chat-msg ${m.role === 'user' ? 'user' : 'bot'}">
+      ? sejarah.map((m, i) => `<div class="chat-msg ${m.role === 'user' ? 'user' : 'bot'}" data-i="${i}">
           <div class="chat-bubble">${esc(m.text).replace(/\n/g, '<br>')}</div>
           <span class="chat-masa">${esc(m.masa)}</span>
+          ${m.jenis === 'draf' ? `<div class="chat-act">
+            <button class="btn ghost sm" type="button" data-draf-simpan="${i}">Guna dalam laporan</button>
+            <button class="btn ghost sm" type="button" data-draf-salin="${i}">Salin</button>
+          </div>` : ''}
           ${m.nota ? `<small class="chat-nota-msg">${esc(m.nota)}</small>` : ''}
         </div>`).join('')
       : `<div class="chat-welcome"><p>${esc(ganti(conf.welcome))}</p></div>`;
     log.scrollTop = log.scrollHeight;
   };
 
-  const senaraiQuick = Array.isArray(conf.quick) ? conf.quick : [];
-  quick.innerHTML = senaraiQuick.map(q => `<button class="chat-chip" type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('');
-  quick.hidden = !senaraiQuick.length;
+  const menu = bacaMenu(conf);
+  quick.innerHTML = menu.map((m, i) => `<button class="chat-chip${m.template || m.teks ? ' draf' : ''}" type="button" data-menu="${i}">${esc(m.label)}</button>`).join('');
+  quick.hidden = !menu.length;
 
-  const tanya = async teks => {
+  const janaDraf = async (m) => {
+    const tpl = cariTemplate(conf, m.template);
+    const teksTpl = m.teks || tpl?.teks || '';
+    if (!teksTpl) throw new Error('Templat laporan tidak ditemui dalam config/chatbot.json.');
+    const { peta } = await petaKonteks(ctx, conf.konteks || {});
+    return {
+      teks: isiTemplate(teksTpl, peta).trim(),
+      tajuk: String(tpl?.tajuk || m.label || 'Draf laporan').trim(),
+      jenis: String(tpl?.jenis || 'cadangan').trim()
+    };
+  };
+
+  const tanya = async (teks, { draf = null } = {}) => {
     const q = String(teks || '').trim();
     if (!q || sibuk) return;
     sibuk = true;
@@ -137,11 +185,38 @@ export async function chatbot(el, ctx) {
 
     let jawapan = '';
     let nota = '';
+    let jenis = '';
 
     try {
-      if (sediaAI(ai)) {
+      if (draf) {
+        let drafTeks = '';
         try {
-          const konteks = await konteksData(ctx);
+          const d = await janaDraf(draf);
+          drafTeks = d.teks;
+          jenis = 'draf';
+        } catch (err) {
+          nota = 'Templat gagal: ' + (err.message || 'ralat') + '.';
+        }
+        if (drafTeks && sediaAI(ai) && draf.ai !== false) {
+          try {
+            const konteks = await konteksPenuh(ctx, conf.konteks || {});
+            const soalanAI = [
+              draf.prompt || `Sediakan ${draf.label} berdasarkan data semasa.`,
+              '',
+              drafTeks ? 'DRAF ASAS (kekalkan fakta, perbaiki bahasa dan susunan):' : '',
+              drafTeks
+            ].filter(Boolean).join('\n');
+            jawapan = await tanyaAI({ soalan: soalanAI, konteks, sejarah: sejarah.slice(0, -1) });
+          } catch (err) {
+            nota = 'Mod AI gagal: ' + (err.message || 'ralat') + '. Draf tempatan digunakan.';
+            jawapan = drafTeks;
+          }
+        } else {
+          jawapan = drafTeks;
+        }
+      } else if (sediaAI(ai)) {
+        try {
+          const konteks = await konteksPenuh(ctx, conf.konteks || {});
           jawapan = await tanyaAI({ soalan: q, konteks, sejarah: sejarah.slice(0, -1) });
         } catch (err) {
           nota = 'Mod AI gagal: ' + (err.message || 'ralat') + '. Jawapan tempatan digunakan.';
@@ -154,7 +229,7 @@ export async function chatbot(el, ctx) {
       jawapan = 'Maaf, saya tidak dapat membaca data: ' + (err.message || 'ralat') + '.';
     } finally {
       taip.remove();
-      sejarah.push({ role: 'assistant', text: jawapan, masa: masaSekarang(), nota });
+      sejarah.push({ role: 'assistant', text: jawapan, masa: masaSekarang(), nota, jenis });
       sejarah = sejarah.slice(-MAKS);
       simpanSejarah(sejarah);
       sibuk = false;
@@ -179,8 +254,39 @@ export async function chatbot(el, ctx) {
   });
 
   quick.addEventListener('click', e => {
-    const b = e.target.closest('[data-q]');
-    if (b) tanya(b.dataset.q);
+    const b = e.target.closest('[data-menu]');
+    if (!b) return;
+    const m = menu[Number(b.dataset.menu)];
+    if (!m) return;
+    if (m.template || m.teks) tanya(m.label, { draf: m });
+    else tanya(m.prompt || m.label);
+  });
+
+  log.addEventListener('click', async e => {
+    const simpan = e.target.closest('[data-draf-simpan]');
+    const salin = e.target.closest('[data-draf-salin]');
+    if (!simpan && !salin) return;
+    const i = Number((simpan || salin).dataset.drafSimpan ?? (salin || simpan).dataset.drafSalin);
+    const m = sejarah[i];
+    if (!m?.text) return;
+
+    const simpanBtn = simpan ? e.target.closest('[data-draf-simpan]') : null;
+    if (simpanBtn) {
+      const d = simpanDraf(m.text, { tajuk: 'Draf chatbot', jenis: m.jenis || 'cadangan' });
+      if (!d) {
+        await beritahu('<h2>Draf gagal disimpan</h2><p>Storan peranti penuh atau disekat.</p>');
+        return;
+      }
+      await beritahu('<h2>Draf disimpan</h2><p>Buka halaman <b>Cerapan</b>, pilih rekod, kemudian tekan <b>Guna draf chatbot</b> pada medan Catatan dan cadangan.</p>');
+      return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(m.text);
+      await beritahu('<h2>Draf disalin</h2><p>Teks draf telah disalin ke papan klip. Tampal pada medan Catatan dan cadangan atau dokumen lain.</p>');
+    } catch {
+      await beritahu('<h2>Salin gagal</h2><p>Pelayar tidak membenarkan akses papan klip. Pilih teks pada jawapan dan salin secara manual.</p>');
+    }
   });
 
   el.querySelector('[data-kosong]').addEventListener('click', () => {

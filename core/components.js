@@ -6,6 +6,8 @@ import { chatbot } from './chatbot.js';
 import { aduan } from './ui-aduan.js';
 import { memo } from './memo.js';
 import { alatMasa } from './alat-masa.js';
+import { waktuSolat } from './waktu-solat.js';
+import { bacaDraf, padamDraf } from './draf.js';
 
 export { get, esc };
 const reload = () => window.tilikReload();
@@ -110,11 +112,26 @@ const REG = {
       const calc = () => { let a = 0, m = 0; I.domains.forEach(d => d.items.forEach(t => { if (sc[t.code] != null) { a += sc[t.code] * t.weight; } m += I.maxScore * t.weight; }));
         const pc = m ? Math.round(a / m * 100) : 0; return { pc, band: (I.bands.find(b => pc >= b.min) || {}).label || '' }; };
       F.innerHTML = I.domains.map(d => `<fieldset><legend>${esc(d.name)}</legend>${d.items.map(t => `<div class="item"><p>${esc(t.text)}</p><div class="row" role="group" aria-label="${esc(t.text)}">${Array.from({ length: I.maxScore + 1 }, (_, n) => `<button type="button" class="btn sc" data-code="${t.code}" data-n="${n}" aria-pressed="false">${n}</button>`).join('')}</div></div>`).join('')}</fieldset>`).join('') +
-        `<p class="result" role="status"></p><label>Catatan dan cadangan<textarea id="ct" rows="4"></textarea></label><button class="btn save" id="save">Simpan cerapan</button>`;
+        `<p class="result" role="status"></p><label>Catatan dan cadangan<textarea id="ct" rows="4"></textarea></label>${bacaDraf() ? '<div class="draf-row"><button class="btn ghost sm" type="button" id="ct-draf">Guna draf chatbot</button><button class="btn ghost sm" type="button" id="ct-draf-padam">Padam draf</button></div>' : ''}<button class="btn save" id="save">Simpan cerapan</button>`;
       const show = () => { const r = calc(); F.querySelector('.result').textContent = `Skor: ${r.pc}% ${r.band}`; };
       F.onclick = async e => {
         const b = e.target.closest('.sc');
         if (b) { sc[b.dataset.code] = +b.dataset.n; F.querySelectorAll(`[data-code="${b.dataset.code}"]`).forEach(x => x.setAttribute('aria-pressed', x === b)); show(); }
+        if (e.target.id === 'ct-draf') {
+          const d = bacaDraf(), ta = F.querySelector('#ct');
+          if (!d || !ta) return;
+          if (ta.value.trim() && !confirm('Ganti catatan sedia ada dengan draf chatbot?')) return;
+          ta.value = d.teks;
+          ta.focus();
+          ta.setSelectionRange(ta.value.length, ta.value.length);
+          return;
+        }
+        if (e.target.id === 'ct-draf-padam') {
+          if (!confirm('Padam draf chatbot yang disimpan?')) return;
+          padamDraf();
+          e.target.closest('.draf-row')?.remove();
+          return;
+        }
         if (e.target.id === 'save') { const r = calc(), rec = recs.find(x => x.id === el.querySelector('#sr').value); await store.put('cerapan', { ...rec, skor: sc, peratus: r.pc, band: r.band, instrumen: I.id, catatan: F.querySelector('#ct').value, status: 'selesai' }); reload(); }
       }; show();
     };
@@ -176,6 +193,7 @@ REG.chatbot = chatbot;
 REG.aduan = aduan;
 REG.memo = memo;
 REG['alat-masa'] = alatMasa;
+REG['waktu-solat'] = waktuSolat;
 
 export async function mount(root, ctx) {
   for (const el of root.querySelectorAll('[data-text]')) el.textContent = get(ctx.cfg, el.dataset.text);

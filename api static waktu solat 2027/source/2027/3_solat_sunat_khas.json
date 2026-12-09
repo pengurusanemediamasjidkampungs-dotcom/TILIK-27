@@ -1,0 +1,43 @@
+{
+  "tahun_hijri": "1448-1449H",
+  "nota": "Tertakluk kepada pengisytiharan Penyimpan Mohor Besar Raja-Raja",
+  "senarai_solat_khas": [
+    {
+      "jenis": "Tarawih",
+      "masihi": {
+        "mula": "2027-02-08",
+        "tamat": "2027-03-09"
+      },
+      "hijriah": {
+        "mula": "1 Ramadhan 1448H",
+        "tamat": "30 Ramadhan 1448H"
+      },
+      "waktu_mula": "Selepas Solat Isya (Ba'diyah)",
+      "nota": "Tarawih malam pertama selepas Isya pada 2027-02-07 (malam 1 Ramadhan)."
+    },
+    {
+      "jenis": "Aidilfitri",
+      "masihi": {
+        "tarikh_penuh": "2027-03-10",
+        "nama_hari": "Rabu"
+      },
+      "hijriah": {
+        "tarikh_penuh": "1 Syawal 1448H"
+      },
+      "waktu_solat": "08:30",
+      "nota": "Tertakluk kepada pengisytiharan Penyimpan Mohor Besar Raja-Raja"
+    },
+    {
+      "jenis": "Aidiladha",
+      "masihi": {
+        "tarikh_penuh": "2027-05-17",
+        "nama_hari": "Isnin"
+      },
+      "hijriah": {
+        "tarikh_penuh": "10 Zulhijjah 1448H"
+      },
+      "waktu_solat": "08:00",
+      "nota": "Tertakluk kepada pengisytiharan Penyimpan Mohor Besar Raja-Raja"
+    }
+  ]
+}

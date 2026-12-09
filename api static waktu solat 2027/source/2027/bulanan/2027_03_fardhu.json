@@ -1,0 +1,781 @@
+{
+  "lokasi": "Daerah Kuala Langat",
+  "negeri": "Selangor",
+  "hari": [
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 1,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-03-01"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 22,
+        "tarikh_penuh": "22 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:06",
+        "subuh": "06:16",
+        "syuruq": "07:23",
+        "zohor": "13:29",
+        "asar": "16:43",
+        "maghrib": "19:30",
+        "isya": "20:39"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 2,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-03-02"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 23,
+        "tarikh_penuh": "23 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:05",
+        "subuh": "06:15",
+        "syuruq": "07:23",
+        "zohor": "13:29",
+        "asar": "16:43",
+        "maghrib": "19:29",
+        "isya": "20:39"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 3,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-03-03"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 24,
+        "tarikh_penuh": "24 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:05",
+        "subuh": "06:15",
+        "syuruq": "07:23",
+        "zohor": "13:28",
+        "asar": "16:42",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 4,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-03-04"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 25,
+        "tarikh_penuh": "25 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:05",
+        "subuh": "06:15",
+        "syuruq": "07:22",
+        "zohor": "13:28",
+        "asar": "16:41",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 5,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-03-05"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 26,
+        "tarikh_penuh": "26 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:05",
+        "subuh": "06:15",
+        "syuruq": "07:22",
+        "zohor": "13:28",
+        "asar": "16:41",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 6,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-03-06"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 27,
+        "tarikh_penuh": "27 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:05",
+        "subuh": "06:15",
+        "syuruq": "07:22",
+        "zohor": "13:28",
+        "asar": "16:40",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 7,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-03-07"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 28,
+        "tarikh_penuh": "28 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:04",
+        "subuh": "06:14",
+        "syuruq": "07:21",
+        "zohor": "13:28",
+        "asar": "16:39",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 8,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-03-08"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 29,
+        "tarikh_penuh": "29 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:04",
+        "subuh": "06:14",
+        "syuruq": "07:21",
+        "zohor": "13:27",
+        "asar": "16:39",
+        "maghrib": "19:29",
+        "isya": "20:37"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 9,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-03-09"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Ramadhan",
+        "hari": 30,
+        "tarikh_penuh": "30 Ramadhan 1448H"
+      },
+      "waktu": {
+        "imsak": "06:04",
+        "subuh": "06:14",
+        "syuruq": "07:21",
+        "zohor": "13:27",
+        "asar": "16:38",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 10,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-03-10"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 1,
+        "tarikh_penuh": "1 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:03",
+        "subuh": "06:13",
+        "syuruq": "07:20",
+        "zohor": "13:27",
+        "asar": "16:37",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 11,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-03-11"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 2,
+        "tarikh_penuh": "2 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:03",
+        "subuh": "06:13",
+        "syuruq": "07:20",
+        "zohor": "13:27",
+        "asar": "16:36",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 12,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-03-12"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 3,
+        "tarikh_penuh": "3 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:03",
+        "subuh": "06:13",
+        "syuruq": "07:20",
+        "zohor": "13:26",
+        "asar": "16:36",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 13,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-03-13"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 4,
+        "tarikh_penuh": "4 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:02",
+        "subuh": "06:12",
+        "syuruq": "07:19",
+        "zohor": "13:26",
+        "asar": "16:35",
+        "maghrib": "19:28",
+        "isya": "20:36"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 14,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-03-14"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 5,
+        "tarikh_penuh": "5 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:02",
+        "subuh": "06:12",
+        "syuruq": "07:19",
+        "zohor": "13:26",
+        "asar": "16:34",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 15,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-03-15"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 6,
+        "tarikh_penuh": "6 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:02",
+        "subuh": "06:12",
+        "syuruq": "07:19",
+        "zohor": "13:25",
+        "asar": "16:33",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 16,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-03-16"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 7,
+        "tarikh_penuh": "7 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:01",
+        "subuh": "06:11",
+        "syuruq": "07:18",
+        "zohor": "13:25",
+        "asar": "16:32",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 17,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-03-17"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 8,
+        "tarikh_penuh": "8 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:01",
+        "subuh": "06:11",
+        "syuruq": "07:18",
+        "zohor": "13:25",
+        "asar": "16:31",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 18,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-03-18"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 9,
+        "tarikh_penuh": "9 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:01",
+        "subuh": "06:11",
+        "syuruq": "07:18",
+        "zohor": "13:25",
+        "asar": "16:30",
+        "maghrib": "19:27",
+        "isya": "20:35"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 19,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-03-19"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 10,
+        "tarikh_penuh": "10 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:00",
+        "subuh": "06:10",
+        "syuruq": "07:17",
+        "zohor": "13:24",
+        "asar": "16:30",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 20,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-03-20"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 11,
+        "tarikh_penuh": "11 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:00",
+        "subuh": "06:10",
+        "syuruq": "07:17",
+        "zohor": "13:24",
+        "asar": "16:29",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 21,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-03-21"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 12,
+        "tarikh_penuh": "12 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "06:00",
+        "subuh": "06:10",
+        "syuruq": "07:16",
+        "zohor": "13:24",
+        "asar": "16:28",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 22,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-03-22"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 13,
+        "tarikh_penuh": "13 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:59",
+        "subuh": "06:09",
+        "syuruq": "07:16",
+        "zohor": "13:23",
+        "asar": "16:27",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 23,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-03-23"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 14,
+        "tarikh_penuh": "14 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:59",
+        "subuh": "06:09",
+        "syuruq": "07:16",
+        "zohor": "13:23",
+        "asar": "16:26",
+        "maghrib": "19:26",
+        "isya": "20:34"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 24,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-03-24"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 15,
+        "tarikh_penuh": "15 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:58",
+        "subuh": "06:08",
+        "syuruq": "07:15",
+        "zohor": "13:23",
+        "asar": "16:25",
+        "maghrib": "19:25",
+        "isya": "20:34"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 25,
+        "nama_hari": "Khamis",
+        "tarikh_penuh": "2027-03-25"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 16,
+        "tarikh_penuh": "16 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:58",
+        "subuh": "06:08",
+        "syuruq": "07:15",
+        "zohor": "13:23",
+        "asar": "16:24",
+        "maghrib": "19:25",
+        "isya": "20:34"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 26,
+        "nama_hari": "Jumaat",
+        "tarikh_penuh": "2027-03-26"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 17,
+        "tarikh_penuh": "17 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:58",
+        "subuh": "06:08",
+        "syuruq": "07:15",
+        "zohor": "13:22",
+        "asar": "16:23",
+        "maghrib": "19:25",
+        "isya": "20:34"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 27,
+        "nama_hari": "Sabtu",
+        "tarikh_penuh": "2027-03-27"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 18,
+        "tarikh_penuh": "18 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:57",
+        "subuh": "06:07",
+        "syuruq": "07:14",
+        "zohor": "13:22",
+        "asar": "16:22",
+        "maghrib": "19:25",
+        "isya": "20:33"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 28,
+        "nama_hari": "Ahad",
+        "tarikh_penuh": "2027-03-28"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 19,
+        "tarikh_penuh": "19 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:57",
+        "subuh": "06:07",
+        "syuruq": "07:14",
+        "zohor": "13:22",
+        "asar": "16:21",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 29,
+        "nama_hari": "Isnin",
+        "tarikh_penuh": "2027-03-29"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 20,
+        "tarikh_penuh": "20 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:56",
+        "subuh": "06:06",
+        "syuruq": "07:13",
+        "zohor": "13:21",
+        "asar": "16:21",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 30,
+        "nama_hari": "Selasa",
+        "tarikh_penuh": "2027-03-30"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 21,
+        "tarikh_penuh": "21 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:56",
+        "subuh": "06:06",
+        "syuruq": "07:13",
+        "zohor": "13:21",
+        "asar": "16:22",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "masihi": {
+        "tahun": 2027,
+        "bulan_ke": 3,
+        "nama_bulan": "Mac",
+        "hari_ke": 31,
+        "nama_hari": "Rabu",
+        "tarikh_penuh": "2027-03-31"
+      },
+      "hijriah": {
+        "tahun": 1448,
+        "bulan": "Syawal",
+        "hari": 22,
+        "tarikh_penuh": "22 Syawal 1448H"
+      },
+      "waktu": {
+        "imsak": "05:56",
+        "subuh": "06:06",
+        "syuruq": "07:13",
+        "zohor": "13:21",
+        "asar": "16:22",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    }
+  ]
+}

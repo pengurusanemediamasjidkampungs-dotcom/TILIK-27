@@ -1,4 +1,4 @@
-// Memo peribadi dengan senarai semak bercap masa.
+// Memo peribadi gaya senarai semak ringkas (Google Keep).
 // Rekod disimpan dalam IndexedDB (store: memo, memoItem) dan tidak dipadam
 // oleh komponen lain. Semua cap masa menggunakan ISO 8601.
 import { esc, ask, formatCap } from './util.js';
@@ -16,26 +16,44 @@ const labelTarikh = nilai => {
   });
 };
 
+// Cap masa padat: tahun hanya dipaparkan jika berbeza daripada tahun semasa.
+const capRingkas = nilai => {
+  const d = new Date(nilai);
+  if (Number.isNaN(d.getTime())) return '—';
+  const tarikh = d.toLocaleDateString('ms-MY', {
+    day: 'numeric', month: 'short',
+    ...(d.getFullYear() === new Date().getFullYear() ? {} : { year: 'numeric' })
+  });
+  const masa = d.toLocaleTimeString('ms-MY', { hour: '2-digit', minute: '2-digit' });
+  return `${tarikh}, ${masa}`;
+};
+
+const selesaiItem = it => it.selesai === true || it.selesai === 'ya';
+const ikon = (isi, saiz = 20) => `<svg viewBox="0 0 24 24" width="${saiz}" height="${saiz}" aria-hidden="true" focusable="false">${isi}</svg>`;
+const IKON = {
+  ubah: ikon('<path d="M4 20h4L19 9l-4-4L4 16v4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m13.5 6.5 4 4" fill="none" stroke="currentColor" stroke-width="2"/>'),
+  padam: ikon('<path d="M5 7h14M10 11v6M14 11v6M7 7l1 13h8l1-13M9 4h6v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'),
+  buang: ikon('<path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', 18),
+  tambah: ikon('<path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>')
+};
+
 const borangMemo = (m = {}) => `<h2>${m.id ? 'Ubah memo' : 'Memo baharu'}</h2>
   <label>Tajuk<input name="tajuk" maxlength="120" required value="${esc(m.tajuk || '')}" placeholder="Contoh: Hantar laporan panitia"></label>
   <label>Tarikh sasaran<input name="tarikh" type="date" value="${esc(m.tarikh || '')}"></label>
   <label>Catatan<textarea name="butiran" rows="4" maxlength="1000" placeholder="Butiran pilihan…">${esc(m.butiran || '')}</textarea></label>`;
 
 const itemHtml = it => {
-  const selesai = it.selesai === true || it.selesai === 'ya';
-  const cap = `Ditambah ${formatCap(it.dicipta)}` +
-    (selesai && it.selesaiPada ? ` · Selesai ${formatCap(it.selesaiPada)}` : '');
+  const selesai = selesaiItem(it);
+  const masa = selesai && it.selesaiPada ? it.selesaiPada : it.dicipta;
+  const label = selesai && it.selesaiPada ? 'Selesai' : 'Ditambah';
+  const cap = masa ? `${label} ${capRingkas(masa)}` : 'Tiada cap masa';
   return `<li class="memo-item${selesai ? ' done' : ''}" data-memo-item-id="${esc(it.id)}">
-    <div class="memo-item-top">
-      <label class="memo-check">
-        <input type="checkbox" data-memo-check ${selesai ? 'checked' : ''}>
-        <span>${esc(it.teks)}</span>
-      </label>
-      <button class="memo-del" type="button" data-memo-item-del aria-label="Padam item ${esc(it.teks)}" title="Padam item">
-        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
-    </div>
-    <small class="memo-stamp">${esc(cap)}</small>
+    <label class="memo-check">
+      <input type="checkbox" data-memo-check ${selesai ? 'checked' : ''}>
+      <span class="memo-teks">${esc(it.teks)}</span>
+      <small class="memo-stamp"${masa ? ` title="${esc(formatCap(masa))}"` : ''}>${esc(cap)}</small>
+    </label>
+    <button class="memo-x" type="button" data-memo-item-del aria-label="Padam item ${esc(it.teks)}" title="Padam item">${IKON.buang}</button>
   </li>`;
 };
 
@@ -43,6 +61,7 @@ export async function memo(el, { store, ent }) {
   const label = ent?.memo?.label || 'Memo';
   const kosong = ent?.memo?.empty || 'Tiada memo. Tekan Tambah memo untuk mula.';
   let itemById = new Map();
+  let bukaTambah = new Set();
   let fokus = '';
   let fokusSemak = '';
 
@@ -64,13 +83,19 @@ export async function memo(el, { store, ent }) {
       peta.get(it.memoId).push(it);
     }
     for (const senarai of peta.values()) {
-      senarai.sort((a, b) => String(a.dicipta || '').localeCompare(String(b.dicipta || '')));
+      // Gaya Keep: item yang sudah ditanda turun ke bawah, susunan lain kekal.
+      senarai.sort((a, b) => {
+        const sa = selesaiItem(a) ? 1 : 0;
+        const sb = selesaiItem(b) ? 1 : 0;
+        if (sa !== sb) return sa - sb;
+        return String(a.dicipta || '').localeCompare(String(b.dicipta || ''));
+      });
     }
 
     const hari = hariIniIso();
     const selesaiMemo = m => {
       const senarai = peta.get(m.id) || [];
-      return senarai.length > 0 && senarai.every(i => i.selesai === true || i.selesai === 'ya');
+      return senarai.length > 0 && senarai.every(selesaiItem);
     };
     memos.sort((a, b) => {
       const sa = selesaiMemo(a) ? 1 : 0, sb = selesaiMemo(b) ? 1 : 0;
@@ -82,48 +107,43 @@ export async function memo(el, { store, ent }) {
     const kad = m => {
       const senarai = peta.get(m.id) || [];
       const selesai = selesaiMemo(m);
-      const bil = senarai.filter(i => i.selesai === true || i.selesai === 'ya').length;
+      const bil = senarai.filter(selesaiItem).length;
       const lewat = Boolean(m.tarikh) && m.tarikh < hari && !selesai;
+      const buka = bukaTambah.has(m.id);
+      const tajuk = m.tajuk || 'Tanpa tajuk';
       return `<article class="memo${selesai ? ' done' : ''}" data-memo-id="${esc(m.id)}">
         <div class="memo-top">
-          <div class="memo-title">
-            <h3>${esc(m.tajuk || 'Tanpa tajuk')}</h3>
-            <p class="memo-meta">Dicipta ${esc(formatCap(m.dicipta))}${m.tarikh ? ` · Sasaran ${esc(labelTarikh(m.tarikh))}` : ''}</p>
-          </div>
-          <div class="memo-badges">
-            ${selesai ? '<span class="badge ok">Selesai</span>' : (lewat ? '<span class="badge danger">Lewat</span>' : '')}
-            ${senarai.length ? `<span class="badge">${bil}/${senarai.length}</span>` : ''}
+          <h3>${esc(tajuk)}</h3>
+          <div class="memo-tools">
+            <button class="memo-tool" type="button" data-memo-edit aria-label="Ubah memo ${esc(tajuk)}" title="Ubah memo">${IKON.ubah}</button>
+            <button class="memo-tool" type="button" data-memo-del aria-label="Padam memo ${esc(tajuk)}" title="Padam memo">${IKON.padam}</button>
           </div>
         </div>
+        <p class="memo-meta"><span${m.dicipta ? ` title="${esc(formatCap(m.dicipta))}"` : ''}>Dicipta ${esc(capRingkas(m.dicipta))}</span>${m.tarikh ? ` · Sasaran ${esc(labelTarikh(m.tarikh))}` : ''}${senarai.length ? ` · <span class="memo-kemajuan${selesai ? ' ok' : ''}">${bil}/${senarai.length} selesai</span>` : ''}${lewat ? ' · <span class="memo-lewat">Lewat</span>' : ''}</p>
         ${m.butiran ? `<p class="memo-note">${esc(m.butiran)}</p>` : ''}
-        <ul class="memo-items">
-          ${senarai.length ? senarai.map(itemHtml).join('') : '<li class="memo-kosong">Belum ada item semakan.</li>'}
-        </ul>
-        <form class="memo-additem" data-memo-item-form>
-          <label class="sr-only" for="item-${esc(m.id)}">Item semakan baharu</label>
-          <input id="item-${esc(m.id)}" name="teks" maxlength="200" placeholder="Tambah item semakan…" required autocomplete="off">
-          <button class="btn sm" type="submit">Tambah</button>
-        </form>
-        <div class="memo-act">
-          <button class="btn ghost sm" type="button" data-memo-edit>Ubah</button>
-          <button class="btn danger sm" type="button" data-memo-del>Padam</button>
-        </div>
+        ${senarai.length ? `<ul class="memo-items">${senarai.map(itemHtml).join('')}</ul>` : ''}
+        ${buka
+          ? `<form class="memo-additem" data-memo-item-form>
+              <label class="sr-only" for="item-${esc(m.id)}">Item semakan baharu</label>
+              <input id="item-${esc(m.id)}" name="teks" maxlength="200" placeholder="Tambah item…" required autocomplete="off" enterkeyhint="done">
+              <button class="memo-addgo" type="submit" aria-label="Simpan item semakan" title="Tambah item">${IKON.tambah}</button>
+            </form>`
+          : `<button class="memo-addtrigger" type="button" data-memo-item-open>${IKON.tambah}<span>Tambah item</span></button>`}
       </article>`;
     };
 
     el.innerHTML = `<div class="memo-head">
-      <div><p class="eyebrow">Catatan peribadi</p><h2>${esc(label)}</h2></div>
-      <div class="memo-head-act">
-        <span class="badge" data-memo-jumlah>${memos.length} memo</span>
-        <button class="btn sm" type="button" data-memo-add>Tambah memo</button>
-      </div>
+      <h2>${esc(label)}</h2>
+      <button class="btn sm" type="button" data-memo-add>Tambah memo</button>
     </div>
-    <p class="hint">Senarai semak dengan cap masa. Semua catatan disimpan pada peranti ini.</p>
+    <p class="hint">Ketik kotak untuk tanda selesai. Memo disimpan pada peranti ini.</p>
     ${memos.length ? `<div class="memo-set">${memos.map(kad).join('')}</div>` : `<p class="empty">${esc(kosong)}</p>`}`;
 
     if (fokus) {
       const artikel = [...el.querySelectorAll('[data-memo-id]')].find(a => a.dataset.memoId === fokus);
-      artikel?.querySelector('input[name="teks"]')?.focus();
+      const input = artikel?.querySelector('[data-memo-item-form] input[name="teks"]');
+      if (input) input.focus();
+      else artikel?.querySelector('[data-memo-item-open]')?.focus({ preventScroll: true });
       fokus = '';
     }
     if (fokusSemak) {
@@ -158,6 +178,13 @@ export async function memo(el, { store, ent }) {
     if (!artikel) return;
     const id = artikel.dataset.memoId;
 
+    if (btn.matches('[data-memo-item-open]')) {
+      bukaTambah.add(id);
+      fokus = id;
+      await render();
+      return;
+    }
+
     if (btn.matches('[data-memo-edit]')) {
       const semua = await store.all('memo');
       const rec = semua.find(m => m.id === id);
@@ -183,6 +210,7 @@ export async function memo(el, { store, ent }) {
       const semuaItem = await store.all('memoItem');
       for (const it of semuaItem.filter(x => x.memoId === id)) await store.del('memoItem', it.id);
       await store.del('memo', id);
+      bukaTambah.delete(id);
       await render();
       return;
     }
@@ -193,7 +221,7 @@ export async function memo(el, { store, ent }) {
       const it = itemById.get(li.dataset.memoItemId);
       if (!it || !confirm('Padam item semakan ini?')) return;
       await store.del('memoItem', it.id);
-      fokus = artikel.dataset.memoId;
+      fokus = id;
       await render();
     }
   });
@@ -221,14 +249,16 @@ export async function memo(el, { store, ent }) {
     const input = form.elements.teks;
     const teks = String(input?.value || '').trim();
     if (!artikel || !teks) return;
+    const id = artikel.dataset.memoId;
     await store.put('memoItem', {
-      memoId: artikel.dataset.memoId,
+      memoId: id,
       teks,
       selesai: false,
       dicipta: new Date().toISOString(),
       selesaiPada: ''
     });
-    fokus = artikel.dataset.memoId;
+    bukaTambah.add(id);
+    fokus = id;
     await render();
   });
 

@@ -14,6 +14,8 @@ const angka = (v, lalai = 0) => {
   return Number.isFinite(n) && n >= 0 ? n : lalai;
 };
 
+const had = (v, min, max) => Math.max(min, Math.min(max, Math.floor(Number(v) || 0)));
+
 function bacaSimpanan() {
   try {
     const s = JSON.parse(localStorage.getItem(KUNCI) || '{}');
@@ -80,19 +82,18 @@ export async function alatMasa(el) {
   }
 
   const tempohSaat = Math.round(cd.tempoh / 1000);
-  const initMinit = Math.floor(tempohSaat / 60);
+  const initJam = Math.floor(tempohSaat / 3600);
+  const initMinit = Math.floor(tempohSaat / 60) % 60;
   const initSaat = tempohSaat % 60;
 
   el.innerHTML = `<div class="masa-head">
     <div><p class="eyebrow">Alat bantu</p><h2>Alat masa</h2></div>
-    <span class="badge" data-masa-status>Bersedia</span>
   </div>
-  <p class="hint">Jam randik dan kira detik berjalan walaupun anda bertukar halaman.</p>
   <div class="alat-grid">
     <section class="alat-panel" aria-labelledby="tajuk-jam-randik">
       <h3 id="tajuk-jam-randik">Jam randik</h3>
       <p class="masa-display" data-sw-display>00:00:00</p>
-      <div class="row masa-act">
+      <div class="masa-act">
         <button class="btn" type="button" data-sw-toggle>Mula</button>
         <button class="btn ghost" type="button" data-sw-reset>Set semula</button>
       </div>
@@ -107,15 +108,16 @@ export async function alatMasa(el) {
         <button class="btn ghost sm" type="button" data-cd-preset="25">25 min</button>
       </div>
       <form class="masa-set" data-cd-form>
-        <label>Minit<input name="minit" type="number" min="0" max="1440" inputmode="numeric" value="${initMinit}"></label>
+        <label>Jam<input name="jam" type="number" min="0" max="99" inputmode="numeric" value="${initJam}"></label>
+        <label>Minit<input name="minit" type="number" min="0" max="59" inputmode="numeric" value="${initMinit}"></label>
         <label>Saat<input name="saat" type="number" min="0" max="59" inputmode="numeric" value="${initSaat}"></label>
         <button class="btn ghost sm" type="submit">Set</button>
       </form>
-      <div class="row masa-act">
+      <div class="masa-act">
         <button class="btn" type="button" data-cd-toggle>Mula</button>
         <button class="btn ghost" type="button" data-cd-reset>Set semula</button>
       </div>
-      <p class="hint" data-cd-status role="status">${cd.selesai ? 'Kira detik selesai.' : (cd.jalan ? 'Kira detik berjalan.' : 'Tempoh sedia.')}</p>
+      <p class="masa-status" data-cd-status role="status">${cd.selesai ? 'Kira detik selesai.' : (cd.jalan ? 'Kira detik berjalan.' : 'Tempoh sedia.')}</p>
     </section>
   </div>`;
 
@@ -124,19 +126,13 @@ export async function alatMasa(el) {
   const btnSw = el.querySelector('[data-sw-toggle]');
   const btnCd = el.querySelector('[data-cd-toggle]');
   const formCd = el.querySelector('[data-cd-form]');
+  const inputJam = formCd.elements.jam;
   const inputMinit = formCd.elements.minit;
   const inputSaat = formCd.elements.saat;
   const teksStatus = el.querySelector('[data-cd-status]');
-  const badge = el.querySelector('[data-masa-status]');
 
   const simpan = () => {
     try { localStorage.setItem(KUNCI, JSON.stringify({ sw, cd })); } catch { /* storan disekat */ }
-  };
-
-  const kemasBadge = () => {
-    const aktif = sw.jalan || cd.jalan;
-    badge.textContent = aktif ? 'Berjalan' : (cd.selesai ? 'Selesai' : 'Bersedia');
-    badge.classList.toggle('ok', !aktif && cd.selesai);
   };
 
   const lukis = () => {
@@ -149,7 +145,6 @@ export async function alatMasa(el) {
     elCd.textContent = format(msCd);
     elCd.classList.toggle('selesai', cd.selesai);
     btnCd.textContent = cd.jalan ? 'Jeda' : (cd.selesai ? 'Mula semula' : 'Mula');
-    kemasBadge();
   };
 
   btnSw.addEventListener('click', () => {
@@ -172,16 +167,22 @@ export async function alatMasa(el) {
     lukis();
   });
 
+  const setInput = (jam, minit, saat) => {
+    inputJam.value = jam;
+    inputMinit.value = minit;
+    inputSaat.value = saat;
+  };
+
   const setTempoh = () => {
-    const m = Math.max(0, Math.min(1440, Math.floor(Number(inputMinit.value) || 0)));
-    const s = Math.max(0, Math.min(59, Math.floor(Number(inputSaat.value) || 0)));
-    const total = (m * 60 + s) * 1000;
+    const jam = had(inputJam.value, 0, 99);
+    const minit = had(inputMinit.value, 0, 59);
+    const saat = had(inputSaat.value, 0, 59);
+    const total = (jam * 3600 + minit * 60 + saat) * 1000;
     if (total < 1000) {
       teksStatus.textContent = 'Tetapkan sekurang-kurangnya 1 saat.';
       return;
     }
-    inputMinit.value = m;
-    inputSaat.value = s;
+    setInput(jam, minit, saat);
     cd = { jalan: false, tamat: 0, baki: total, tempoh: total, selesai: false };
     simpan();
     lukis();
@@ -195,8 +196,8 @@ export async function alatMasa(el) {
 
   el.querySelectorAll('[data-cd-preset]').forEach(b => {
     b.addEventListener('click', () => {
-      inputMinit.value = b.dataset.cdPreset;
-      inputSaat.value = '0';
+      const minit = had(b.dataset.cdPreset, 1, 1440);
+      setInput(Math.floor(minit / 60), minit % 60, 0);
       setTempoh();
     });
   });

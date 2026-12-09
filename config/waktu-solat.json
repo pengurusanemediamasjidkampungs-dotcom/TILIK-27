@@ -1,0 +1,4415 @@
+{
+  "tajuk": "Waktu solat",
+  "lokasi": "Klang, Kuala Langat",
+  "zon": "3",
+  "negeri": "Selangor",
+  "tahun": 2027,
+  "sumberFail": "api static waktu solat 2027/sgr03_2027_data.json",
+  "sumber": "Takwim Waktu Solat Negeri Selangor 2027/1448-1449H, Jabatan Mufti Negeri Selangor (Daerah Kuala Langat)",
+  "sumberPendek": "Takwim Waktu Solat Selangor 2027",
+  "nota": "Tarikh 1 Ramadhan, 1 Syawal dan 10 Zulhijjah tertakluk kepada pengisytiharan Penyimpan Mohor Besar Raja-Raja. Isyraq = Syuruq+16 min, Dhuha = Syuruq+25 min, sepertiga malam terakhir = Isya + (Subuh esok - Isya) x 2/3.",
+  "waktu": [
+    {
+      "key": "subuh",
+      "label": "Subuh"
+    },
+    {
+      "key": "zohor",
+      "label": "Zohor"
+    },
+    {
+      "key": "asar",
+      "label": "Asar"
+    },
+    {
+      "key": "maghrib",
+      "label": "Maghrib"
+    },
+    {
+      "key": "isya",
+      "label": "Isya"
+    }
+  ],
+  "hari": [
+    {
+      "tarikh": "2027-01-01",
+      "hari": "Jumaat",
+      "hijri": "22 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:04",
+        "zohor": "13:20",
+        "asar": "16:43",
+        "maghrib": "19:18",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-01-02",
+      "hari": "Sabtu",
+      "hijri": "23 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:05",
+        "zohor": "13:20",
+        "asar": "16:43",
+        "maghrib": "19:18",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-01-03",
+      "hari": "Ahad",
+      "hijri": "24 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:05",
+        "zohor": "13:21",
+        "asar": "16:44",
+        "maghrib": "19:18",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-01-04",
+      "hari": "Isnin",
+      "hijri": "25 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:06",
+        "zohor": "13:21",
+        "asar": "16:44",
+        "maghrib": "19:19",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-01-05",
+      "hari": "Selasa",
+      "hijri": "26 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:06",
+        "zohor": "13:22",
+        "asar": "16:45",
+        "maghrib": "19:19",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-01-06",
+      "hari": "Rabu",
+      "hijri": "27 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:07",
+        "zohor": "13:22",
+        "asar": "16:45",
+        "maghrib": "19:20",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-01-07",
+      "hari": "Khamis",
+      "hijri": "28 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:07",
+        "zohor": "13:22",
+        "asar": "16:45",
+        "maghrib": "19:20",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-01-08",
+      "hari": "Jumaat",
+      "hijri": "29 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:08",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:21",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-01-09",
+      "hari": "Sabtu",
+      "hijri": "30 Rajab 1448H",
+      "waktu": {
+        "subuh": "06:08",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:21",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-01-10",
+      "hari": "Ahad",
+      "hijri": "1 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:08",
+        "zohor": "13:24",
+        "asar": "16:47",
+        "maghrib": "19:22",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-01-11",
+      "hari": "Isnin",
+      "hijri": "2 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:09",
+        "zohor": "13:24",
+        "asar": "16:47",
+        "maghrib": "19:22",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-01-12",
+      "hari": "Selasa",
+      "hijri": "3 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:09",
+        "zohor": "13:25",
+        "asar": "16:47",
+        "maghrib": "19:23",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-01-13",
+      "hari": "Rabu",
+      "hijri": "4 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:10",
+        "zohor": "13:25",
+        "asar": "16:48",
+        "maghrib": "19:23",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-01-14",
+      "hari": "Khamis",
+      "hijri": "5 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:10",
+        "zohor": "13:25",
+        "asar": "16:48",
+        "maghrib": "19:23",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-01-15",
+      "hari": "Jumaat",
+      "hijri": "6 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:11",
+        "zohor": "13:26",
+        "asar": "16:48",
+        "maghrib": "19:24",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-01-16",
+      "hari": "Sabtu",
+      "hijri": "7 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:11",
+        "zohor": "13:26",
+        "asar": "16:49",
+        "maghrib": "19:24",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-01-17",
+      "hari": "Ahad",
+      "hijri": "8 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:11",
+        "zohor": "13:26",
+        "asar": "16:49",
+        "maghrib": "19:25",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-01-18",
+      "hari": "Isnin",
+      "hijri": "9 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:12",
+        "zohor": "13:27",
+        "asar": "16:49",
+        "maghrib": "19:25",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-01-19",
+      "hari": "Selasa",
+      "hijri": "10 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:12",
+        "zohor": "13:27",
+        "asar": "16:50",
+        "maghrib": "19:25",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-01-20",
+      "hari": "Rabu",
+      "hijri": "11 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:13",
+        "zohor": "13:27",
+        "asar": "16:50",
+        "maghrib": "19:26",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-01-21",
+      "hari": "Khamis",
+      "hijri": "12 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:13",
+        "zohor": "13:28",
+        "asar": "16:50",
+        "maghrib": "19:26",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-01-22",
+      "hari": "Jumaat",
+      "hijri": "13 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:13",
+        "zohor": "13:28",
+        "asar": "16:50",
+        "maghrib": "19:26",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-01-23",
+      "hari": "Sabtu",
+      "hijri": "14 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:14",
+        "zohor": "13:28",
+        "asar": "16:50",
+        "maghrib": "19:27",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-01-24",
+      "hari": "Ahad",
+      "hijri": "15 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:14",
+        "zohor": "13:28",
+        "asar": "16:51",
+        "maghrib": "19:27",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-01-25",
+      "hari": "Isnin",
+      "hijri": "16 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:14",
+        "zohor": "13:29",
+        "asar": "16:51",
+        "maghrib": "19:27",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-01-26",
+      "hari": "Selasa",
+      "hijri": "17 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:29",
+        "asar": "16:51",
+        "maghrib": "19:27",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-01-27",
+      "hari": "Rabu",
+      "hijri": "18 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:29",
+        "asar": "16:51",
+        "maghrib": "19:28",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-01-28",
+      "hari": "Khamis",
+      "hijri": "19 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:29",
+        "asar": "16:51",
+        "maghrib": "19:28",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-01-29",
+      "hari": "Jumaat",
+      "hijri": "20 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:29",
+        "asar": "16:51",
+        "maghrib": "19:28",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-01-30",
+      "hari": "Sabtu",
+      "hijri": "21 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:28",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-01-31",
+      "hari": "Ahad",
+      "hijri": "22 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-01",
+      "hari": "Isnin",
+      "hijri": "23 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-02",
+      "hari": "Selasa",
+      "hijri": "24 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-03",
+      "hari": "Rabu",
+      "hijri": "25 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-04",
+      "hari": "Khamis",
+      "hijri": "26 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-05",
+      "hari": "Jumaat",
+      "hijri": "27 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-06",
+      "hari": "Sabtu",
+      "hijri": "28 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-07",
+      "hari": "Ahad",
+      "hijri": "29 Sya'ban 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:51",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-08",
+      "hari": "Isnin",
+      "hijri": "1 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:51",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-09",
+      "hari": "Selasa",
+      "hijri": "2 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:51",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-10",
+      "hari": "Rabu",
+      "hijri": "3 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:50",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-11",
+      "hari": "Khamis",
+      "hijri": "4 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:50",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-12",
+      "hari": "Jumaat",
+      "hijri": "5 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:50",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-13",
+      "hari": "Sabtu",
+      "hijri": "6 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:50",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-14",
+      "hari": "Ahad",
+      "hijri": "7 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:50",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-15",
+      "hari": "Isnin",
+      "hijri": "8 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:31",
+        "asar": "16:49",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-16",
+      "hari": "Selasa",
+      "hijri": "9 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:49",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-17",
+      "hari": "Rabu",
+      "hijri": "10 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:49",
+        "maghrib": "19:30",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-02-18",
+      "hari": "Khamis",
+      "hijri": "11 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:48",
+        "maghrib": "19:30",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-02-19",
+      "hari": "Jumaat",
+      "hijri": "12 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:48",
+        "maghrib": "19:30",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-02-20",
+      "hari": "Sabtu",
+      "hijri": "13 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:48",
+        "maghrib": "19:30",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-02-21",
+      "hari": "Ahad",
+      "hijri": "14 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:47",
+        "maghrib": "19:30",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-02-22",
+      "hari": "Isnin",
+      "hijri": "15 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:47",
+        "maghrib": "19:30",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-02-23",
+      "hari": "Selasa",
+      "hijri": "16 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:46",
+        "maghrib": "19:30",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-02-24",
+      "hari": "Rabu",
+      "hijri": "17 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:17",
+        "zohor": "13:30",
+        "asar": "16:46",
+        "maghrib": "19:30",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-02-25",
+      "hari": "Khamis",
+      "hijri": "18 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:29",
+        "asar": "16:45",
+        "maghrib": "19:30",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-02-26",
+      "hari": "Jumaat",
+      "hijri": "19 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:29",
+        "asar": "16:45",
+        "maghrib": "19:30",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-02-27",
+      "hari": "Sabtu",
+      "hijri": "20 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:29",
+        "asar": "16:44",
+        "maghrib": "19:30",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-02-28",
+      "hari": "Ahad",
+      "hijri": "21 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:29",
+        "asar": "16:44",
+        "maghrib": "19:30",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-03-01",
+      "hari": "Isnin",
+      "hijri": "22 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:16",
+        "zohor": "13:29",
+        "asar": "16:43",
+        "maghrib": "19:30",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-03-02",
+      "hari": "Selasa",
+      "hijri": "23 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:29",
+        "asar": "16:43",
+        "maghrib": "19:29",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-03-03",
+      "hari": "Rabu",
+      "hijri": "24 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:28",
+        "asar": "16:42",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-03-04",
+      "hari": "Khamis",
+      "hijri": "25 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:28",
+        "asar": "16:41",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-03-05",
+      "hari": "Jumaat",
+      "hijri": "26 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:28",
+        "asar": "16:41",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-03-06",
+      "hari": "Sabtu",
+      "hijri": "27 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:15",
+        "zohor": "13:28",
+        "asar": "16:40",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-03-07",
+      "hari": "Ahad",
+      "hijri": "28 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:14",
+        "zohor": "13:28",
+        "asar": "16:39",
+        "maghrib": "19:29",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-03-08",
+      "hari": "Isnin",
+      "hijri": "29 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:14",
+        "zohor": "13:27",
+        "asar": "16:39",
+        "maghrib": "19:29",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-03-09",
+      "hari": "Selasa",
+      "hijri": "30 Ramadhan 1448H",
+      "waktu": {
+        "subuh": "06:14",
+        "zohor": "13:27",
+        "asar": "16:38",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-03-10",
+      "hari": "Rabu",
+      "hijri": "1 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:13",
+        "zohor": "13:27",
+        "asar": "16:37",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-03-11",
+      "hari": "Khamis",
+      "hijri": "2 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:13",
+        "zohor": "13:27",
+        "asar": "16:36",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-03-12",
+      "hari": "Jumaat",
+      "hijri": "3 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:13",
+        "zohor": "13:26",
+        "asar": "16:36",
+        "maghrib": "19:28",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-03-13",
+      "hari": "Sabtu",
+      "hijri": "4 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:12",
+        "zohor": "13:26",
+        "asar": "16:35",
+        "maghrib": "19:28",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-03-14",
+      "hari": "Ahad",
+      "hijri": "5 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:12",
+        "zohor": "13:26",
+        "asar": "16:34",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-03-15",
+      "hari": "Isnin",
+      "hijri": "6 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:12",
+        "zohor": "13:25",
+        "asar": "16:33",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-03-16",
+      "hari": "Selasa",
+      "hijri": "7 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:11",
+        "zohor": "13:25",
+        "asar": "16:32",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-03-17",
+      "hari": "Rabu",
+      "hijri": "8 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:11",
+        "zohor": "13:25",
+        "asar": "16:31",
+        "maghrib": "19:27",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-03-18",
+      "hari": "Khamis",
+      "hijri": "9 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:11",
+        "zohor": "13:25",
+        "asar": "16:30",
+        "maghrib": "19:27",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-03-19",
+      "hari": "Jumaat",
+      "hijri": "10 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:10",
+        "zohor": "13:24",
+        "asar": "16:30",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-03-20",
+      "hari": "Sabtu",
+      "hijri": "11 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:10",
+        "zohor": "13:24",
+        "asar": "16:29",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-03-21",
+      "hari": "Ahad",
+      "hijri": "12 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:10",
+        "zohor": "13:24",
+        "asar": "16:28",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-03-22",
+      "hari": "Isnin",
+      "hijri": "13 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:09",
+        "zohor": "13:23",
+        "asar": "16:27",
+        "maghrib": "19:26",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-03-23",
+      "hari": "Selasa",
+      "hijri": "14 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:09",
+        "zohor": "13:23",
+        "asar": "16:26",
+        "maghrib": "19:26",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-03-24",
+      "hari": "Rabu",
+      "hijri": "15 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:08",
+        "zohor": "13:23",
+        "asar": "16:25",
+        "maghrib": "19:25",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-03-25",
+      "hari": "Khamis",
+      "hijri": "16 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:08",
+        "zohor": "13:23",
+        "asar": "16:24",
+        "maghrib": "19:25",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-03-26",
+      "hari": "Jumaat",
+      "hijri": "17 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:08",
+        "zohor": "13:22",
+        "asar": "16:23",
+        "maghrib": "19:25",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-03-27",
+      "hari": "Sabtu",
+      "hijri": "18 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:07",
+        "zohor": "13:22",
+        "asar": "16:22",
+        "maghrib": "19:25",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-03-28",
+      "hari": "Ahad",
+      "hijri": "19 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:07",
+        "zohor": "13:22",
+        "asar": "16:21",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-03-29",
+      "hari": "Isnin",
+      "hijri": "20 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:06",
+        "zohor": "13:21",
+        "asar": "16:21",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-03-30",
+      "hari": "Selasa",
+      "hijri": "21 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:06",
+        "zohor": "13:21",
+        "asar": "16:22",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-03-31",
+      "hari": "Rabu",
+      "hijri": "22 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:06",
+        "zohor": "13:21",
+        "asar": "16:22",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-04-01",
+      "hari": "Khamis",
+      "hijri": "23 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:05",
+        "zohor": "13:20",
+        "asar": "16:23",
+        "maghrib": "19:24",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-04-02",
+      "hari": "Jumaat",
+      "hijri": "24 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:05",
+        "zohor": "13:20",
+        "asar": "16:23",
+        "maghrib": "19:23",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-04-03",
+      "hari": "Sabtu",
+      "hijri": "25 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:04",
+        "zohor": "13:20",
+        "asar": "16:24",
+        "maghrib": "19:23",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-04-04",
+      "hari": "Ahad",
+      "hijri": "26 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:04",
+        "zohor": "13:20",
+        "asar": "16:24",
+        "maghrib": "19:23",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-04-05",
+      "hari": "Isnin",
+      "hijri": "27 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:04",
+        "zohor": "13:19",
+        "asar": "16:24",
+        "maghrib": "19:23",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-04-06",
+      "hari": "Selasa",
+      "hijri": "28 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:03",
+        "zohor": "13:19",
+        "asar": "16:25",
+        "maghrib": "19:22",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-04-07",
+      "hari": "Rabu",
+      "hijri": "29 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:03",
+        "zohor": "13:19",
+        "asar": "16:25",
+        "maghrib": "19:22",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-04-08",
+      "hari": "Khamis",
+      "hijri": "30 Syawal 1448H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:18",
+        "asar": "16:26",
+        "maghrib": "19:22",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-09",
+      "hari": "Jumaat",
+      "hijri": "1 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:18",
+        "asar": "16:26",
+        "maghrib": "19:22",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-10",
+      "hari": "Sabtu",
+      "hijri": "2 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:18",
+        "asar": "16:26",
+        "maghrib": "19:22",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-11",
+      "hari": "Ahad",
+      "hijri": "3 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:18",
+        "asar": "16:27",
+        "maghrib": "19:21",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-12",
+      "hari": "Isnin",
+      "hijri": "4 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:17",
+        "asar": "16:27",
+        "maghrib": "19:21",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-13",
+      "hari": "Selasa",
+      "hijri": "5 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:17",
+        "asar": "16:27",
+        "maghrib": "19:21",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-14",
+      "hari": "Rabu",
+      "hijri": "6 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:17",
+        "asar": "16:28",
+        "maghrib": "19:21",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-15",
+      "hari": "Khamis",
+      "hijri": "7 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:17",
+        "asar": "16:28",
+        "maghrib": "19:21",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-16",
+      "hari": "Jumaat",
+      "hijri": "8 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:16",
+        "asar": "16:28",
+        "maghrib": "19:21",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-17",
+      "hari": "Sabtu",
+      "hijri": "9 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:16",
+        "asar": "16:28",
+        "maghrib": "19:20",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-04-18",
+      "hari": "Ahad",
+      "hijri": "10 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:16",
+        "asar": "16:29",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-19",
+      "hari": "Isnin",
+      "hijri": "11 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:16",
+        "asar": "16:29",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-20",
+      "hari": "Selasa",
+      "hijri": "12 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:15",
+        "asar": "16:29",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-21",
+      "hari": "Rabu",
+      "hijri": "13 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:15",
+        "asar": "16:29",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-22",
+      "hari": "Khamis",
+      "hijri": "14 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:15",
+        "asar": "16:30",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-23",
+      "hari": "Jumaat",
+      "hijri": "15 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:15",
+        "asar": "16:30",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-24",
+      "hari": "Sabtu",
+      "hijri": "16 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:15",
+        "asar": "16:30",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-25",
+      "hari": "Ahad",
+      "hijri": "17 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:14",
+        "asar": "16:30",
+        "maghrib": "19:19",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-26",
+      "hari": "Isnin",
+      "hijri": "18 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:14",
+        "asar": "16:31",
+        "maghrib": "19:19",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-27",
+      "hari": "Selasa",
+      "hijri": "19 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:14",
+        "asar": "16:31",
+        "maghrib": "19:19",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-28",
+      "hari": "Rabu",
+      "hijri": "20 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:14",
+        "asar": "16:31",
+        "maghrib": "19:19",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-29",
+      "hari": "Khamis",
+      "hijri": "21 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:14",
+        "asar": "16:31",
+        "maghrib": "19:19",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-04-30",
+      "hari": "Jumaat",
+      "hijri": "22 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:14",
+        "asar": "16:31",
+        "maghrib": "19:19",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-05-01",
+      "hari": "Sabtu",
+      "hijri": "23 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:14",
+        "asar": "16:32",
+        "maghrib": "19:19",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-05-02",
+      "hari": "Ahad",
+      "hijri": "24 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:13",
+        "asar": "16:32",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-03",
+      "hari": "Isnin",
+      "hijri": "25 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:13",
+        "asar": "16:32",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-04",
+      "hari": "Selasa",
+      "hijri": "26 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:13",
+        "asar": "16:32",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-05",
+      "hari": "Rabu",
+      "hijri": "27 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:13",
+        "asar": "16:33",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-06",
+      "hari": "Khamis",
+      "hijri": "28 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:13",
+        "asar": "16:33",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-07",
+      "hari": "Jumaat",
+      "hijri": "29 Zulqa'dah 1448H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:13",
+        "asar": "16:33",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-08",
+      "hari": "Sabtu",
+      "hijri": "1 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:13",
+        "asar": "16:33",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-09",
+      "hari": "Ahad",
+      "hijri": "2 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:13",
+        "asar": "16:33",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-10",
+      "hari": "Isnin",
+      "hijri": "3 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:13",
+        "asar": "16:34",
+        "maghrib": "19:19",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-05-11",
+      "hari": "Selasa",
+      "hijri": "4 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:13",
+        "asar": "16:34",
+        "maghrib": "19:19",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-05-12",
+      "hari": "Rabu",
+      "hijri": "5 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:13",
+        "asar": "16:34",
+        "maghrib": "19:19",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-05-13",
+      "hari": "Khamis",
+      "hijri": "6 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:13",
+        "asar": "16:34",
+        "maghrib": "19:19",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-05-14",
+      "hari": "Jumaat",
+      "hijri": "7 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:13",
+        "asar": "16:35",
+        "maghrib": "19:19",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-05-15",
+      "hari": "Sabtu",
+      "hijri": "8 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:13",
+        "asar": "16:35",
+        "maghrib": "19:19",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-05-16",
+      "hari": "Ahad",
+      "hijri": "9 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:13",
+        "asar": "16:35",
+        "maghrib": "19:19",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-05-17",
+      "hari": "Isnin",
+      "hijri": "10 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:13",
+        "asar": "16:35",
+        "maghrib": "19:19",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-05-18",
+      "hari": "Selasa",
+      "hijri": "11 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:13",
+        "asar": "16:35",
+        "maghrib": "19:19",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-05-19",
+      "hari": "Rabu",
+      "hijri": "12 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:13",
+        "asar": "16:36",
+        "maghrib": "19:19",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-05-20",
+      "hari": "Khamis",
+      "hijri": "13 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:13",
+        "asar": "16:36",
+        "maghrib": "19:20",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-05-21",
+      "hari": "Jumaat",
+      "hijri": "14 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:13",
+        "asar": "16:36",
+        "maghrib": "19:20",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-05-22",
+      "hari": "Sabtu",
+      "hijri": "15 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:13",
+        "asar": "16:36",
+        "maghrib": "19:20",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-05-23",
+      "hari": "Ahad",
+      "hijri": "16 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:13",
+        "asar": "16:37",
+        "maghrib": "19:20",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-05-24",
+      "hari": "Isnin",
+      "hijri": "17 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:13",
+        "asar": "16:37",
+        "maghrib": "19:20",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-05-25",
+      "hari": "Selasa",
+      "hijri": "18 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:13",
+        "asar": "16:37",
+        "maghrib": "19:20",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-05-26",
+      "hari": "Rabu",
+      "hijri": "19 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:13",
+        "asar": "16:37",
+        "maghrib": "19:20",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-05-27",
+      "hari": "Khamis",
+      "hijri": "20 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:38",
+        "maghrib": "19:21",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-05-28",
+      "hari": "Jumaat",
+      "hijri": "21 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:38",
+        "maghrib": "19:21",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-05-29",
+      "hari": "Sabtu",
+      "hijri": "22 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:38",
+        "maghrib": "19:21",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-05-30",
+      "hari": "Ahad",
+      "hijri": "23 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:38",
+        "maghrib": "19:21",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-05-31",
+      "hari": "Isnin",
+      "hijri": "24 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:39",
+        "maghrib": "19:21",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-06-01",
+      "hari": "Selasa",
+      "hijri": "25 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:39",
+        "maghrib": "19:21",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-06-02",
+      "hari": "Rabu",
+      "hijri": "26 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:39",
+        "maghrib": "19:22",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-06-03",
+      "hari": "Khamis",
+      "hijri": "27 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:14",
+        "asar": "16:39",
+        "maghrib": "19:22",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-06-04",
+      "hari": "Jumaat",
+      "hijri": "28 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:15",
+        "asar": "16:40",
+        "maghrib": "19:22",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-06-05",
+      "hari": "Sabtu",
+      "hijri": "29 Zulhijjah 1448H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:15",
+        "asar": "16:40",
+        "maghrib": "19:22",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-06-06",
+      "hari": "Ahad",
+      "hijri": "1 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:15",
+        "asar": "16:40",
+        "maghrib": "19:22",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-06-07",
+      "hari": "Isnin",
+      "hijri": "2 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:15",
+        "asar": "16:40",
+        "maghrib": "19:23",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-06-08",
+      "hari": "Selasa",
+      "hijri": "3 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:15",
+        "asar": "16:41",
+        "maghrib": "19:23",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-06-09",
+      "hari": "Rabu",
+      "hijri": "4 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:16",
+        "asar": "16:41",
+        "maghrib": "19:23",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-06-10",
+      "hari": "Khamis",
+      "hijri": "5 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:16",
+        "asar": "16:41",
+        "maghrib": "19:23",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-06-11",
+      "hari": "Jumaat",
+      "hijri": "6 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:16",
+        "asar": "16:41",
+        "maghrib": "19:23",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-06-12",
+      "hari": "Sabtu",
+      "hijri": "7 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:16",
+        "asar": "16:42",
+        "maghrib": "19:24",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-06-13",
+      "hari": "Ahad",
+      "hijri": "8 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:16",
+        "asar": "16:42",
+        "maghrib": "19:24",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-06-14",
+      "hari": "Isnin",
+      "hijri": "9 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:17",
+        "asar": "16:42",
+        "maghrib": "19:24",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-06-15",
+      "hari": "Selasa",
+      "hijri": "10 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:17",
+        "asar": "16:42",
+        "maghrib": "19:24",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-06-16",
+      "hari": "Rabu",
+      "hijri": "11 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:17",
+        "asar": "16:43",
+        "maghrib": "19:25",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-06-17",
+      "hari": "Khamis",
+      "hijri": "12 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:17",
+        "asar": "16:43",
+        "maghrib": "19:25",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-06-18",
+      "hari": "Jumaat",
+      "hijri": "13 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:17",
+        "asar": "16:43",
+        "maghrib": "19:25",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-06-19",
+      "hari": "Sabtu",
+      "hijri": "14 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:18",
+        "asar": "16:43",
+        "maghrib": "19:25",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-06-20",
+      "hari": "Ahad",
+      "hijri": "15 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:18",
+        "asar": "16:44",
+        "maghrib": "19:25",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-06-21",
+      "hari": "Isnin",
+      "hijri": "16 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:18",
+        "asar": "16:44",
+        "maghrib": "19:26",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-06-22",
+      "hari": "Selasa",
+      "hijri": "17 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:18",
+        "asar": "16:44",
+        "maghrib": "19:26",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-06-23",
+      "hari": "Rabu",
+      "hijri": "18 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:19",
+        "asar": "16:44",
+        "maghrib": "19:26",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-06-24",
+      "hari": "Khamis",
+      "hijri": "19 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:19",
+        "asar": "16:44",
+        "maghrib": "19:26",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-06-25",
+      "hari": "Jumaat",
+      "hijri": "20 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:19",
+        "asar": "16:45",
+        "maghrib": "19:27",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-06-26",
+      "hari": "Sabtu",
+      "hijri": "21 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:19",
+        "asar": "16:45",
+        "maghrib": "19:27",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-06-27",
+      "hari": "Ahad",
+      "hijri": "22 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:19",
+        "asar": "16:45",
+        "maghrib": "19:27",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-06-28",
+      "hari": "Isnin",
+      "hijri": "23 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:20",
+        "asar": "16:45",
+        "maghrib": "19:27",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-06-29",
+      "hari": "Selasa",
+      "hijri": "24 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:20",
+        "asar": "16:45",
+        "maghrib": "19:27",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-06-30",
+      "hari": "Rabu",
+      "hijri": "25 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:20",
+        "asar": "16:46",
+        "maghrib": "19:28",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-01",
+      "hari": "Khamis",
+      "hijri": "26 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:20",
+        "asar": "16:46",
+        "maghrib": "19:28",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-02",
+      "hari": "Jumaat",
+      "hijri": "27 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:20",
+        "asar": "16:46",
+        "maghrib": "19:28",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-03",
+      "hari": "Sabtu",
+      "hijri": "28 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:21",
+        "asar": "16:46",
+        "maghrib": "19:28",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-04",
+      "hari": "Ahad",
+      "hijri": "29 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:21",
+        "asar": "16:46",
+        "maghrib": "19:28",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-05",
+      "hari": "Isnin",
+      "hijri": "30 Muharram 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:21",
+        "asar": "16:46",
+        "maghrib": "19:28",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-06",
+      "hari": "Selasa",
+      "hijri": "1 Safar 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:21",
+        "asar": "16:46",
+        "maghrib": "19:28",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-07",
+      "hari": "Rabu",
+      "hijri": "2 Safar 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:21",
+        "asar": "16:46",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-08",
+      "hari": "Khamis",
+      "hijri": "3 Safar 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:21",
+        "asar": "16:46",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-09",
+      "hari": "Jumaat",
+      "hijri": "4 Safar 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-10",
+      "hari": "Sabtu",
+      "hijri": "5 Safar 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-11",
+      "hari": "Ahad",
+      "hijri": "6 Safar 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-12",
+      "hari": "Isnin",
+      "hijri": "7 Safar 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-13",
+      "hari": "Selasa",
+      "hijri": "8 Safar 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-14",
+      "hari": "Rabu",
+      "hijri": "9 Safar 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-15",
+      "hari": "Khamis",
+      "hijri": "10 Safar 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-16",
+      "hari": "Jumaat",
+      "hijri": "11 Safar 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:22",
+        "asar": "16:47",
+        "maghrib": "19:29",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-17",
+      "hari": "Sabtu",
+      "hijri": "12 Safar 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:23",
+        "asar": "16:47",
+        "maghrib": "19:30",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-18",
+      "hari": "Ahad",
+      "hijri": "13 Safar 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:23",
+        "asar": "16:47",
+        "maghrib": "19:30",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-19",
+      "hari": "Isnin",
+      "hijri": "14 Safar 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:23",
+        "asar": "16:47",
+        "maghrib": "19:30",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-20",
+      "hari": "Selasa",
+      "hijri": "15 Safar 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:30",
+        "isya": "20:44"
+      }
+    },
+    {
+      "tarikh": "2027-07-21",
+      "hari": "Rabu",
+      "hijri": "16 Safar 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:30",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-22",
+      "hari": "Khamis",
+      "hijri": "17 Safar 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:30",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-23",
+      "hari": "Jumaat",
+      "hijri": "18 Safar 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:30",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-24",
+      "hari": "Sabtu",
+      "hijri": "19 Safar 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:30",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-25",
+      "hari": "Ahad",
+      "hijri": "20 Safar 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:29",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-26",
+      "hari": "Isnin",
+      "hijri": "21 Safar 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:23",
+        "asar": "16:46",
+        "maghrib": "19:29",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-27",
+      "hari": "Selasa",
+      "hijri": "22 Safar 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:23",
+        "asar": "16:45",
+        "maghrib": "19:29",
+        "isya": "20:43"
+      }
+    },
+    {
+      "tarikh": "2027-07-28",
+      "hari": "Rabu",
+      "hijri": "23 Safar 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:23",
+        "asar": "16:45",
+        "maghrib": "19:29",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-07-29",
+      "hari": "Khamis",
+      "hijri": "24 Safar 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:23",
+        "asar": "16:45",
+        "maghrib": "19:29",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-07-30",
+      "hari": "Jumaat",
+      "hijri": "25 Safar 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:23",
+        "asar": "16:45",
+        "maghrib": "19:29",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-07-31",
+      "hari": "Sabtu",
+      "hijri": "26 Safar 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:23",
+        "asar": "16:44",
+        "maghrib": "19:29",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-08-01",
+      "hari": "Ahad",
+      "hijri": "27 Safar 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:23",
+        "asar": "16:44",
+        "maghrib": "19:29",
+        "isya": "20:42"
+      }
+    },
+    {
+      "tarikh": "2027-08-02",
+      "hari": "Isnin",
+      "hijri": "28 Safar 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:23",
+        "asar": "16:44",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-08-03",
+      "hari": "Selasa",
+      "hijri": "29 Safar 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:23",
+        "asar": "16:44",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-08-04",
+      "hari": "Rabu",
+      "hijri": "1 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:23",
+        "asar": "16:43",
+        "maghrib": "19:29",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-08-05",
+      "hari": "Khamis",
+      "hijri": "2 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:22",
+        "asar": "16:43",
+        "maghrib": "19:28",
+        "isya": "20:41"
+      }
+    },
+    {
+      "tarikh": "2027-08-06",
+      "hari": "Jumaat",
+      "hijri": "3 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:22",
+        "asar": "16:42",
+        "maghrib": "19:28",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-08-07",
+      "hari": "Sabtu",
+      "hijri": "4 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:22",
+        "asar": "16:42",
+        "maghrib": "19:28",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-08-08",
+      "hari": "Ahad",
+      "hijri": "5 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:22",
+        "asar": "16:42",
+        "maghrib": "19:28",
+        "isya": "20:40"
+      }
+    },
+    {
+      "tarikh": "2027-08-09",
+      "hari": "Isnin",
+      "hijri": "6 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:22",
+        "asar": "16:41",
+        "maghrib": "19:28",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-08-10",
+      "hari": "Selasa",
+      "hijri": "7 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:22",
+        "asar": "16:41",
+        "maghrib": "19:27",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-08-11",
+      "hari": "Rabu",
+      "hijri": "8 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:22",
+        "asar": "16:40",
+        "maghrib": "19:27",
+        "isya": "20:39"
+      }
+    },
+    {
+      "tarikh": "2027-08-12",
+      "hari": "Khamis",
+      "hijri": "9 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:22",
+        "asar": "16:40",
+        "maghrib": "19:27",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-08-13",
+      "hari": "Jumaat",
+      "hijri": "10 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:21",
+        "asar": "16:39",
+        "maghrib": "19:27",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-08-14",
+      "hari": "Sabtu",
+      "hijri": "11 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:21",
+        "asar": "16:39",
+        "maghrib": "19:26",
+        "isya": "20:38"
+      }
+    },
+    {
+      "tarikh": "2027-08-15",
+      "hari": "Ahad",
+      "hijri": "12 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:21",
+        "asar": "16:38",
+        "maghrib": "19:26",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-08-16",
+      "hari": "Isnin",
+      "hijri": "13 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:21",
+        "asar": "16:38",
+        "maghrib": "19:26",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-08-17",
+      "hari": "Selasa",
+      "hijri": "14 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:21",
+        "asar": "16:37",
+        "maghrib": "19:26",
+        "isya": "20:37"
+      }
+    },
+    {
+      "tarikh": "2027-08-18",
+      "hari": "Rabu",
+      "hijri": "15 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:20",
+        "asar": "16:36",
+        "maghrib": "19:25",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-08-19",
+      "hari": "Khamis",
+      "hijri": "16 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:20",
+        "asar": "16:36",
+        "maghrib": "19:25",
+        "isya": "20:36"
+      }
+    },
+    {
+      "tarikh": "2027-08-20",
+      "hari": "Jumaat",
+      "hijri": "17 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:20",
+        "asar": "16:35",
+        "maghrib": "19:25",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-08-21",
+      "hari": "Sabtu",
+      "hijri": "18 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:20",
+        "asar": "16:34",
+        "maghrib": "19:24",
+        "isya": "20:35"
+      }
+    },
+    {
+      "tarikh": "2027-08-22",
+      "hari": "Ahad",
+      "hijri": "19 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:19",
+        "asar": "16:34",
+        "maghrib": "19:24",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-08-23",
+      "hari": "Isnin",
+      "hijri": "20 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:19",
+        "asar": "16:33",
+        "maghrib": "19:24",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-08-24",
+      "hari": "Selasa",
+      "hijri": "21 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:19",
+        "asar": "16:32",
+        "maghrib": "19:23",
+        "isya": "20:34"
+      }
+    },
+    {
+      "tarikh": "2027-08-25",
+      "hari": "Rabu",
+      "hijri": "22 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:19",
+        "asar": "16:32",
+        "maghrib": "19:23",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-08-26",
+      "hari": "Khamis",
+      "hijri": "23 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:18",
+        "asar": "16:31",
+        "maghrib": "19:23",
+        "isya": "20:33"
+      }
+    },
+    {
+      "tarikh": "2027-08-27",
+      "hari": "Jumaat",
+      "hijri": "24 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:18",
+        "asar": "16:30",
+        "maghrib": "19:22",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-08-28",
+      "hari": "Sabtu",
+      "hijri": "25 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:18",
+        "asar": "16:29",
+        "maghrib": "19:22",
+        "isya": "20:32"
+      }
+    },
+    {
+      "tarikh": "2027-08-29",
+      "hari": "Ahad",
+      "hijri": "26 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:17",
+        "asar": "16:28",
+        "maghrib": "19:22",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-08-30",
+      "hari": "Isnin",
+      "hijri": "27 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:17",
+        "asar": "16:28",
+        "maghrib": "19:21",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-08-31",
+      "hari": "Selasa",
+      "hijri": "28 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:17",
+        "asar": "16:27",
+        "maghrib": "19:21",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-09-01",
+      "hari": "Rabu",
+      "hijri": "29 Rabi'ul Awwal 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:17",
+        "asar": "16:26",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-09-02",
+      "hari": "Khamis",
+      "hijri": "1 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:16",
+        "asar": "16:25",
+        "maghrib": "19:20",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-09-03",
+      "hari": "Jumaat",
+      "hijri": "2 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:16",
+        "asar": "16:24",
+        "maghrib": "19:20",
+        "isya": "20:29"
+      }
+    },
+    {
+      "tarikh": "2027-09-04",
+      "hari": "Sabtu",
+      "hijri": "3 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:16",
+        "asar": "16:23",
+        "maghrib": "19:19",
+        "isya": "20:29"
+      }
+    },
+    {
+      "tarikh": "2027-09-05",
+      "hari": "Ahad",
+      "hijri": "4 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:15",
+        "asar": "16:22",
+        "maghrib": "19:19",
+        "isya": "20:28"
+      }
+    },
+    {
+      "tarikh": "2027-09-06",
+      "hari": "Isnin",
+      "hijri": "5 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:15",
+        "asar": "16:21",
+        "maghrib": "19:18",
+        "isya": "20:28"
+      }
+    },
+    {
+      "tarikh": "2027-09-07",
+      "hari": "Selasa",
+      "hijri": "6 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:15",
+        "asar": "16:20",
+        "maghrib": "19:18",
+        "isya": "20:27"
+      }
+    },
+    {
+      "tarikh": "2027-09-08",
+      "hari": "Rabu",
+      "hijri": "7 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:14",
+        "asar": "16:19",
+        "maghrib": "19:18",
+        "isya": "20:27"
+      }
+    },
+    {
+      "tarikh": "2027-09-09",
+      "hari": "Khamis",
+      "hijri": "8 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:14",
+        "asar": "16:18",
+        "maghrib": "19:17",
+        "isya": "20:26"
+      }
+    },
+    {
+      "tarikh": "2027-09-10",
+      "hari": "Jumaat",
+      "hijri": "9 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:14",
+        "asar": "16:17",
+        "maghrib": "19:17",
+        "isya": "20:26"
+      }
+    },
+    {
+      "tarikh": "2027-09-11",
+      "hari": "Sabtu",
+      "hijri": "10 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:13",
+        "asar": "16:16",
+        "maghrib": "19:16",
+        "isya": "20:25"
+      }
+    },
+    {
+      "tarikh": "2027-09-12",
+      "hari": "Ahad",
+      "hijri": "11 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:13",
+        "asar": "16:15",
+        "maghrib": "19:16",
+        "isya": "20:25"
+      }
+    },
+    {
+      "tarikh": "2027-09-13",
+      "hari": "Isnin",
+      "hijri": "12 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:13",
+        "asar": "16:14",
+        "maghrib": "19:15",
+        "isya": "20:24"
+      }
+    },
+    {
+      "tarikh": "2027-09-14",
+      "hari": "Selasa",
+      "hijri": "13 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:12",
+        "asar": "16:13",
+        "maghrib": "19:15",
+        "isya": "20:24"
+      }
+    },
+    {
+      "tarikh": "2027-09-15",
+      "hari": "Rabu",
+      "hijri": "14 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:12",
+        "asar": "16:12",
+        "maghrib": "19:15",
+        "isya": "20:23"
+      }
+    },
+    {
+      "tarikh": "2027-09-16",
+      "hari": "Khamis",
+      "hijri": "15 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:11",
+        "asar": "16:11",
+        "maghrib": "19:14",
+        "isya": "20:23"
+      }
+    },
+    {
+      "tarikh": "2027-09-17",
+      "hari": "Jumaat",
+      "hijri": "16 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:11",
+        "asar": "16:11",
+        "maghrib": "19:14",
+        "isya": "20:23"
+      }
+    },
+    {
+      "tarikh": "2027-09-18",
+      "hari": "Sabtu",
+      "hijri": "17 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:11",
+        "asar": "16:12",
+        "maghrib": "19:13",
+        "isya": "20:22"
+      }
+    },
+    {
+      "tarikh": "2027-09-19",
+      "hari": "Ahad",
+      "hijri": "18 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:10",
+        "asar": "16:12",
+        "maghrib": "19:13",
+        "isya": "20:22"
+      }
+    },
+    {
+      "tarikh": "2027-09-20",
+      "hari": "Isnin",
+      "hijri": "19 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:10",
+        "asar": "16:12",
+        "maghrib": "19:12",
+        "isya": "20:21"
+      }
+    },
+    {
+      "tarikh": "2027-09-21",
+      "hari": "Selasa",
+      "hijri": "20 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:10",
+        "asar": "16:13",
+        "maghrib": "19:12",
+        "isya": "20:21"
+      }
+    },
+    {
+      "tarikh": "2027-09-22",
+      "hari": "Rabu",
+      "hijri": "21 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:09",
+        "asar": "16:13",
+        "maghrib": "19:12",
+        "isya": "20:20"
+      }
+    },
+    {
+      "tarikh": "2027-09-23",
+      "hari": "Khamis",
+      "hijri": "22 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:09",
+        "asar": "16:13",
+        "maghrib": "19:11",
+        "isya": "20:20"
+      }
+    },
+    {
+      "tarikh": "2027-09-24",
+      "hari": "Jumaat",
+      "hijri": "23 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:09",
+        "asar": "16:13",
+        "maghrib": "19:11",
+        "isya": "20:19"
+      }
+    },
+    {
+      "tarikh": "2027-09-25",
+      "hari": "Sabtu",
+      "hijri": "24 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:08",
+        "asar": "16:14",
+        "maghrib": "19:10",
+        "isya": "20:19"
+      }
+    },
+    {
+      "tarikh": "2027-09-26",
+      "hari": "Ahad",
+      "hijri": "25 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:08",
+        "asar": "16:14",
+        "maghrib": "19:10",
+        "isya": "20:19"
+      }
+    },
+    {
+      "tarikh": "2027-09-27",
+      "hari": "Isnin",
+      "hijri": "26 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:08",
+        "asar": "16:14",
+        "maghrib": "19:09",
+        "isya": "20:18"
+      }
+    },
+    {
+      "tarikh": "2027-09-28",
+      "hari": "Selasa",
+      "hijri": "27 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:07",
+        "asar": "16:14",
+        "maghrib": "19:09",
+        "isya": "20:18"
+      }
+    },
+    {
+      "tarikh": "2027-09-29",
+      "hari": "Rabu",
+      "hijri": "28 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:07",
+        "asar": "16:15",
+        "maghrib": "19:09",
+        "isya": "20:17"
+      }
+    },
+    {
+      "tarikh": "2027-09-30",
+      "hari": "Khamis",
+      "hijri": "29 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:07",
+        "asar": "16:15",
+        "maghrib": "19:08",
+        "isya": "20:17"
+      }
+    },
+    {
+      "tarikh": "2027-10-01",
+      "hari": "Jumaat",
+      "hijri": "30 Rabi'ul Akhir 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:06",
+        "asar": "16:15",
+        "maghrib": "19:08",
+        "isya": "20:17"
+      }
+    },
+    {
+      "tarikh": "2027-10-02",
+      "hari": "Sabtu",
+      "hijri": "1 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:06",
+        "asar": "16:15",
+        "maghrib": "19:07",
+        "isya": "20:16"
+      }
+    },
+    {
+      "tarikh": "2027-10-03",
+      "hari": "Ahad",
+      "hijri": "2 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:06",
+        "asar": "16:15",
+        "maghrib": "19:07",
+        "isya": "20:16"
+      }
+    },
+    {
+      "tarikh": "2027-10-04",
+      "hari": "Isnin",
+      "hijri": "3 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:05",
+        "asar": "16:16",
+        "maghrib": "19:07",
+        "isya": "20:15"
+      }
+    },
+    {
+      "tarikh": "2027-10-05",
+      "hari": "Selasa",
+      "hijri": "4 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:05",
+        "asar": "16:16",
+        "maghrib": "19:06",
+        "isya": "20:15"
+      }
+    },
+    {
+      "tarikh": "2027-10-06",
+      "hari": "Rabu",
+      "hijri": "5 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:05",
+        "asar": "16:16",
+        "maghrib": "19:06",
+        "isya": "20:15"
+      }
+    },
+    {
+      "tarikh": "2027-10-07",
+      "hari": "Khamis",
+      "hijri": "6 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:04",
+        "asar": "16:16",
+        "maghrib": "19:05",
+        "isya": "20:14"
+      }
+    },
+    {
+      "tarikh": "2027-10-08",
+      "hari": "Jumaat",
+      "hijri": "7 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:04",
+        "asar": "16:16",
+        "maghrib": "19:05",
+        "isya": "20:14"
+      }
+    },
+    {
+      "tarikh": "2027-10-09",
+      "hari": "Sabtu",
+      "hijri": "8 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:04",
+        "asar": "16:16",
+        "maghrib": "19:05",
+        "isya": "20:14"
+      }
+    },
+    {
+      "tarikh": "2027-10-10",
+      "hari": "Ahad",
+      "hijri": "9 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:04",
+        "asar": "16:17",
+        "maghrib": "19:04",
+        "isya": "20:14"
+      }
+    },
+    {
+      "tarikh": "2027-10-11",
+      "hari": "Isnin",
+      "hijri": "10 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:03",
+        "asar": "16:17",
+        "maghrib": "19:04",
+        "isya": "20:13"
+      }
+    },
+    {
+      "tarikh": "2027-10-12",
+      "hari": "Selasa",
+      "hijri": "11 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:03",
+        "asar": "16:17",
+        "maghrib": "19:04",
+        "isya": "20:13"
+      }
+    },
+    {
+      "tarikh": "2027-10-13",
+      "hari": "Rabu",
+      "hijri": "12 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:03",
+        "asar": "16:17",
+        "maghrib": "19:03",
+        "isya": "20:13"
+      }
+    },
+    {
+      "tarikh": "2027-10-14",
+      "hari": "Khamis",
+      "hijri": "13 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:03",
+        "asar": "16:17",
+        "maghrib": "19:03",
+        "isya": "20:13"
+      }
+    },
+    {
+      "tarikh": "2027-10-15",
+      "hari": "Jumaat",
+      "hijri": "14 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:02",
+        "asar": "16:17",
+        "maghrib": "19:03",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-10-16",
+      "hari": "Sabtu",
+      "hijri": "15 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:02",
+        "asar": "16:17",
+        "maghrib": "19:03",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-10-17",
+      "hari": "Ahad",
+      "hijri": "16 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:02",
+        "asar": "16:18",
+        "maghrib": "19:02",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-10-18",
+      "hari": "Isnin",
+      "hijri": "17 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:02",
+        "asar": "16:18",
+        "maghrib": "19:02",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-10-19",
+      "hari": "Selasa",
+      "hijri": "18 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:01",
+        "asar": "16:18",
+        "maghrib": "19:02",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-20",
+      "hari": "Rabu",
+      "hijri": "19 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:01",
+        "asar": "16:18",
+        "maghrib": "19:01",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-21",
+      "hari": "Khamis",
+      "hijri": "20 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:01",
+        "asar": "16:18",
+        "maghrib": "19:01",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-22",
+      "hari": "Jumaat",
+      "hijri": "21 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:01",
+        "asar": "16:18",
+        "maghrib": "19:01",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-23",
+      "hari": "Sabtu",
+      "hijri": "22 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:01",
+        "asar": "16:18",
+        "maghrib": "19:01",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-24",
+      "hari": "Ahad",
+      "hijri": "23 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:19",
+        "maghrib": "19:01",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-25",
+      "hari": "Isnin",
+      "hijri": "24 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:19",
+        "maghrib": "19:00",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-26",
+      "hari": "Selasa",
+      "hijri": "25 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:19",
+        "maghrib": "19:00",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-10-27",
+      "hari": "Rabu",
+      "hijri": "26 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:19",
+        "maghrib": "19:00",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-10-28",
+      "hari": "Khamis",
+      "hijri": "27 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:19",
+        "maghrib": "19:00",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-10-29",
+      "hari": "Jumaat",
+      "hijri": "28 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:19",
+        "maghrib": "19:00",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-10-30",
+      "hari": "Sabtu",
+      "hijri": "29 Jumadal Ula 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:19",
+        "maghrib": "19:00",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-10-31",
+      "hari": "Ahad",
+      "hijri": "1 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:20",
+        "maghrib": "19:00",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-11-01",
+      "hari": "Isnin",
+      "hijri": "2 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:20",
+        "maghrib": "18:59",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-11-02",
+      "hari": "Selasa",
+      "hijri": "3 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:00",
+        "asar": "16:20",
+        "maghrib": "18:59",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-11-03",
+      "hari": "Rabu",
+      "hijri": "4 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:20",
+        "maghrib": "18:59",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-11-04",
+      "hari": "Khamis",
+      "hijri": "5 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:20",
+        "maghrib": "18:59",
+        "isya": "20:10"
+      }
+    },
+    {
+      "tarikh": "2027-11-05",
+      "hari": "Jumaat",
+      "hijri": "6 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:20",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-06",
+      "hari": "Sabtu",
+      "hijri": "7 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:21",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-07",
+      "hari": "Ahad",
+      "hijri": "8 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:21",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-08",
+      "hari": "Isnin",
+      "hijri": "9 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:21",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-09",
+      "hari": "Selasa",
+      "hijri": "10 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:21",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-10",
+      "hari": "Rabu",
+      "hijri": "11 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:21",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-11",
+      "hari": "Khamis",
+      "hijri": "12 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:22",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-12",
+      "hari": "Jumaat",
+      "hijri": "13 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:46",
+        "zohor": "13:00",
+        "asar": "16:22",
+        "maghrib": "18:59",
+        "isya": "20:11"
+      }
+    },
+    {
+      "tarikh": "2027-11-13",
+      "hari": "Sabtu",
+      "hijri": "14 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:22",
+        "maghrib": "18:59",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-11-14",
+      "hari": "Ahad",
+      "hijri": "15 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:22",
+        "maghrib": "18:59",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-11-15",
+      "hari": "Isnin",
+      "hijri": "16 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:23",
+        "maghrib": "19:00",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-11-16",
+      "hari": "Selasa",
+      "hijri": "17 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:23",
+        "maghrib": "19:00",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-11-17",
+      "hari": "Rabu",
+      "hijri": "18 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:23",
+        "maghrib": "19:00",
+        "isya": "20:12"
+      }
+    },
+    {
+      "tarikh": "2027-11-18",
+      "hari": "Khamis",
+      "hijri": "19 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:01",
+        "asar": "16:24",
+        "maghrib": "19:00",
+        "isya": "20:13"
+      }
+    },
+    {
+      "tarikh": "2027-11-19",
+      "hari": "Jumaat",
+      "hijri": "20 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:02",
+        "asar": "16:24",
+        "maghrib": "19:00",
+        "isya": "20:13"
+      }
+    },
+    {
+      "tarikh": "2027-11-20",
+      "hari": "Sabtu",
+      "hijri": "21 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:47",
+        "zohor": "13:02",
+        "asar": "16:24",
+        "maghrib": "19:00",
+        "isya": "20:13"
+      }
+    },
+    {
+      "tarikh": "2027-11-21",
+      "hari": "Ahad",
+      "hijri": "22 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:02",
+        "asar": "16:24",
+        "maghrib": "19:01",
+        "isya": "20:14"
+      }
+    },
+    {
+      "tarikh": "2027-11-22",
+      "hari": "Isnin",
+      "hijri": "23 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:02",
+        "asar": "16:25",
+        "maghrib": "19:01",
+        "isya": "20:14"
+      }
+    },
+    {
+      "tarikh": "2027-11-23",
+      "hari": "Selasa",
+      "hijri": "24 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:03",
+        "asar": "16:25",
+        "maghrib": "19:01",
+        "isya": "20:14"
+      }
+    },
+    {
+      "tarikh": "2027-11-24",
+      "hari": "Rabu",
+      "hijri": "25 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:03",
+        "asar": "16:25",
+        "maghrib": "19:01",
+        "isya": "20:15"
+      }
+    },
+    {
+      "tarikh": "2027-11-25",
+      "hari": "Khamis",
+      "hijri": "26 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:48",
+        "zohor": "13:03",
+        "asar": "16:26",
+        "maghrib": "19:01",
+        "isya": "20:15"
+      }
+    },
+    {
+      "tarikh": "2027-11-26",
+      "hari": "Jumaat",
+      "hijri": "27 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:04",
+        "asar": "16:26",
+        "maghrib": "19:02",
+        "isya": "20:15"
+      }
+    },
+    {
+      "tarikh": "2027-11-27",
+      "hari": "Sabtu",
+      "hijri": "28 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:04",
+        "asar": "16:27",
+        "maghrib": "19:02",
+        "isya": "20:16"
+      }
+    },
+    {
+      "tarikh": "2027-11-28",
+      "hari": "Ahad",
+      "hijri": "29 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:04",
+        "asar": "16:27",
+        "maghrib": "19:02",
+        "isya": "20:16"
+      }
+    },
+    {
+      "tarikh": "2027-11-29",
+      "hari": "Isnin",
+      "hijri": "30 Jumadal Akhirah 1449H",
+      "waktu": {
+        "subuh": "05:49",
+        "zohor": "13:04",
+        "asar": "16:27",
+        "maghrib": "19:03",
+        "isya": "20:16"
+      }
+    },
+    {
+      "tarikh": "2027-11-30",
+      "hari": "Selasa",
+      "hijri": "1 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:05",
+        "asar": "16:28",
+        "maghrib": "19:03",
+        "isya": "20:17"
+      }
+    },
+    {
+      "tarikh": "2027-12-01",
+      "hari": "Rabu",
+      "hijri": "2 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:05",
+        "asar": "16:28",
+        "maghrib": "19:03",
+        "isya": "20:17"
+      }
+    },
+    {
+      "tarikh": "2027-12-02",
+      "hari": "Khamis",
+      "hijri": "3 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:50",
+        "zohor": "13:06",
+        "asar": "16:28",
+        "maghrib": "19:04",
+        "isya": "20:18"
+      }
+    },
+    {
+      "tarikh": "2027-12-03",
+      "hari": "Jumaat",
+      "hijri": "4 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:06",
+        "asar": "16:29",
+        "maghrib": "19:04",
+        "isya": "20:18"
+      }
+    },
+    {
+      "tarikh": "2027-12-04",
+      "hari": "Sabtu",
+      "hijri": "5 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:06",
+        "asar": "16:29",
+        "maghrib": "19:04",
+        "isya": "20:19"
+      }
+    },
+    {
+      "tarikh": "2027-12-05",
+      "hari": "Ahad",
+      "hijri": "6 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:51",
+        "zohor": "13:07",
+        "asar": "16:30",
+        "maghrib": "19:05",
+        "isya": "20:19"
+      }
+    },
+    {
+      "tarikh": "2027-12-06",
+      "hari": "Isnin",
+      "hijri": "7 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:07",
+        "asar": "16:30",
+        "maghrib": "19:05",
+        "isya": "20:20"
+      }
+    },
+    {
+      "tarikh": "2027-12-07",
+      "hari": "Selasa",
+      "hijri": "8 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:52",
+        "zohor": "13:08",
+        "asar": "16:31",
+        "maghrib": "19:05",
+        "isya": "20:20"
+      }
+    },
+    {
+      "tarikh": "2027-12-08",
+      "hari": "Rabu",
+      "hijri": "9 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:08",
+        "asar": "16:31",
+        "maghrib": "19:06",
+        "isya": "20:20"
+      }
+    },
+    {
+      "tarikh": "2027-12-09",
+      "hari": "Khamis",
+      "hijri": "10 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:08",
+        "asar": "16:32",
+        "maghrib": "19:06",
+        "isya": "20:21"
+      }
+    },
+    {
+      "tarikh": "2027-12-10",
+      "hari": "Jumaat",
+      "hijri": "11 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:53",
+        "zohor": "13:09",
+        "asar": "16:32",
+        "maghrib": "19:07",
+        "isya": "20:21"
+      }
+    },
+    {
+      "tarikh": "2027-12-11",
+      "hari": "Sabtu",
+      "hijri": "12 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:09",
+        "asar": "16:33",
+        "maghrib": "19:07",
+        "isya": "20:22"
+      }
+    },
+    {
+      "tarikh": "2027-12-12",
+      "hari": "Ahad",
+      "hijri": "13 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:54",
+        "zohor": "13:10",
+        "asar": "16:33",
+        "maghrib": "19:08",
+        "isya": "20:22"
+      }
+    },
+    {
+      "tarikh": "2027-12-13",
+      "hari": "Isnin",
+      "hijri": "14 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:10",
+        "asar": "16:33",
+        "maghrib": "19:08",
+        "isya": "20:23"
+      }
+    },
+    {
+      "tarikh": "2027-12-14",
+      "hari": "Selasa",
+      "hijri": "15 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:55",
+        "zohor": "13:11",
+        "asar": "16:34",
+        "maghrib": "19:09",
+        "isya": "20:23"
+      }
+    },
+    {
+      "tarikh": "2027-12-15",
+      "hari": "Rabu",
+      "hijri": "16 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:11",
+        "asar": "16:34",
+        "maghrib": "19:09",
+        "isya": "20:24"
+      }
+    },
+    {
+      "tarikh": "2027-12-16",
+      "hari": "Khamis",
+      "hijri": "17 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:12",
+        "asar": "16:35",
+        "maghrib": "19:09",
+        "isya": "20:24"
+      }
+    },
+    {
+      "tarikh": "2027-12-17",
+      "hari": "Jumaat",
+      "hijri": "18 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:56",
+        "zohor": "13:12",
+        "asar": "16:35",
+        "maghrib": "19:10",
+        "isya": "20:25"
+      }
+    },
+    {
+      "tarikh": "2027-12-18",
+      "hari": "Sabtu",
+      "hijri": "19 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:13",
+        "asar": "16:36",
+        "maghrib": "19:10",
+        "isya": "20:25"
+      }
+    },
+    {
+      "tarikh": "2027-12-19",
+      "hari": "Ahad",
+      "hijri": "20 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:57",
+        "zohor": "13:13",
+        "asar": "16:36",
+        "maghrib": "19:11",
+        "isya": "20:26"
+      }
+    },
+    {
+      "tarikh": "2027-12-20",
+      "hari": "Isnin",
+      "hijri": "21 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:14",
+        "asar": "16:37",
+        "maghrib": "19:11",
+        "isya": "20:26"
+      }
+    },
+    {
+      "tarikh": "2027-12-21",
+      "hari": "Selasa",
+      "hijri": "22 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:58",
+        "zohor": "13:14",
+        "asar": "16:37",
+        "maghrib": "19:12",
+        "isya": "20:27"
+      }
+    },
+    {
+      "tarikh": "2027-12-22",
+      "hari": "Rabu",
+      "hijri": "23 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:15",
+        "asar": "16:38",
+        "maghrib": "19:12",
+        "isya": "20:27"
+      }
+    },
+    {
+      "tarikh": "2027-12-23",
+      "hari": "Khamis",
+      "hijri": "24 Rajab 1449H",
+      "waktu": {
+        "subuh": "05:59",
+        "zohor": "13:15",
+        "asar": "16:38",
+        "maghrib": "19:13",
+        "isya": "20:28"
+      }
+    },
+    {
+      "tarikh": "2027-12-24",
+      "hari": "Jumaat",
+      "hijri": "25 Rajab 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:16",
+        "asar": "16:39",
+        "maghrib": "19:13",
+        "isya": "20:28"
+      }
+    },
+    {
+      "tarikh": "2027-12-25",
+      "hari": "Sabtu",
+      "hijri": "26 Rajab 1449H",
+      "waktu": {
+        "subuh": "06:00",
+        "zohor": "13:16",
+        "asar": "16:39",
+        "maghrib": "19:14",
+        "isya": "20:29"
+      }
+    },
+    {
+      "tarikh": "2027-12-26",
+      "hari": "Ahad",
+      "hijri": "27 Rajab 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:17",
+        "asar": "16:40",
+        "maghrib": "19:14",
+        "isya": "20:29"
+      }
+    },
+    {
+      "tarikh": "2027-12-27",
+      "hari": "Isnin",
+      "hijri": "28 Rajab 1449H",
+      "waktu": {
+        "subuh": "06:01",
+        "zohor": "13:17",
+        "asar": "16:40",
+        "maghrib": "19:15",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-12-28",
+      "hari": "Selasa",
+      "hijri": "29 Rajab 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:18",
+        "asar": "16:41",
+        "maghrib": "19:15",
+        "isya": "20:30"
+      }
+    },
+    {
+      "tarikh": "2027-12-29",
+      "hari": "Rabu",
+      "hijri": "1 Sya'ban 1449H",
+      "waktu": {
+        "subuh": "06:02",
+        "zohor": "13:18",
+        "asar": "16:41",
+        "maghrib": "19:16",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-12-30",
+      "hari": "Khamis",
+      "hijri": "2 Sya'ban 1449H",
+      "waktu": {
+        "subuh": "06:03",
+        "zohor": "13:19",
+        "asar": "16:42",
+        "maghrib": "19:16",
+        "isya": "20:31"
+      }
+    },
+    {
+      "tarikh": "2027-12-31",
+      "hari": "Jumaat",
+      "hijri": "3 Sya'ban 1449H",
+      "waktu": {
+        "subuh": "06:03",
+        "zohor": "13:19",
+        "asar": "16:42",
+        "maghrib": "19:17",
+        "isya": "20:32"
+      }
+    }
+  ]
+}

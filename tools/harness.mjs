@@ -9,6 +9,7 @@ import { join } from 'node:path';
 
 const BASE = process.env.TILIK_URL || 'http://127.0.0.1:8080';
 const PORT_DIMINTA = Number(process.env.CDP_PORT || 0);
+const SOLAT = JSON.parse(readFileSync(new URL('../config/waktu-solat.json', import.meta.url), 'utf8'));
 const CALON_CHROME = [
   process.env.CHROME_PATH,
   'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
@@ -138,6 +139,15 @@ try {
 
   lapor('Dashboard dimuat', await tunggu(`!!document.querySelector('[data-memo-add]') && !!document.querySelector('[data-sw-display]')`), '412px');
   lapor('Tiada skrol mendatar', await nilai(`document.documentElement.scrollWidth === innerWidth`));
+  lapor('Kad waktu solat dimuat', await tunggu(`document.querySelectorAll('[data-c="waktu-solat"] .solat-waktu').length === ${SOLAT.waktu.length}`));
+  lapor('Lima waktu daripada config', await nilai(`[...document.querySelectorAll('.solat-waktu span')].map(x => x.textContent).join('|')`) === SOLAT.waktu.map(w => w.label).join('|'));
+  lapor('Tarikh solat dalam julat data', await nilai(`(() => {
+    const i = document.querySelector('[data-solat-tarikh]');
+    const awal = ${JSON.stringify(SOLAT.hari[0].tarikh)};
+    const akhir = ${JSON.stringify(SOLAT.hari[SOLAT.hari.length - 1].tarikh)};
+    return !!i && i.min === awal && i.max === akhir && i.value >= awal && i.value <= akhir;
+  })()`));
+  lapor('Sumber waktu solat dipaparkan', await nilai(`/Takwim Waktu Solat/.test(document.querySelector('.solat-nota')?.textContent || '')`));
   lapor('Jam navbar di tengah', await nilai(`(() => {
     const c = document.querySelector('.appbar-clock');
     if (!c) return false;
@@ -168,7 +178,7 @@ try {
   lapor('ID memo dijana', Boolean(memoId));
   lapor('Cap masa penciptaan dipaparkan', await nilai(`(() => {
     const a = ${kadExpr(tajukAwal)};
-    return !!a && /Dicipta\\s+\\d{2}\\s+\\w+\\s+\\d{4}/.test(a.querySelector('.memo-meta')?.textContent || '');
+    return !!a && /Dicipta\\s+\\d{1,2}\\s+\\w+/.test(a.querySelector('.memo-meta')?.textContent || '');
   })()`));
   lapor('Tarikh sasaran dipaparkan', await nilai(`/Sasaran\\s+\\d{2}\\s+\\w+\\s+\\d{4}/.test((${kadExpr(tajukAwal)})?.querySelector('.memo-meta')?.textContent || '')`));
 
@@ -179,7 +189,14 @@ try {
   await klik('dialog[open] button[value="ok"]');
   lapor('Memo boleh diubah', await tunggu(`${kadExpr(tajukAkhir)} !== undefined`));
 
-  // Senarai semak
+  // Senarai semak gaya Keep
+  lapor('Baris tambah item ringkas', await nilai(`(() => {
+    const a = ${kadExpr(tajukAkhir)};
+    return !!a?.querySelector('[data-memo-item-open]') && !a?.querySelector('[data-memo-item-form]');
+  })()`));
+  await nilai(`(${kadExpr(tajukAkhir)})?.querySelector('[data-memo-item-open]')?.click(); true`);
+  lapor('Borang item dibuka tanpa kotak besar', await tunggu(`!!(${kadExpr(tajukAkhir)})?.querySelector('[data-memo-item-form] input[name="teks"]')`));
+
   await nilai(`(() => {
     const a = ${kadExpr(tajukAkhir)};
     const input = a?.querySelector('[data-memo-item-form] input[name="teks"]');
@@ -189,12 +206,43 @@ try {
     return true;
   })()`);
   lapor('Item semakan ditambah', await tunggu(`/Semak dokumen/.test((${kadExpr(tajukAkhir)})?.querySelector('.memo-items')?.textContent || '')`));
-  lapor('Cap masa item dipaparkan', await nilai(`/Ditambah\\s+\\d{2}\\s+\\w+\\s+\\d{4}/.test((${kadExpr(tajukAkhir)})?.querySelector('.memo-stamp')?.textContent || '')`));
+  lapor('Cap masa item dipaparkan', await nilai(`/Ditambah\\s+\\d{1,2}\\s+\\w+/.test((${kadExpr(tajukAkhir)})?.querySelector('.memo-stamp')?.textContent || '')`));
 
-  await nilai(`(${kadExpr(tajukAkhir)})?.querySelector('[data-memo-check]')?.click(); true`);
+  await nilai(`(() => {
+    const a = ${kadExpr(tajukAkhir)};
+    const input = a?.querySelector('[data-memo-item-form] input[name="teks"]');
+    if (!input) return false;
+    input.value = 'Cetak laporan';
+    a.querySelector('[data-memo-item-form]').requestSubmit();
+    return true;
+  })()`);
+  lapor('Item kedua ditambah', await tunggu(`/Cetak laporan/.test((${kadExpr(tajukAkhir)})?.querySelector('.memo-items')?.textContent || '')`));
+
+  await nilai(`(() => {
+    const a = ${kadExpr(tajukAkhir)};
+    const row = [...a.querySelectorAll('[data-memo-item-id]')].find(x => /Semak dokumen/.test(x.textContent));
+    row?.querySelector('[data-memo-check]')?.click();
+    return true;
+  })()`);
   lapor('Item boleh ditanda selesai', await tunggu(`!!(${kadExpr(tajukAkhir)})?.querySelector('.memo-item.done')`), 'cap masa selesai');
-  lapor('Status memo menjadi selesai', await nilai(`/Selesai/.test((${kadExpr(tajukAkhir)})?.querySelector('.memo-badges')?.textContent || '')`));
+  lapor('Kemajuan memo dikemas kini', await nilai(`/1\\/2 selesai/.test((${kadExpr(tajukAkhir)})?.querySelector('.memo-kemajuan')?.textContent || '')`));
+  lapor('Item selesai turun ke bawah', await nilai(`(() => {
+    const a = ${kadExpr(tajukAkhir)};
+    const rows = [...a.querySelectorAll('[data-memo-item-id]')];
+    return rows.length === 2 && rows[rows.length - 1].classList.contains('done');
+  })()`));
   lapor('Fokus kekal pada checkbox', await nilai(`document.activeElement?.matches('[data-memo-check]') === true`));
+
+  await nilai(`(() => {
+    const a = ${kadExpr(tajukAkhir)};
+    const row = [...a.querySelectorAll('[data-memo-item-id]')].find(x => /Cetak laporan/.test(x.textContent));
+    row?.querySelector('[data-memo-check]')?.click();
+    return true;
+  })()`);
+  lapor('Semua item selesai', await tunggu(`(() => {
+    const a = ${kadExpr(tajukAkhir)};
+    return !!a?.classList.contains('done') && /2\\/2 selesai/.test(a.querySelector('.memo-kemajuan')?.textContent || '');
+  })()`));
 
   const simpanan = await nilai(`new Promise(res => {
     const r = indexedDB.open('tilik');
@@ -244,17 +292,25 @@ try {
   await klik('[data-sw-reset]');
   lapor('Jam randik boleh direset', await nilai(`document.querySelector('[data-sw-display]').textContent === '00:00:00'`));
 
+  // Kira detik — input custom
+  await taip('[data-cd-form] input[name="jam"]', '1');
+  await taip('[data-cd-form] input[name="minit"]', '2');
+  await taip('[data-cd-form] input[name="saat"]', '3');
+  await nilai(`document.querySelector('[data-cd-form]').requestSubmit()`);
+  lapor('Input custom jam/minit/saat berfungsi', await nilai(`document.querySelector('[data-cd-display]').textContent === '01:02:03'`), '1j 2m 3s');
+
   // Kira detik — pratetap
   await klik('[data-cd-preset="5"]');
   lapor('Pratetap 5 minit berfungsi', await nilai(`document.querySelector('[data-cd-display]').textContent === '00:05:00'`));
 
   // Kira detik — 1 saat
+  await taip('[data-cd-form] input[name="jam"]', '0');
   await taip('[data-cd-form] input[name="minit"]', '0');
   await taip('[data-cd-form] input[name="saat"]', '1');
   await nilai(`document.querySelector('[data-cd-form]').requestSubmit()`);
   lapor('Tempoh kira detik ditetapkan', await nilai(`document.querySelector('[data-cd-display]').textContent === '00:00:01'`), '1 saat');
   await klik('[data-cd-toggle]');
-  lapor('Kira detik tamat', await tunggu(`document.querySelector('[data-cd-display]').textContent === '00:00:00' && /Selesai/.test(document.querySelector('[data-masa-status]').textContent)`, 5000), 'bunyi diuji secara manual');
+  lapor('Kira detik tamat', await tunggu(`document.querySelector('[data-cd-display]').textContent === '00:00:00' && /selesai/i.test(document.querySelector('[data-cd-status]').textContent)`, 5000), 'bunyi diuji secara manual');
   lapor('Status kira detik dikemas kini', await nilai(`/Kira detik selesai/.test(document.querySelector('[data-cd-status]').textContent)`));
   await klik('[data-cd-reset]');
   lapor('Kira detik boleh direset', await nilai(`document.querySelector('[data-cd-display]').textContent === '00:00:01'`));
@@ -286,9 +342,60 @@ try {
   })()`));
   lapor('Kepala memo tidak bertindih', await nilai(`(() => {
     const head = document.querySelector('.memo-head');
-    const act = document.querySelector('.memo-head-act');
-    return head && act && act.getBoundingClientRect().width <= head.getBoundingClientRect().width + 1;
+    const tajuk = head?.querySelector('h2');
+    const butang = head?.querySelector('[data-memo-add]');
+    if (!head || !tajuk || !butang) return false;
+    const a = tajuk.getBoundingClientRect();
+    const b = butang.getBoundingClientRect();
+    const bertindih = a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+    return !bertindih && b.width <= head.getBoundingClientRect().width + 1;
   })()`));
+
+  // Waktu solat — kiraan detik dengan masa diuji (Date dimock dalam halaman ujian).
+  const hariUji = SOLAT.hari[Math.floor(SOLAT.hari.length / 2)];
+  const minitUji = SOLAT.waktu
+    .map(w => {
+      const m = /^(\d{2}):(\d{2})$/.exec(hariUji.waktu[w.key] || '');
+      return m ? Number(m[1]) * 60 + Number(m[2]) : NaN;
+    })
+    .filter(Number.isFinite)
+    .sort((a, b) => a - b)[2] - 1;
+  const jamUji = String(Math.floor(minitUji / 60)).padStart(2, '0');
+  const minitUjiTeks = String(minitUji % 60).padStart(2, '0');
+  const sekarangUji = new Date(`${hariUji.tarikh}T${jamUji}:${minitUjiTeks}:00+08:00`);
+  const jangka = SOLAT.waktu.find(w => new Date(`${hariUji.tarikh}T${hariUji.waktu[w.key]}:00+08:00`) > sekarangUji);
+  const mock = `(() => {
+    const Asal = Date;
+    const offset = ${sekarangUji.getTime()} - Asal.now();
+    class Palsu extends Asal {
+      constructor(...a) { if (a.length === 0) super(Asal.now() + offset); else super(...a); }
+      static now() { return Asal.now() + offset; }
+    }
+    window.Date = Palsu;
+  })();`;
+
+  await hantar('Emulation.setDeviceMetricsOverride', { width: 412, height: 915, deviceScaleFactor: 1, mobile: true });
+  await hantar('Page.addScriptToEvaluateOnNewDocument', { source: mock });
+  await hantar('Page.reload');
+  lapor('Waktu solat live dimuat', await tunggu(`!!document.querySelector('.solat-next [data-solat-baki]')`));
+  const solatInfo = await nilai(`(() => {
+    const next = document.querySelector('.solat-next');
+    const sel = document.querySelector('.solat-waktu.next');
+    return {
+      tarikh: document.querySelector('[data-solat-tarikh]')?.value,
+      label: next?.querySelector('.solat-next-main b')?.textContent || '',
+      sel: sel?.querySelector('span')?.textContent || '',
+      bilangan: document.querySelectorAll('.solat-waktu.next').length,
+      baki: next?.querySelector('[data-solat-baki]')?.textContent || ''
+    };
+  })()`);
+  lapor('Tarikh lalai ialah hari ini', solatInfo.tarikh === hariUji.tarikh, `${solatInfo.tarikh} vs ${hariUji.tarikh}`);
+  lapor('Waktu seterusnya di-highlight', Boolean(jangka) && solatInfo.label === jangka.label && solatInfo.sel === jangka.label && solatInfo.bilangan === 1, solatInfo.label);
+  lapor('Kiraan detik solat dipaparkan', /^\d{2}:\d{2}:\d{2}$/.test(solatInfo.baki), solatInfo.baki);
+  const detik = t => String(t).split(':').reduce((a, v) => a * 60 + Number(v), 0);
+  await tidur(1400);
+  const bakiKedua = await nilai(`document.querySelector('[data-solat-baki]')?.textContent || ''`);
+  lapor('Kiraan detik solat berjalan', detik(bakiKedua) < detik(solatInfo.baki) && detik(bakiKedua) > 0, bakiKedua);
 
   lapor('Tiada ralat konsol', ralat.length === 0, ralat.slice(0, 3).join(' | '));
 

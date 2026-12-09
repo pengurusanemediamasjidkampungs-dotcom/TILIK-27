@@ -1,12 +1,35 @@
 {
-  "welcome": "Salam! Saya Pembantu {app}. Tanya saya tentang guru, jadual, skor dan kemajuan cerapan di {school}.",
-  "nota": "Jawapan tempatan dikira daripada data pada peranti ini. Mod AI pilihan boleh diaktifkan di halaman Tetapan.",
-  "quick": [
-    "Ringkasan cerapan",
-    "Siapa guru belum dicerap?",
-    "Apakah cerapan tertunggak?",
-    "Purata skor dan taburan band",
-    "Kemajuan panitia",
-    "Jadual akan datang"
+  "welcome": "Salam! Saya Pembantu {app}. Saya boleh membaca semua data pada peranti, keadaan sistem, masa Malaysia dan waktu solat di {school}. Gunakan menu shortcut di atas atau taip soalan.",
+  "nota": "Jawapan tempatan dikira daripada data pada peranti ini. Mod AI pilihan boleh mengolah draf laporan menggunakan konteks sistem, data dan waktu yang sama. Tetapan AI di halaman Tetapan.",
+  "konteks": {
+    "maxRekod": 100,
+    "maxAksara": 24000
+  },
+  "menu": [
+    { "label": "Ringkasan cerapan", "prompt": "Ringkasan cerapan" },
+    { "label": "Guru belum dicerap", "prompt": "Siapa guru belum dicerap?" },
+    { "label": "Cerapan tertunggak", "prompt": "Apakah cerapan tertunggak?" },
+    { "label": "Purata & band", "prompt": "Purata skor dan taburan band" },
+    { "label": "Kemajuan panitia", "prompt": "Kemajuan panitia" },
+    { "label": "Jadual akan datang", "prompt": "Jadual akan datang" },
+    { "label": "Waktu solat", "prompt": "Waktu solat hari ini" },
+    { "label": "Draf cadangan", "template": "draf-cadangan" },
+    { "label": "Laporan ringkas", "template": "laporan-ringkas" }
+  ],
+  "templates": [
+    {
+      "id": "draf-cadangan",
+      "tajuk": "Catatan dan cadangan",
+      "jenis": "cadangan",
+      "prompt": "Sediakan catatan dan cadangan penambahbaikan PdP yang kemas, profesional dan ringkas untuk dimasukkan ke dalam laporan cerapan. Gunakan fakta daripada data sahaja.",
+      "teks": "CATATAN DAN CADANGAN — {{app.school}} ({{app.year}})\nTarikh draf: {{tarikh}} · {{masa}}\n\nRINGKASAN\n{{analisis.ringkasan}}\n\nCADANGAN PENAMBAHBAIKAN\n{{analisis.cadangan}}\n\nWAKTU SOLAT\n{{solat.ringkasan}}\n\nDisediakan oleh Pembantu {{app.name}}."
+    },
+    {
+      "id": "laporan-ringkas",
+      "tajuk": "Laporan ringkas",
+      "jenis": "laporan",
+      "prompt": "Sediakan laporan ringkas keadaan cerapan PdP untuk semakan pentadbir. Kekalkan semua angka daripada data dan jangan reka fakta baharu.",
+      "teks": "LAPORAN RINGKAS — {{app.school}}\nSesi {{app.year}} · {{tarikh}}\n\n1. KEADAAN SEMASA\n{{analisis.ringkasan}}\n\n2. KEMAJUAN KITARAN\n{{analisis.kitaran}}\n\n3. KEMAJUAN PANITIA\n{{analisis.panitia}}\n\n4. TABURAN BAND\n{{analisis.band_taburan}}\n\n5. TINDAKAN DICADANGKAN\n{{analisis.cadangan}}\n\n6. DATA PADA PERANTI\n{{data.ringkasan}}\n\nWaktu solat: {{solat.seterusnya}}\nDisediakan oleh Pembantu {{app.name}} pada {{masa}}."
+    }
   ]
 }

@@ -53,6 +53,7 @@ h1{font-size:var(--fs-xl);margin:0 0 var(--s3);text-wrap:balance} h2{font-size:v
 @media (hover:none){.btn:hover{transform:none}}
 .btn.ghost{background:var(--surface);color:var(--text)} .btn.danger{background:var(--danger)} .btn.sm{min-height:var(--touch);padding:0 var(--s3)} .btn.save{width:100%;margin-top:var(--s3)}
 .btn[aria-pressed=true]{background:var(--ok)} .btn:disabled{opacity:.5;cursor:not-allowed}
+.draf-row{display:flex;gap:var(--s2);flex-wrap:wrap;margin:0 0 var(--s3)}
 :focus-visible{outline:3px solid var(--ok);outline-offset:2px}
 .scroll{overflow-x:auto} table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);vertical-align:middle} td.act{white-space:nowrap}
 .list{list-style:none;margin:0;padding:0} .list li{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--line)} .list li>span{min-width:0} .list li b{overflow-wrap:anywhere} .steps{margin:0;padding-left:var(--s5)} .steps li{margin:var(--s1) 0}

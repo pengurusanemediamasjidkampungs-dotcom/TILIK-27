@@ -16,6 +16,10 @@
 .chat-quick{display:flex;gap:var(--s2);overflow-x:auto;padding:var(--s3) var(--s4);border-bottom:1px solid var(--line);background:var(--surface);scrollbar-width:thin}
 .chat-chip{min-height:40px;padding:0 var(--s3);border:1px solid var(--line);border-radius:999px;background:var(--strong);color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0}
 .chat-chip:hover{background:var(--accent);color:var(--on-accent)}
+.chat-chip.draf{border-style:dashed;border-color:var(--accent);color:var(--accent)}
+.chat-chip.draf:hover{background:var(--accent);color:var(--on-accent);border-style:solid}
+.chat-act{display:flex;gap:var(--s2);flex-wrap:wrap;margin-top:2px}
+.chat-act .btn{font-size:12px;min-height:var(--touch);padding:0 var(--s3)}
 .chat-log{flex:1;overflow-y:auto;padding:var(--s4);display:flex;flex-direction:column;gap:var(--s3);min-height:240px;max-height:52vh;scroll-behavior:smooth}
 .chat-welcome{padding:var(--s4);border:1px dashed var(--line);border-radius:var(--r-sm);background:var(--strong);color:var(--text-2)}
 .chat-welcome p{margin:0}
