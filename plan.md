@@ -103,6 +103,9 @@ plan.md               # dokumen ini
 - [ ] Aktiviti terkini.
 - [ ] Liputan data dan kemajuan panitia.
 - [ ] Animasi kiraan, bar dan cincin; hormati reduced-motion.
+- [x] Memo peribadi dengan senarai semak bercap masa (`core/memo.js`).
+- [x] Jam randik dan kira detik dengan keadaan kekal merentas halaman (`core/alat-masa.js`).
+- [x] Harness automatik dashboard untuk memo, alat masa dan susun atur (`tools/harness.mjs`).
 
 ### Fasa 4 — Tetapan
 - [x] Nama sekolah, nama pendek, kod, alamat, telefon, e-mel.

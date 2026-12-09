@@ -38,5 +38,23 @@
       { "key": "hubungan", "label": "Hubungan", "type": "text" },
       { "key": "tindakBalas", "label": "Tindak balas", "type": "textarea" }
     ]
+  },
+  "memo": {
+    "label": "Memo", "empty": "Tiada memo. Tekan Tambah memo untuk mula.",
+    "fields": [
+      { "key": "tajuk", "label": "Tajuk", "type": "text", "required": true },
+      { "key": "tarikh", "label": "Tarikh sasaran", "type": "date" },
+      { "key": "butiran", "label": "Catatan", "type": "textarea" }
+    ]
+  },
+  "memoItem": {
+    "label": "Item semakan",
+    "fields": [
+      { "key": "memoId", "label": "Memo", "type": "text" },
+      { "key": "teks", "label": "Item", "type": "text", "required": true },
+      { "key": "selesai", "label": "Selesai", "type": "text" },
+      { "key": "dicipta", "label": "Dicipta", "type": "text" },
+      { "key": "selesaiPada", "label": "Diselesaikan", "type": "text" }
+    ]
   }
 }

@@ -137,7 +137,25 @@ Syarat: semua lulus sebelum commit.
 - [ ] Jadual boleh scroll.
 - [ ] Orientasi landskap berfungsi.
 
-### 4.5 Aksesibiliti
+### 4.5 Harness automatik dashboard
+
+Perintah:
+
+```bash
+node tools/harness.mjs
+```
+
+Prasyarat: `run.bat` aktif di `http://127.0.0.1:8080`. Ujian menggunakan profil Chrome sementara, jadi data pengguna sebenar tidak disentuh. Liputan:
+
+- Jam navbar 12 jam di tengah dan berdetik.
+- Memo: tambah, ubah, senarai semak, cap masa ISO, kekal selepas muat semula, padam bersama item.
+- Jam randik: mula, jeda, set semula dan kekal selepas muat semula.
+- Kira detik: pratetap, mula, tamat, set semula dan kekal selepas muat semula.
+- 412px dan 320px tanpa skrol mendatar; butang sentuh 48px; tiada ralat konsol.
+
+Harness keluar dengan kod 1 jika ada kegagalan.
+
+### 4.6 Aksesibiliti
 
 - [ ] Tab melalui semua kawalan.
 - [ ] Fokus kelihatan.

@@ -4,6 +4,8 @@ import { get, esc, ask, beritahu } from './util.js';
 import { setting } from './setting.js';
 import { chatbot } from './chatbot.js';
 import { aduan } from './ui-aduan.js';
+import { memo } from './memo.js';
+import { alatMasa } from './alat-masa.js';
 
 export { get, esc };
 const reload = () => window.tilikReload();
@@ -172,6 +174,8 @@ const REG = {
 REG.setting = setting;
 REG.chatbot = chatbot;
 REG.aduan = aduan;
+REG.memo = memo;
+REG['alat-masa'] = alatMasa;
 
 export async function mount(root, ctx) {
   for (const el of root.querySelectorAll('[data-text]')) el.textContent = get(ctx.cfg, el.dataset.text);
