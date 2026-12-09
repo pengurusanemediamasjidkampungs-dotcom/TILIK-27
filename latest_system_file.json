@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "app": "TILIK 27",
-  "generatedAt": "2026-12-09T06:28:54.028Z",
-  "generatedAtLocal": "2026-12-09 14:28:54",
+  "generatedAt": "2026-12-09T06:58:51.930Z",
+  "generatedAtLocal": "2026-12-09 14:58:51",
   "generator": "tools/manifest.js",
   "root": ".",
   "system": {
@@ -18,27 +18,55 @@
   },
   "summary": {
     "files": 80,
-    "directories": 9,
-    "totalBytes": 478654,
-    "totalKB": 467.4,
+    "directories": 11,
+    "totalBytes": 480312,
+    "totalKB": 469.1,
     "totalMB": 0.46,
-    "latestUpdate": "2026-12-09T06:27:14.389Z",
-    "latestUpdateLocal": "2026-12-09 14:27:14"
+    "latestUpdate": "2026-12-09T06:56:44.885Z",
+    "latestUpdateLocal": "2026-12-09 14:56:44"
   },
   "latestFiles": [
     {
       "path": "plan.md",
-      "size": 10098,
-      "sizeKB": 9.9,
-      "mtime": "2026-12-09T06:27:14.389Z",
-      "mtimeLocal": "2026-12-09 14:27:14"
+      "size": 10433,
+      "sizeKB": 10.2,
+      "mtime": "2026-12-09T06:56:44.885Z",
+      "mtimeLocal": "2026-12-09 14:56:44"
     },
     {
       "path": "css/base.css",
-      "size": 13198,
-      "sizeKB": 12.9,
-      "mtime": "2026-12-09T06:25:28.751Z",
-      "mtimeLocal": "2026-12-09 14:25:28"
+      "size": 13900,
+      "sizeKB": 13.6,
+      "mtime": "2026-12-09T06:56:05.436Z",
+      "mtimeLocal": "2026-12-09 14:56:05"
+    },
+    {
+      "path": "core/clock.js",
+      "size": 2242,
+      "sizeKB": 2.2,
+      "mtime": "2026-12-09T06:54:54.708Z",
+      "mtimeLocal": "2026-12-09 14:54:54"
+    },
+    {
+      "path": "index.html",
+      "size": 2732,
+      "sizeKB": 2.7,
+      "mtime": "2026-12-09T06:54:48.114Z",
+      "mtimeLocal": "2026-12-09 14:54:48"
+    },
+    {
+      "path": "config/ai.json",
+      "size": 634,
+      "sizeKB": 0.6,
+      "mtime": "2026-12-09T06:52:04.776Z",
+      "mtimeLocal": "2026-12-09 14:52:04"
+    },
+    {
+      "path": "core/setting.js",
+      "size": 18696,
+      "sizeKB": 18.3,
+      "mtime": "2026-12-09T06:52:04.776Z",
+      "mtimeLocal": "2026-12-09 14:52:04"
     },
     {
       "path": "css/chatbot.css",
@@ -81,34 +109,6 @@
       "sizeKB": 3.2,
       "mtime": "2026-12-09T06:21:26.018Z",
       "mtimeLocal": "2026-12-09 14:21:26"
-    },
-    {
-      "path": "worker/package.json",
-      "size": 318,
-      "sizeKB": 0.3,
-      "mtime": "2026-12-09T06:12:45.000Z",
-      "mtimeLocal": "2026-12-09 14:12:45"
-    },
-    {
-      "path": "worker/package-lock.json",
-      "size": 70036,
-      "sizeKB": 68.4,
-      "mtime": "2026-12-09T06:12:08.377Z",
-      "mtimeLocal": "2026-12-09 14:12:08"
-    },
-    {
-      "path": "config/app.json",
-      "size": 1272,
-      "sizeKB": 1.2,
-      "mtime": "2026-12-09T05:50:46.427Z",
-      "mtimeLocal": "2026-12-09 13:50:46"
-    },
-    {
-      "path": "core/setting.js",
-      "size": 18637,
-      "sizeKB": 18.2,
-      "mtime": "2026-12-09T05:46:58.725Z",
-      "mtimeLocal": "2026-12-09 13:46:58"
     }
   ],
   "byFolder": [
@@ -121,8 +121,8 @@
     {
       "folder": "core",
       "files": 21,
-      "size": 131667,
-      "sizeKB": 128.6
+      "size": 132136,
+      "sizeKB": 129
     },
     {
       "folder": "worker",
@@ -133,14 +133,14 @@
     {
       "folder": "css",
       "files": 6,
-      "size": 29994,
-      "sizeKB": 29.3
+      "size": 30696,
+      "sizeKB": 30
     },
     {
       "folder": "(akar)",
       "files": 11,
-      "size": 21746,
-      "sizeKB": 21.2
+      "size": 22089,
+      "sizeKB": 21.6
     },
     {
       "folder": "tools",
@@ -151,8 +151,8 @@
     {
       "folder": "config",
       "files": 7,
-      "size": 7127,
-      "sizeKB": 7
+      "size": 7271,
+      "sizeKB": 7.1
     },
     {
       "folder": "pages",
@@ -165,32 +165,32 @@
     {
       "ext": ".js",
       "files": 24,
-      "size": 151123,
-      "sizeKB": 147.6
+      "size": 151592,
+      "sizeKB": 148
     },
     {
       "ext": ".md",
       "files": 19,
-      "size": 179756,
-      "sizeKB": 175.5
+      "size": 180091,
+      "sizeKB": 175.9
     },
     {
       "ext": ".html",
       "files": 9,
-      "size": 5717,
+      "size": 5725,
       "sizeKB": 5.6
     },
     {
       "ext": ".json",
       "files": 9,
-      "size": 77481,
-      "sizeKB": 75.7
+      "size": 77625,
+      "sizeKB": 75.8
     },
     {
       "ext": ".css",
       "files": 6,
-      "size": 29994,
-      "sizeKB": 29.3
+      "size": 30696,
+      "sizeKB": 30
     },
     {
       "ext": ".txt",
@@ -294,12 +294,12 @@
       "path": "config/ai.json",
       "name": "ai.json",
       "ext": ".json",
-      "size": 490,
-      "sizeKB": 0.5,
-      "mtime": "2026-12-09T05:37:14.633Z",
-      "mtimeLocal": "2026-12-09 13:37:14",
-      "lines": 9,
-      "sha256": "bd545d519be21f8d"
+      "size": 634,
+      "sizeKB": 0.6,
+      "mtime": "2026-12-09T06:52:04.776Z",
+      "mtimeLocal": "2026-12-09 14:52:04",
+      "lines": 11,
+      "sha256": "efb8db522db6cbdc"
     },
     {
       "type": "file",
@@ -450,12 +450,12 @@
       "path": "core/clock.js",
       "name": "clock.js",
       "ext": ".js",
-      "size": 1832,
-      "sizeKB": 1.8,
-      "mtime": "2026-12-09T05:22:38.712Z",
-      "mtimeLocal": "2026-12-09 13:22:38",
-      "lines": 48,
-      "sha256": "09ba507be5f3b4fe"
+      "size": 2242,
+      "sizeKB": 2.2,
+      "mtime": "2026-12-09T06:54:54.708Z",
+      "mtimeLocal": "2026-12-09 14:54:54",
+      "lines": 56,
+      "sha256": "f59f02914349afea"
     },
     {
       "type": "file",
@@ -546,12 +546,12 @@
       "path": "core/setting.js",
       "name": "setting.js",
       "ext": ".js",
-      "size": 18637,
-      "sizeKB": 18.2,
-      "mtime": "2026-12-09T05:46:58.725Z",
-      "mtimeLocal": "2026-12-09 13:46:58",
+      "size": 18696,
+      "sizeKB": 18.3,
+      "mtime": "2026-12-09T06:52:04.776Z",
+      "mtimeLocal": "2026-12-09 14:52:04",
       "lines": 420,
-      "sha256": "ce776800e9779f7f"
+      "sha256": "0d586322018e89eb"
     },
     {
       "type": "file",
@@ -642,12 +642,12 @@
       "path": "css/base.css",
       "name": "base.css",
       "ext": ".css",
-      "size": 13198,
-      "sizeKB": 12.9,
-      "mtime": "2026-12-09T06:25:28.751Z",
-      "mtimeLocal": "2026-12-09 14:25:28",
-      "lines": 130,
-      "sha256": "ac9517d62dd66064"
+      "size": 13900,
+      "sizeKB": 13.6,
+      "mtime": "2026-12-09T06:56:05.436Z",
+      "mtimeLocal": "2026-12-09 14:56:05",
+      "lines": 142,
+      "sha256": "413b534f3f3f2f75"
     },
     {
       "type": "file",
@@ -942,12 +942,12 @@
       "path": "index.html",
       "name": "index.html",
       "ext": ".html",
-      "size": 2724,
+      "size": 2732,
       "sizeKB": 2.7,
-      "mtime": "2026-12-09T05:44:04.784Z",
-      "mtimeLocal": "2026-12-09 13:44:04",
+      "mtime": "2026-12-09T06:54:48.114Z",
+      "mtimeLocal": "2026-12-09 14:54:48",
       "lines": 61,
-      "sha256": "b82e32974a29a204"
+      "sha256": "a418ae982eb2efde"
     },
     {
       "type": "file",
@@ -1062,12 +1062,12 @@
       "path": "plan.md",
       "name": "plan.md",
       "ext": ".md",
-      "size": 10098,
-      "sizeKB": 9.9,
-      "mtime": "2026-12-09T06:27:14.389Z",
-      "mtimeLocal": "2026-12-09 14:27:14",
-      "lines": 238,
-      "sha256": "586980b1241d1e5b"
+      "size": 10433,
+      "sizeKB": 10.2,
+      "mtime": "2026-12-09T06:56:44.885Z",
+      "mtimeLocal": "2026-12-09 14:56:44",
+      "lines": 240,
+      "sha256": "4e2dd24bd0c3e7b7"
     },
     {
       "type": "file",
@@ -1206,16 +1206,16 @@
     "name": "tilik27",
     "path": ".",
     "files": 80,
-    "size": 478654,
-    "sizeKB": 467.4,
+    "size": 480312,
+    "sizeKB": 469.1,
     "children": [
       {
         "type": "dir",
         "name": "config",
         "path": "config",
         "files": 7,
-        "size": 7127,
-        "sizeKB": 7,
+        "size": 7271,
+        "sizeKB": 7.1,
         "children": [
           {
             "type": "dir",
@@ -1256,12 +1256,12 @@
             "path": "config/ai.json",
             "name": "ai.json",
             "ext": ".json",
-            "size": 490,
-            "sizeKB": 0.5,
-            "mtime": "2026-12-09T05:37:14.633Z",
-            "mtimeLocal": "2026-12-09 13:37:14",
-            "lines": 9,
-            "sha256": "bd545d519be21f8d"
+            "size": 634,
+            "sizeKB": 0.6,
+            "mtime": "2026-12-09T06:52:04.776Z",
+            "mtimeLocal": "2026-12-09 14:52:04",
+            "lines": 11,
+            "sha256": "efb8db522db6cbdc"
           },
           {
             "type": "file",
@@ -1318,8 +1318,8 @@
         "name": "core",
         "path": "core",
         "files": 21,
-        "size": 131667,
-        "sizeKB": 128.6,
+        "size": 132136,
+        "sizeKB": 129,
         "children": [
           {
             "type": "file",
@@ -1398,12 +1398,12 @@
             "path": "core/clock.js",
             "name": "clock.js",
             "ext": ".js",
-            "size": 1832,
-            "sizeKB": 1.8,
-            "mtime": "2026-12-09T05:22:38.712Z",
-            "mtimeLocal": "2026-12-09 13:22:38",
-            "lines": 48,
-            "sha256": "09ba507be5f3b4fe"
+            "size": 2242,
+            "sizeKB": 2.2,
+            "mtime": "2026-12-09T06:54:54.708Z",
+            "mtimeLocal": "2026-12-09 14:54:54",
+            "lines": 56,
+            "sha256": "f59f02914349afea"
           },
           {
             "type": "file",
@@ -1494,12 +1494,12 @@
             "path": "core/setting.js",
             "name": "setting.js",
             "ext": ".js",
-            "size": 18637,
-            "sizeKB": 18.2,
-            "mtime": "2026-12-09T05:46:58.725Z",
-            "mtimeLocal": "2026-12-09 13:46:58",
+            "size": 18696,
+            "sizeKB": 18.3,
+            "mtime": "2026-12-09T06:52:04.776Z",
+            "mtimeLocal": "2026-12-09 14:52:04",
             "lines": 420,
-            "sha256": "ce776800e9779f7f"
+            "sha256": "0d586322018e89eb"
           },
           {
             "type": "file",
@@ -1580,8 +1580,8 @@
         "name": "css",
         "path": "css",
         "files": 6,
-        "size": 29994,
-        "sizeKB": 29.3,
+        "size": 30696,
+        "sizeKB": 30,
         "children": [
           {
             "type": "file",
@@ -1600,12 +1600,12 @@
             "path": "css/base.css",
             "name": "base.css",
             "ext": ".css",
-            "size": 13198,
-            "sizeKB": 12.9,
-            "mtime": "2026-12-09T06:25:28.751Z",
-            "mtimeLocal": "2026-12-09 14:25:28",
-            "lines": 130,
-            "sha256": "ac9517d62dd66064"
+            "size": 13900,
+            "sizeKB": 13.6,
+            "mtime": "2026-12-09T06:56:05.436Z",
+            "mtimeLocal": "2026-12-09 14:56:05",
+            "lines": 142,
+            "sha256": "413b534f3f3f2f75"
           },
           {
             "type": "file",
@@ -2057,6 +2057,25 @@
         "children": [
           {
             "type": "dir",
+            "name": ".wrangler",
+            "path": "worker/.wrangler",
+            "files": 0,
+            "size": 0,
+            "sizeKB": 0,
+            "children": [
+              {
+                "type": "dir",
+                "name": "tmp",
+                "path": "worker/.wrangler/tmp",
+                "files": 0,
+                "size": 0,
+                "sizeKB": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "dir",
             "name": "src",
             "path": "worker/src",
             "files": 1,
@@ -2190,12 +2209,12 @@
         "path": "index.html",
         "name": "index.html",
         "ext": ".html",
-        "size": 2724,
+        "size": 2732,
         "sizeKB": 2.7,
-        "mtime": "2026-12-09T05:44:04.784Z",
-        "mtimeLocal": "2026-12-09 13:44:04",
+        "mtime": "2026-12-09T06:54:48.114Z",
+        "mtimeLocal": "2026-12-09 14:54:48",
         "lines": 61,
-        "sha256": "b82e32974a29a204"
+        "sha256": "a418ae982eb2efde"
       },
       {
         "type": "file",
@@ -2214,12 +2233,12 @@
         "path": "plan.md",
         "name": "plan.md",
         "ext": ".md",
-        "size": 10098,
-        "sizeKB": 9.9,
-        "mtime": "2026-12-09T06:27:14.389Z",
-        "mtimeLocal": "2026-12-09 14:27:14",
-        "lines": 238,
-        "sha256": "586980b1241d1e5b"
+        "size": 10433,
+        "sizeKB": 10.2,
+        "mtime": "2026-12-09T06:56:44.885Z",
+        "mtimeLocal": "2026-12-09 14:56:44",
+        "lines": 240,
+        "sha256": "4e2dd24bd0c3e7b7"
       },
       {
         "type": "file",

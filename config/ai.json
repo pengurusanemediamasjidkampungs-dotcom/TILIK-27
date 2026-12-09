@@ -2,7 +2,9 @@
   "title": "Pembantu AI (pilihan)",
   "note": "Mod AI menggunakan endpoint OpenAI-compatible. Untuk keselamatan, gunakan Worker proksi dan biarkan medan kunci kosong.",
   "warning": "Kunci API yang disimpan dalam pelayar boleh dilihat oleh sesiapa yang menggunakan peranti ini. Jangan simpan kunci produksi pada peranti yang dikongsi.",
-  "endpointHint": "https://tilik-ai.<subdomain>.workers.dev/v1/chat/completions",
-  "modelHint": "gpt-4o-mini",
+  "endpointHint": "https://tilik-ai.tilik27-smkjugra.workers.dev/v1/chat/completions",
+  "endpointDefault": "https://tilik-ai.tilik27-smkjugra.workers.dev/v1/chat/completions",
+  "modelHint": "DeepSeek-V4.1-Flash",
+  "modelDefault": "DeepSeek-V4.1-Flash",
   "workerReadme": "worker/README.md"
 }

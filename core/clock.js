@@ -3,6 +3,8 @@
 const HARI = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
 const BULAN = ['Januari', 'Februari', 'Mac', 'April', 'Mei', 'Jun',
   'Julai', 'Ogos', 'September', 'Oktober', 'November', 'Disember'];
+const BULAN_PENDEK = ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun',
+  'Jul', 'Ogos', 'Sep', 'Okt', 'Nov', 'Dis'];
 
 const dua = n => String(n).padStart(2, '0');
 
@@ -13,6 +15,11 @@ export function formatMasa(d) {
 
 export function formatTarikh(d) {
   return `${HARI[d.getDay()]}, ${d.getDate()} ${BULAN[d.getMonth()]} ${d.getFullYear()}`;
+}
+
+// Versi ringkas untuk ruang sempit seperti navbar telefon.
+export function formatTarikhPendek(d) {
+  return `${HARI[d.getDay()]}, ${d.getDate()} ${BULAN_PENDEK[d.getMonth()]} ${d.getFullYear()}`;
 }
 
 export function startClock(root = document) {
@@ -26,12 +33,13 @@ export function startClock(root = document) {
     const tarikhIso = `${d.getFullYear()}-${dua(d.getMonth() + 1)}-${dua(d.getDate())}`;
     const masa = formatMasa(d);
     const tarikh = formatTarikh(d);
+    const tarikhPendek = formatTarikhPendek(d);
     elMasa.forEach(el => {
       el.textContent = masa;
       el.dateTime = `${tarikhIso}T${dua(d.getHours())}:${dua(d.getMinutes())}:${dua(d.getSeconds())}`;
     });
     elTarikh.forEach(el => {
-      el.textContent = tarikh;
+      el.textContent = el.hasAttribute('data-jam-pendek') ? tarikhPendek : tarikh;
       el.dateTime = tarikhIso;
     });
     clearTimeout(timer);

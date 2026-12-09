@@ -88,6 +88,7 @@ plan.md               # dokumen ini
 - [x] Nav bawah daripada `config/app.json` → `nav.primary`.
 - [x] Menu penuh mengandungi semua halaman, tema, Tetapan dan Aduan.
 - [x] Jam dipaparkan pada desktop dan dalam menu telefon.
+- [x] Jam masa nyata 12 jam (AM/PM) dengan hari dan tarikh di tengah appbar, sentiasa kelihatan pada semua saiz skrin.
 - [x] Butang terapung Pembantu dengan logo sekolah, penanda AI hijau, lapisan paling hadapan (`z-index: 60`) dan togol hidup/mati dalam Tetapan.
 - [x] Butang terapung disembunyikan pada halaman chatbot melalui `"fab": false` dalam `config/app.json`.
 - [x] Skrol halaman dikunci semasa menu dibuka; skrol dalam menu tidak menyeret halaman di belakang.
@@ -110,6 +111,7 @@ plan.md               # dokumen ini
 - [x] Carian guru.
 - [x] Tetapan AI pilihan (URL, model, kunci) dengan amaran keselamatan.
 - [x] Uji sambungan AI dan penanda status hijau pada butang terapung.
+- [x] Worker Cloudflare `tilik-ai` di-deploy dan diuji hujung ke hujung (URL dan model diisi awal daripada `config/ai.json`).
 - [x] Pemilih tema, butang terapung dan ringkasan sumber data dalam Tetapan.
 
 ### Fasa 5 — Pembantu TILIK
@@ -210,7 +212,7 @@ Fail ini ialah **templat dan hasil eksport**. Pelayar tidak boleh menulis terus 
 
 - GitHub Pages ialah hosting statik. Tiada pelayan untuk menyimpan aduan secara pusat.
 - Aduan, logo dan foto guru disimpan pada peranti pengguna.
-- Kunci API AI dalam `localStorage` boleh dilihat oleh pengguna peranti itu. Untuk produksi, gunakan proksi pelayan (contoh: Google Apps Script) dan jangan simpan kunci di pelayar.
+- Kunci API AI dalam `localStorage` boleh dilihat oleh pengguna peranti itu. Untuk produksi, gunakan proksi pelayan; projek ini menyediakan Worker Cloudflare dalam `worker/` dan URL awamnya didaftarkan dalam `config/ai.json` supaya kunci tidak perlu disimpan di pelayar.
 - Data sandaran dan aduan boleh dieksport sebagai JSON untuk disimpan dalam repo atau dihantar kepada penyelaras.
 - Jangan masukkan data murid atau guru sebenar ke dalam repo awam.
 

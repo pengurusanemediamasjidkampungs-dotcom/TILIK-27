@@ -102,8 +102,8 @@ export async function setting(el, ctx) {
       <form data-form-ai>
         <label class="pilihan"><input type="checkbox" name="enabled" ${ai.enabled ? 'checked' : ''}> Aktifkan mod AI</label>
         <div class="set-fields">
-          <label class="set-wide-field">URL endpoint<input name="endpoint" type="url" maxlength="300" value="${esc(ai.endpoint)}" placeholder="${esc(aiCfg.endpointHint || 'https://...')}" autocomplete="off"></label>
-          <label>Model<input name="model" maxlength="120" value="${esc(ai.model)}" placeholder="${esc(aiCfg.modelHint || '')}" autocomplete="off"></label>
+          <label class="set-wide-field">URL endpoint<input name="endpoint" type="url" maxlength="300" value="${esc(ai.endpoint || aiCfg.endpointDefault || '')}" placeholder="${esc(aiCfg.endpointHint || 'https://...')}" autocomplete="off"></label>
+          <label>Model<input name="model" maxlength="120" value="${esc(ai.model || aiCfg.modelDefault || '')}" placeholder="${esc(aiCfg.modelHint || '')}" autocomplete="off"></label>
           <label>Kunci API<input name="key" type="password" maxlength="300" value="${esc(ai.key)}" autocomplete="off" placeholder="Kosongkan jika guna Worker"></label>
         </div>
         <p class="hint warn">${esc(aiCfg.warning || '')}</p>

@@ -3,21 +3,23 @@
 html{font-family:var(--font);font-size:var(--fs-base);color:var(--text);background:var(--bg);transition:background-color var(--dur) var(--ease),color var(--dur) var(--ease);-webkit-text-size-adjust:100%;scrollbar-gutter:stable}
 body{margin:0;padding:env(safe-area-inset-top) 0 calc(var(--touch) + 24px + env(safe-area-inset-bottom));line-height:1.5;background:var(--bg);-webkit-tap-highlight-color:transparent}
 ::selection{background:var(--accent);color:var(--on-accent)}
-.appbar{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:var(--s2) var(--s3);padding:var(--s3) var(--s4);border-bottom:2px solid var(--line);background:var(--strong);transition:background-color var(--dur) var(--ease),border-color var(--dur) var(--ease)}
+.appbar{position:sticky;top:0;z-index:30;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:var(--s2) var(--s3);padding:var(--s3) var(--s4);border-bottom:2px solid var(--line);background:var(--strong);transition:background-color var(--dur) var(--ease),border-color var(--dur) var(--ease)}
 .appbar strong{font-size:var(--fs-lg)} .appbar span{color:var(--text-2);font-size:var(--fs-sm)}
-.brand{display:flex;flex-direction:row;align-items:center;gap:var(--s2);text-decoration:none;color:var(--text);min-width:0}
+.brand{display:flex;flex-direction:row;align-items:center;gap:var(--s2);text-decoration:none;color:var(--text);min-width:0;grid-column:1;justify-self:start}
 .brand-text{display:flex;flex-direction:column;min-width:0;line-height:1.12}
 .brand-text strong{font-size:var(--fs-base);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand-text span{font-size:var(--fs-sm);color:var(--text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:48vw}
 .brand-logo,.brand-mark{width:40px;height:40px;flex-shrink:0;border-radius:10px;border:2px solid var(--line);background:var(--surface)}
 .brand-logo{object-fit:contain;padding:2px;box-shadow:var(--shadow-sm)}
 .brand-mark{display:grid;place-items:center;background:var(--accent);color:var(--on-accent);font-size:12px;font-weight:800;letter-spacing:.02em;box-shadow:var(--shadow-sm)}
-.appbar-actions{display:flex;align-items:center;gap:var(--s2);margin-left:auto;flex-shrink:0}
+.appbar-actions{display:flex;align-items:center;gap:var(--s2);flex-shrink:0;grid-column:3;justify-self:end}
 .appbar .btn{box-shadow:none;font-size:var(--fs-sm);padding:0 var(--s3)}
 .menu-btn{display:grid;place-items:center;padding:0;width:var(--touch);flex-shrink:0}
 .menu-btn svg{display:block}
 .clock{display:flex;flex-direction:column;align-items:flex-end;text-align:right;line-height:1.2;flex-shrink:0}
-.desktop-only{display:none!important}
+.appbar-clock{grid-column:2;justify-self:center;align-items:center;text-align:center;line-height:1.15;padding:3px var(--s3);border:1px solid var(--line);border-radius:999px;background:var(--surface);min-width:0}
+.appbar-clock .clock-time{font-size:var(--fs-sm);letter-spacing:.01em;white-space:nowrap}
+.appbar-clock .clock-date{font-size:11px;white-space:nowrap}
 .clock time{font-variant-numeric:tabular-nums}
 .clock-time{font-size:var(--fs-base);font-weight:700;color:var(--text)}
 .clock-date{font-size:var(--fs-sm);color:var(--text-2)}
@@ -118,12 +120,22 @@ body.menu-open{overflow:hidden}
   .brand-logo,.brand-mark{width:36px;height:36px}
   .brand-text span{max-width:42vw;font-size:12px}
   .bar>.row .btn,.bar>.row>label.btn{font-size:var(--fs-sm);padding:0 var(--s2)}
+  .appbar-clock{padding:2px var(--s2)}
+  .appbar-clock .clock-time{font-size:12px}
+  .appbar-clock .clock-date{font-size:10px}
   .clock-time{font-size:var(--fs-sm)}
   .clock-date{font-size:11px}
   main{padding:var(--s3)}
 }
+@media (max-width:340px){
+  .appbar{padding:var(--s2)}
+  .brand{gap:var(--s1)}
+  .brand-logo,.brand-mark{width:32px;height:32px}
+  .brand-text strong{font-size:12px}
+  .brand-text span{font-size:11px}
+  .appbar-clock{padding:2px var(--s2)}
+}
 @media (min-width:720px){
   .kpis{grid-template-columns:repeat(4,1fr)}
-  .desktop-only{display:inline-flex!important}
   .fab-chat{bottom:24px}
 }
